@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module xmlns="http://xmlns.oracle.com/Forms" version="141020000">
+  <MenuModule Name="JF_MENU" MainMenu="MAIN_MENU">
+    <AttachedLibrary Name="JF_COMMON" LibraryLocation="jf_common" LibrarySource="File" />
+    <Menu Name="MAIN_MENU">
+      <MenuItem Name="WORKSPACES" Label="&amp;Workspaces" MenuItemType="Plain" CommandType="Menu" SubMenuName="WORKSPACES_MENU" />
+      <MenuItem Name="ACTIONS" Label="&amp;Actions" MenuItemType="Plain" CommandType="Menu" SubMenuName="ACTIONS_MENU" />
+      <MenuItem Name="HELP" Label="&amp;Help" MenuItemType="Plain" CommandType="Menu" SubMenuName="HELP_MENU" />
+    </Menu>
+    <Menu Name="WORKSPACES_MENU">
+      <MenuItem Name="WS_DASHBOARD" Label="&amp;Dashboard" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('DASHBOARD');" />
+      <MenuItem Name="WS_WORK_QUEUE" Label="Work &amp;queue" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('WORK_QUEUE');" />
+      <MenuItem Name="WS_MY_CASES" Label="My &amp;cases" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('MY_CASES');" />
+      <MenuItem Name="WS_POLICE_RCC" Label="&amp;Police RCC" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('POLICE_RCC');" />
+      <MenuItem Name="WS_CROWN_INTAKE" Label="&amp;Intake" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('CROWN_INTAKE');" />
+      <MenuItem Name="WS_CROWN_ASSESS" Label="&amp;Assessments" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('CROWN_ASSESS');" />
+      <MenuItem Name="WS_CROWN_REVIEW" Label="&amp;Review" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('CROWN_REVIEW');" />
+      <MenuItem Name="WS_REGISTRY_FILE" Label="Re&amp;gistry" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('REGISTRY_FILE');" />
+      <MenuItem Name="WS_SCHEDULER" Label="Cal&amp;endar" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('SCHEDULER');" />
+      <MenuItem Name="WS_HEARING_OUTCOME" Label="&amp;Hearings" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('HEARING_OUTCOME');" />
+      <MenuItem Name="WS_DOCUMENTS" Label="Doc&amp;uments" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('DOCUMENTS');" />
+      <MenuItem Name="WS_RECORDS_HOLDS" Label="Rec&amp;ords" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('RECORDS_HOLDS');" />
+      <MenuItem Name="WS_ACCESS_ADMIN" Label="Access a&amp;dmin" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('ACCESS_ADMIN');" />
+      <MenuItem Name="WS_AUDIT_LOG" Label="A&amp;udit log" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('AUDIT_LOG');" />
+      <MenuItem Name="WS_REPORTS" Label="Re&amp;ports" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.route_nav_code('REPORTS');" />
+      <MenuItem Name="WS_NAV_RAIL" Label="&amp;Navigation rail" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="GO_ITEM('CTL.NAV');" />
+    </Menu>
+    <Menu Name="ACTIONS_MENU">
+      <MenuItem Name="ACT_REFRESH" Label="&amp;Refresh" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="EXECUTE_TRIGGER('APP_REFRESH');" />
+      <MenuItem Name="ACT_SAVE" Label="&amp;Save (Commit)" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="EXECUTE_TRIGGER('APP_SAVE');" />
+      <MenuItem Name="ACT_DISCARD" Label="&amp;Discard (Rollback)" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="EXECUTE_TRIGGER('APP_DISCARD');" />
+      <MenuItem Name="SEP1" MenuItemType="Separator" />
+      <MenuItem Name="ACT_SIGNOUT" Label="Sign &amp;Out" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.sign_out;" />
+    </Menu>
+    <Menu Name="HELP_MENU">
+      <MenuItem Name="HLP_ABOUT" Label="&amp;About JusticeFlow" MenuItemType="Plain" CommandType="PL/SQL" MenuItemCode="jf_common.set_status('JusticeFlow Wave 5 - Oracle Forms 14c Workspace (Database-Enforced Security).');" />
+    </Menu>
+  </MenuModule>
+</Module>
