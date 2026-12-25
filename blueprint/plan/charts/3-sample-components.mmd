@@ -1,0 +1,35 @@
+---
+title: "Components that serve the sample"
+config:
+  htmlLabels: false
+  flowchart:
+    wrappingWidth: 340
+    padding: 8
+    nodeSpacing: 18
+    rankSpacing: 32
+---
+flowchart TB
+  FC["web/features/casework<br/>for JF_CASE and<br/>JF_ASSESSMENT"]:::target
+  FP["web/features/police-reporting<br/>for JF_POLICE_REPORT"]:::target
+  SH["web/shell<br/>for navigation and<br/>prompts of jf_common"]:::target
+  CO["web/components<br/>for five Java<br/>components"]:::target
+  API["JusticeFlow.Api<br/>new HTTP boundary"]:::target
+  PR["JusticeFlow.<br/>PoliceReporting<br/>for police triggers"]:::target
+  CW["JusticeFlow.<br/>Casework<br/>for case reads"]:::target
+  CA["JusticeFlow.<br/>ChargeAssessment<br/>for its triggers"]:::target
+  RP["JusticeFlow.<br/>Reporting<br/>for the pipeline report"]:::target
+  HO["JusticeFlow.Handoff<br/>reads handoff status"]:::target
+  DA["JusticeFlow.Data<br/>for FORMS_DDL commits"]:::target
+  SE["JusticeFlow.Sessions<br/>for the sign-in context"]:::target
+  DB[("Retained packages<br/>and row filters")]:::rest
+  FC & FP --> SH & CO
+  SH --> API
+  FC & FP --> API
+  API --> PR & CW & CA & RP
+  PR --> HO
+  PR & CW & CA & RP & HO --> DA
+  API --> DA
+  API --> SE
+  DA --> SE & DB
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
