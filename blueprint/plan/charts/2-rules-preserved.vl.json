@@ -42,7 +42,7 @@
   "height": {"step": 30},
   "layer": [
     {
-      "mark": {"type": "bar", "stroke": "#000000", "strokeWidth": 1},
+      "mark": {"type": "bar", "stroke": "#000000"},
       "encoding": {
         "y": {
           "field": "rule_family",
@@ -73,6 +73,25 @@
           "scale": {
             "domain": ["Preserved", "Not preserved"],
             "range": ["#0072B2", "#BFBFBF"]
+          }
+        },
+        "strokeDash": {
+          "field": "status",
+          "type": "nominal",
+          "title": "In the target",
+          "scale": {
+            "domain": ["Preserved", "Not preserved"],
+            "range": [[], [4, 2]]
+          }
+        },
+        "strokeWidth": {
+          "field": "status",
+          "type": "nominal",
+          "sort": ["Preserved", "Not preserved"],
+          "title": "In the target",
+          "scale": {
+            "domain": ["Preserved", "Not preserved"],
+            "range": [1, 2]
           }
         }
       }
@@ -105,6 +124,42 @@
         "detail": {"field": "status"},
         "text": {"field": "rules", "type": "quantitative"}
       }
+    },
+    {
+      "transform": [
+        {
+          "stack": "rules",
+          "groupby": ["rule_family"],
+          "sort": [{"field": "order"}],
+          "as": ["segment_start", "segment_end"]
+        },
+        {"filter": "datum.status === 'Not preserved'"}
+      ],
+      "mark": {"type": "text", "fontSize": 14, "align": "left", "dx": 6},
+      "encoding": {
+        "y": {
+          "field": "rule_family",
+          "type": "nominal",
+          "sort": [
+            "Identity and session",
+            "Role and scope",
+            "Row visibility",
+            "Tiers and grants",
+            "Police reporting",
+            "Agency handoff",
+            "Assessment and decision",
+            "Prosecution and closure",
+            "Versions and transactions",
+            "Input checks",
+            "Navigation and unsaved work",
+            "Report scope",
+            "Component contracts"
+          ],
+          "title": null
+        },
+        "x": {"field": "segment_end", "type": "quantitative", "title": "Business rules"},
+        "text": {"field": "status", "type": "nominal"}
+      }
     }
   ],
   "config": {
@@ -123,6 +178,7 @@
       "labelColor": "#000000",
       "titleColor": "#000000",
       "orient": "top",
+      "symbolSize": 200,
       "labelLimit": 400
     },
     "text": {"fontSize": 14, "color": "#000000"},

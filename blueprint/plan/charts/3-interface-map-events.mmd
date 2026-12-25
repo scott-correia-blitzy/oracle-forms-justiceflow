@@ -1,31 +1,76 @@
 ---
 title: "Policies, handoffs and component events of the sample"
 config:
+  layout: elk
+  elk:
+    nodePlacementStrategy: NETWORK_SIMPLEX
   flowchart:
     wrappingWidth: 340
-    padding: 8
+    padding: 7
     nodeSpacing: 18
     rankSpacing: 22
 ---
 flowchart LR
-  F1["JF_CASE"]:::sample
-  F2["JF_ASSESSMENT"]:::sample
-  F3["JF_POLICE_REPORT"]:::sample
-  A["JfActivityTimeline<br/>TIMELINE_SELECTED"]:::target
-  M["JfMetricCards<br/>CARD_CLICKED"]:::target
-  B["JfProcessBar<br/>STAGE_CLICKED"]:::target
-  N["JfSideNav<br/>ITEM_CLICKED"]:::target
-  H["JfAppHeader<br/>no event used"]:::target
-  H --- F1 & F3 & F2
-  F1 --- A & M & B & N
-  F3 --- B & N
-  F2 --- N
-  KA["JF_POLICE_API"]:::rest -->|"filtered<br/>by"| P3["JF_VPD_POL_RPT<br/>on JF_POLICE_REPORT"]:::rest
-  KA -->|"emits<br/>events"| HI["JF_HANDOFF_INTERNAL"]:::rest
-  KC["JF_CROWN_API"]:::rest -.->|"not reached<br/>by a sample<br/>screen"| HI
-  KC -->|"filtered<br/>by"| P1["JF_VPD_PROS_CASE<br/>on JF_PROSECUTION_CASE"]:::rest
-  HI -->|"asks for"| IP["Insert permission,<br/>checked by<br/>JF_VPD_HANDOFF"]:::rest
-  IP --> P2["JF_VPD_PROS_CASE_INS<br/>on JF_PROSECUTION_CASE"]:::rest
+  subgraph database["Current Oracle Database policies and trusted handoffs"]
+    direction LR
+    KC["`JF_CROWN_API
+sending package`"]:::rest
+    KA["`JF_POLICE_API
+sending package`"]:::rest
+    HI["JF_HANDOFF_INTERNAL"]:::rest
+    P1["`JF_VPD_PROS_CASE
+1 registration on table
+JF_PROSECUTION_CASE,
+predicate in JF_VPD`"]:::rest
+    P3["`JF_VPD_POL_RPT
+1 registration on table
+JF_POLICE_REPORT,
+predicate in JF_VPD`"]:::rest
+    P2["`JF_VPD_PROS_CASE_INS
+1 registration on table
+JF_PROSECUTION_CASE,
+predicate in JF_VPD_HANDOFF`"]:::rest
+    IP["`Insert permission,
+set by context helper
+JF_HANDOFF_PKG
+in JF_HANDOFF_CTX`"]:::rest
+    KA -->|"5 calls"| HI
+    KC -.->|"`1 call,
+not reached by
+a sample screen,
+domain wave 1`"| HI
+    P2 -->|"predicate reads"| IP
+    KA -->|"filtered by"| P3
+    HI -->|"`5 calls to
+JF_HANDOFF_PKG`"| IP
+    KC -->|"filtered by"| P1
+  end
+  subgraph forms["Current Oracle Forms screens and the Java components they host"]
+    direction LR
+    M["`JfMetricCards
+CARD_CLICKED, 1 event check`"]:::target
+    A["`JfActivityTimeline
+TIMELINE_SELECTED, 1 event check`"]:::target
+    N["`JfSideNav
+ITEM_CLICKED, 3 event checks`"]:::target
+    B["`JfProcessBar
+STAGE_CLICKED, 1 event check`"]:::target
+    F1["`JF_CASE
+Forms screen`"]:::sample
+    F3["`JF_POLICE_REPORT
+Forms screen`"]:::sample
+    F2["`JF_ASSESSMENT
+Forms screen`"]:::sample
+    H["`JfAppHeader
+no event used,
+0 event checks`"]:::target
+    M -->|"hosted, event handled"| F1
+    A -->|"hosted, event handled"| F1
+    N -->|"hosted, event handled"| F1 & F3 & F2
+    B -->|"hosted, event handled"| F1
+    B -.-|"hosted only"| F3
+    F1 & F3 & F2 -.-|"hosted only"| H
+  end
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
