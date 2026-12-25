@@ -12,11 +12,16 @@ config:
     padding: 16
 ---
 flowchart LR
-  JF_REVIEW["JF_REVIEW<br/>65 library calls"]:::target
-  JF_POLICE_REPORT["JF_POLICE_REPORT<br/>94 library calls"]:::sample
-  JF_INTAKE["JF_INTAKE<br/>49 library calls"]:::target
-  JF_ASSESSMENT["JF_ASSESSMENT<br/>104 library calls"]:::sample
-  JF_CASE["JF_CASE<br/>48 library calls"]:::sample
+  JF_REVIEW["`JF_REVIEW
+  65 library calls`"]:::target
+  JF_POLICE_REPORT["`JF_POLICE_REPORT
+  94 library calls`"]:::sample
+  JF_INTAKE["`JF_INTAKE
+  49 library calls`"]:::target
+  JF_ASSESSMENT["`JF_ASSESSMENT
+  104 library calls`"]:::sample
+  JF_CASE["`JF_CASE
+  48 library calls`"]:::sample
   JF_RPT_CROWN_PIPELINE["JF_RPT_CROWN_PIPELINE"]:::sample
   JF_RPT_QUEUE_AGING["JF_RPT_QUEUE_AGING"]:::target
   JF_REVIEW -->|"6"| sql14["sql/14"]:::rest

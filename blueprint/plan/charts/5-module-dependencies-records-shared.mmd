@@ -1,20 +1,31 @@
 ---
 title: "Module dependencies in records and shared screens"
 config:
+  layout: elk
+  elk:
+    nodePlacementStrategy: NETWORK_SIMPLEX
+    forceNodeModelOrder: true
   flowchart:
+    curve: linear
     wrappingWidth: 340
-    nodeSpacing: 18
-    rankSpacing: 360
-    curve: bumpX
+    minNodeWidth: 60
+    padding: 22
 ---
 flowchart LR
-  JF_HOME["JF_HOME<br/>29 library calls"]:::target
-  JF_QUEUE["JF_QUEUE<br/>24 library calls"]:::target
-  JF_MENU["JF_MENU<br/>17 library calls"]:::target
-  JF_RECORDS["JF_RECORDS<br/>100 library calls"]:::target
-  JF_ACCESS_ADMIN["JF_ACCESS_ADMIN<br/>110 library calls"]:::target
-  JF_AUDIT["JF_AUDIT<br/>25 library calls"]:::target
-  JF_REPORTS["JF_REPORTS<br/>37 library calls"]:::target
+  JF_HOME["`JF_HOME
+  29 library calls`"]:::target
+  JF_QUEUE["`JF_QUEUE
+  24 library calls`"]:::target
+  JF_MENU["`JF_MENU
+  17 library calls`"]:::target
+  JF_RECORDS["`JF_RECORDS
+  100 library calls`"]:::target
+  JF_ACCESS_ADMIN["`JF_ACCESS_ADMIN
+  110 library calls`"]:::target
+  JF_AUDIT["`JF_AUDIT
+  25 library calls`"]:::target
+  JF_REPORTS["`JF_REPORTS
+  37 library calls`"]:::target
   JF_RPT_CASE_AUDIT_HISTORY["JF_RPT_CASE_AUDIT_HISTORY"]:::target
   JF_RPT_RECORDS_RETENTION["JF_RPT_RECORDS_RETENTION"]:::target
   JF_HOME --> jf_common["jf_common"]:::sample

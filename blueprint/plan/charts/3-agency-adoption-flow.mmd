@@ -11,22 +11,40 @@ config:
       bottom: 32
 ---
 flowchart TB
-  A["1. Module accepted<br/>in its phase"]:::target --> B["2. Agency reviewers<br/>approve it"]:::target --> C["3. Module opens in the<br/>agency's web navigation"]:::target
-  subgraph S2["Side by side, on the<br/>same packages and tables"]
-    D["4. Opened modules:<br/>users work in the web client"]:::target
-    E["5. Waiting modules:<br/>users work in Oracle Forms"]:::sample
+  A["1. Module accepted
+in its phase"]:::target --> B["2. Agency reviewers
+approve it"]:::target --> C["3. Module opens in the
+agency's web navigation"]:::target
+  subgraph S2["Side by side, on the
+same packages and tables"]
+    D["4. Opened modules:
+users work in the web client"]:::target
+    E["5. Waiting modules:
+users work in Oracle Forms"]:::sample
   end
   C --> D
   subgraph S3["Switch-off needs both"]
-    F["6. Every module it runs<br/>is in web use with<br/>parity sign-off"]:::target
-    G["7. M-10 complete:<br/>cut-over verification<br/>passes"]:::rest
+    F["6. Every module it runs
+is in web use with
+parity sign-off"]:::target
+    G["7. M-10 complete:
+cut-over verification
+passes"]:::rest
   end
-  W["Way back: withdraw<br/>the module from the<br/>web navigation and<br/>use its Forms version,<br/>same named account,<br/>no data converted"]:::sample
+  W["Way back: withdraw
+the module from the
+web navigation and
+use its Forms version,
+same named account,
+no data converted"]:::sample
   D --> F
   E ~~~ G
-  D -.->|"if needed,<br/>until step 8"| W
+  D -.->|"if needed,
+until step 8"| W
   W -.->|"after the fix"| A
-  F --> H["8. Oracle Forms<br/>is switched off<br/>for the agency"]:::rest
+  F --> H["8. Oracle Forms
+is switched off
+for the agency"]:::rest
   G --> H
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000

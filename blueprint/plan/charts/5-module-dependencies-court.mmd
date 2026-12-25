@@ -1,17 +1,25 @@
 ---
 title: "Module dependencies in Court Operations & Scheduling"
 config:
+  layout: elk
+  elk:
+    nodePlacementStrategy: NETWORK_SIMPLEX
+    forceNodeModelOrder: true
   flowchart:
+    curve: linear
     wrappingWidth: 340
-    nodeSpacing: 32
-    rankSpacing: 380
-    curve: bumpX
+    minNodeWidth: 60
+    padding: 16
 ---
 flowchart LR
-  JF_DOCUMENTS["JF_DOCUMENTS<br/>62 library calls"]:::target
-  JF_CALENDAR["JF_CALENDAR<br/>71 library calls"]:::target
-  JF_HEARING["JF_HEARING<br/>97 library calls"]:::target
-  JF_REGISTRY["JF_REGISTRY<br/>79 library calls"]:::target
+  JF_DOCUMENTS["`JF_DOCUMENTS
+  62 library calls`"]:::target
+  JF_CALENDAR["`JF_CALENDAR
+  71 library calls`"]:::target
+  JF_HEARING["`JF_HEARING
+  97 library calls`"]:::target
+  JF_REGISTRY["`JF_REGISTRY
+  79 library calls`"]:::target
   JF_RPT_DAILY_DOCKET["JF_RPT_DAILY_DOCKET"]:::target
   JF_RPT_ROOM_UTILIZATION["JF_RPT_ROOM_UTILIZATION"]:::target
   JF_DOCUMENTS -->|"3"| sql19["sql/19"]:::rest

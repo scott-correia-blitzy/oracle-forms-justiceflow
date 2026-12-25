@@ -8,7 +8,9 @@ config:
     rankSpacing: 70
 ---
 flowchart LR
-  D["Shared Platform,<br/>Navigation & Access<br/>Administration"]:::target
+  D["`Shared Platform,
+  Navigation & Access
+  Administration`"]:::target
   D --> M01["sql/00_uninstall.sql: removal script"]:::rest
   D --> M02["sql/01_accounts_and_roles.sql: accounts and roles"]:::rest
   D --> M03["sql/02_sec_tables.sql: 11 security tables"]:::rest

@@ -13,33 +13,60 @@ config:
     padding: 8
 ---
 flowchart TB
-  PH["JusticeFlow.ParityHarness<br/>verification only"]:::target
-  FC["web/features/casework<br/>for JF_CASE and<br/>JF_ASSESSMENT"]:::target
-  FP["web/features/police-reporting<br/>for JF_POLICE_REPORT"]:::target
-  CO["web/components<br/>for five Java<br/>components"]:::target
-  SH["web/shell<br/>for navigation, prompts and<br/>trace messages of jf_common"]:::target
-  API["JusticeFlow.Api<br/>new HTTP boundary, holds the<br/>off-by-default trace switch"]:::target
+  PH["JusticeFlow.ParityHarness
+verification only"]:::target
+  FC["web/features/casework
+for JF_CASE and
+JF_ASSESSMENT"]:::target
+  FP["web/features/police-reporting
+for JF_POLICE_REPORT"]:::target
+  CO["web/components
+for five Java
+components"]:::target
+  SH["web/shell
+for navigation, prompts and
+trace messages of jf_common"]:::target
+  API["JusticeFlow.Api
+new HTTP boundary, holds the
+off-by-default trace switch"]:::target
   subgraph SVC["Services of the sample"]
-    CW["JusticeFlow.<br/>Casework<br/>for case reads"]:::target
-    CA["JusticeFlow.<br/>ChargeAssessment<br/>for its triggers"]:::target
-    PR["JusticeFlow.<br/>PoliceReporting<br/>for police triggers"]:::target
-    HO["JusticeFlow.Handoff<br/>reads handoff status"]:::target
-    RP["JusticeFlow.<br/>Reporting<br/>for the pipeline report"]:::target
+    CW["JusticeFlow.
+Casework
+for case reads"]:::target
+    CA["JusticeFlow.
+ChargeAssessment
+for its triggers"]:::target
+    PR["JusticeFlow.
+PoliceReporting
+for police triggers"]:::target
+    HO["JusticeFlow.Handoff
+reads handoff status"]:::target
+    RP["JusticeFlow.
+Reporting
+for the pipeline report"]:::target
   end
-  DA["JusticeFlow.Data<br/>for FORMS_DDL commits<br/>and boundary records"]:::target
-  SE["JusticeFlow.Sessions<br/>for the sign-in context"]:::target
-  DB[("Retained Oracle Database:<br/>packages and row filters")]:::rest
+  DA["JusticeFlow.Data
+for FORMS_DDL commits
+and boundary records"]:::target
+  SE["JusticeFlow.Sessions
+for the sign-in context"]:::target
+  DB[("Retained Oracle Database:
+packages and row filters")]:::rest
   FC & FP --> CO & SH
   SH --> API
   FC & FP --> API
-  PH -->|"report jobs over HTTP:<br/>the only report caller<br/>before wave 3"| API
+  PH -->|"report jobs over HTTP:
+the only report caller
+before wave 3"| API
   API --> CW & CA & PR & RP
   PR --> HO
   SVC --> DA
   API --> DA
   API --> SE
-  PH -.->|"typed calls for<br/>verification"| SVC
-  PH -.->|"typed calls for<br/>verification"| DA
+  PH -.->|"typed calls for
+verification"| SVC
+  PH -.->|"typed calls for
+verification"| DA
   DA --> SE & DB
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

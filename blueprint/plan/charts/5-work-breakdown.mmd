@@ -3,24 +3,44 @@ title: "Work by domain and sample work package"
 config:
   flowchart:
     wrappingWidth: 340
-    nodeSpacing: 22
+    nodeSpacing: 14
+    padding: 6
     rankSpacing: 30
     subGraphTitleMargin:
       top: 4
       bottom: 8
 ---
 flowchart TB
-  J["JusticeFlow<br/>52 modules"]:::target
-  D2["Court Operations<br/>& Scheduling<br/>11 modules"]:::target
-  D1["Casework &<br/>Charge Assessment<br/>16 modules"]:::sample
-  D3["Records, Audit<br/>& Reporting<br/>6 modules"]:::target
-  D4["Shared Platform, Navigation<br/>& Access Administration<br/>19 modules"]:::target
+  J["`JusticeFlow
+  52 modules`"]:::target
+  D1["`Casework &
+  Charge Assessment
+  16 modules`"]:::sample
+  D2["`Court Operations
+  & Scheduling
+  11 modules`"]:::target
+  D3["`Records, Audit
+  & Reporting
+  6 modules`"]:::target
+  D4["`Shared Platform, Navigation
+  & Access Administration
+  19 modules`"]:::target
   J --> D1 & D2 & D3 & D4
   subgraph W["Work packages of the sample"]
     direction TB
-    W1["WP-01<br/>Proof slice"]:::sample ~~~ W4["WP-04<br/>Police report commands"]:::sample
-    W2["WP-02<br/>Police reads and<br/>pipeline dataset"]:::sample ~~~ W5["WP-05<br/>Assessment, decision and<br/>prosecution commands"]:::sample
-    W3["WP-03<br/>Library, components,<br/>transaction runner"]:::sample ~~~ W6["WP-06<br/>Handoff, report worker,<br/>whole-sample comparison"]:::sample
+    W1["`WP-01
+    Proof slice`"]:::sample ~~~ W4["`WP-04
+    Police report commands`"]:::sample
+    W2["`WP-02
+    Police reads and
+    pipeline dataset`"]:::sample ~~~ W5["`WP-05
+    Assessment, decision and
+    prosecution commands`"]:::sample
+    W3["`WP-03
+    Library, components,
+    transaction runner`"]:::sample ~~~ W6["`WP-06
+    Handoff, report worker,
+    whole-sample comparison`"]:::sample
   end
   D1 --> W
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000

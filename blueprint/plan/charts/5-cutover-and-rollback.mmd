@@ -11,7 +11,7 @@ config:
 ---
 flowchart TB
   A["1. Oracle Forms in use"]:::sample --> B["2. Module accepted and approved by the agency"]:::target --> C["3. Module opens in the web navigation"]:::target --> Q{{"4. Works for the agency?"}}
-  Q -->|"no"| R["Way back: withdraw it from the web<br/>navigation and use the Forms version,<br/>same named account"]:::sample
+  Q -->|"no"| R["Way back: withdraw it from the web\nnavigation and use the Forms version,\nsame named account"]:::sample
   R -->|"after the fix"| B
   Q -->|"yes"| N{{"5. Every module moved?"}}
   N -->|"no, next module"| B

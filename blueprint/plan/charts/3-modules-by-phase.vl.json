@@ -170,7 +170,9 @@
       "labelColor": "#000000",
       "titleColor": "#000000",
       "labelLimit": 370,
-      "gridColor": "#E5E5E5"
+      "gridColor": "#BFBFBF",
+      "domainColor": "#000000",
+      "tickColor": "#000000"
     },
     "legend": {
       "labelFontSize": 14,

@@ -5,26 +5,52 @@ config:
     wrappingWidth: 340
     curve: bumpY
     padding: 8
-    nodeSpacing: 24
-    rankSpacing: 50
+    nodeSpacing: 16
+    rankSpacing: 38
 ---
 flowchart TB
-  C["Compare the case"]:::target --> Q1{{"Equal in every compared aspect,<br/>with no required difference missing?"}}
-  Q1 -->|"no"| Q2{{"Listed as an allowed difference?"}}
-  Q1 -->|"yes"| M["Match"]:::target
-  Q2 ~~~ W["Case waits for the decision;<br/>a listed test value may be<br/>compared until then"]:::rest
-  Q2 -->|"no"| D["Defect: case stays open"]:::sample
-  D -->|"compare again<br/>after the fix"| C
-  Q2 -->|"yes"| Q3{{"Required, not only proposed?"}}
-  Q3 -->|"yes"| Q4{{"Required: are its terms agreed,<br/>or is a test log enough?"}}
-  Q3 -->|"no"| Q5{{"Proposed: has the<br/>customer decided?"}}
-  Q4 -->|"yes"| Q6{{"Does the result follow<br/>its terms or the decision?"}}
+  C["Compare the case"]:::target
+  Q1{{"Equal in every compared aspect,
+with no required difference missing?"}}
+  M["Match"]:::target
+  Q2{{"Listed as an allowed difference?"}}
+  Q3{{"Required, not only proposed?"}}
+  Q4{{"Required: are its terms agreed,
+or is a test log enough?"}}
+  Q5{{"Proposed: has the
+customer decided?"}}
+  Q6{{"Does the result follow
+its terms or the decision?"}}
+  K["Confirmed difference"]:::target
+  W["Case waits for the decision:
+agreed terms are missing,
+such as the watermark text.
+A test idle limit may be
+compared, but cannot close
+Records or Access Admin."]:::rest
+  D["Defect: case stays open"]:::sample
+  C --> Q1
+  Q1 -->|"no"| Q2
+  Q1 -->|"yes"| M
+  Q3 -->|"no"| Q5
+  Q3 -->|"yes"| Q4
+  Q4 -->|"yes"| Q6
   Q4 -->|"no"| W
+  Q2 ~~~ W
+  Q2 -->|"no"| D
+  Q2 -->|"yes"| Q3
+  Q5 -->|"no: today's
+behavior applies"| D
   Q5 -->|"yes"| Q6
-  Q5 -->|"no"| W
-  W -->|"compare again<br/>after the decision"| C
-  Q6 --->|"no: rejected, or<br/>not as agreed"| D
-  Q6 -->|"yes"| K["Confirmed difference"]:::target
+  Q6 --->|"no: rejected, or
+not as agreed"| D
+  Q6 -->|"yes"| K
+  W -->|"compare
+again after
+the decision"| C
+  D -->|"compare
+again after
+the fix"| C
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
