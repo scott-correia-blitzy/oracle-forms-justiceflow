@@ -1,18 +1,23 @@
 ---
 title: "Cut-over of one agency, with rollback"
 config:
+  layout: elk
+  elk:
+    cycleBreakingStrategy: MODEL_ORDER
+    nodePlacementStrategy: NETWORK_SIMPLEX
   flowchart:
-    wrappingWidth: 340
-    nodeSpacing: 40
-    rankSpacing: 30
+    wrappingWidth: 460
+    padding: 12
 ---
 flowchart TB
-  A["1. Oracle Forms in use"]:::sample --> B["2. Module accepted and<br/>approved by the agency"]:::target --> C["3. Module opens in the<br/>web navigation"]:::target --> Q{{"4. Works for the agency?"}}
-  Q -->|"no"| R["Way back: withdraw it from the<br/>web navigation and use<br/>the Forms version"]:::sample
+  A["1. Oracle Forms in use"]:::sample --> B["2. Module accepted and approved by the agency"]:::target --> C["3. Module opens in the web navigation"]:::target --> Q{{"4. Works for the agency?"}}
+  Q -->|"no"| R["Way back: withdraw it from the web<br/>navigation and use the Forms version,<br/>same named account"]:::sample
   R -->|"after the fix"| B
   Q -->|"yes"| N{{"5. Every module moved?"}}
-  N -->|"no, next<br/>module"| B
-  N -->|"yes"| S["6. Parity sign-off for<br/>every module, after M-10"]:::target --> Z["7. Oracle Forms switched off,<br/>no way back"]:::rest
+  N -->|"no, next module"| B
+  N -->|"yes"| W["6. Web client for every module, Oracle Forms still installed"]:::target
+  W -.->|"a module has to go back"| R
+  W --> S["7. M-10 complete, and parity sign-off for every module"]:::target --> Z["8. Oracle Forms switched off for the agency, no way back"]:::rest
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

@@ -3,23 +3,31 @@ title: "How one agency adopts the web client"
 config:
   flowchart:
     wrappingWidth: 340
-    nodeSpacing: 30
-    rankSpacing: 45
+    padding: 10
+    nodeSpacing: 65
+    rankSpacing: 50
+    subGraphTitleMargin:
+      top: 4
+      bottom: 32
 ---
 flowchart TB
-  subgraph S1["For each module"]
-    direction LR
-    A["1. Module accepted<br/>in its phase"]:::target --> B["2. Agency reviewers<br/>approve it"]:::target --> C["3. Module opens in the<br/>agency's web navigation"]:::target
+  A["1. Module accepted<br/>in its phase"]:::target --> B["2. Agency reviewers<br/>approve it"]:::target --> C["3. Module opens in the<br/>agency's web navigation"]:::target
+  subgraph S2["Side by side, on the<br/>same packages and tables"]
+    D["4. Opened modules:<br/>users work in the web client"]:::target
+    E["5. Waiting modules:<br/>users work in Oracle Forms"]:::sample
   end
-  subgraph S2["While some modules wait"]
-    direction LR
-    D["4. Users work in the web client<br/>on the same packages and tables"]:::target --> E["5. Waiting modules open<br/>in Oracle Forms"]:::sample --> W["Way back: withdraw the<br/>module, use Oracle Forms"]:::sample
+  C --> D
+  subgraph S3["Switch-off needs both"]
+    F["6. Every module it runs<br/>is in web use with<br/>parity sign-off"]:::target
+    G["7. M-10 complete:<br/>cut-over verification<br/>passes"]:::rest
   end
-  subgraph S3["For the agency"]
-    direction LR
-    F["6. Every module it runs<br/>has parity sign-off"]:::target --> G["7. Oracle Forms is switched<br/>off for the agency"]:::rest
-  end
-  S1 --> S2 --> S3
+  W["Way back: withdraw<br/>the module from the<br/>web navigation and<br/>use its Forms version,<br/>same named account,<br/>no data converted"]:::sample
+  D --> F
+  E ~~~ G
+  D -.->|"if needed,<br/>until step 8"| W
+  W -.->|"after the fix"| A
+  F --> H["8. Oracle Forms<br/>is switched off<br/>for the agency"]:::rest
+  G --> H
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

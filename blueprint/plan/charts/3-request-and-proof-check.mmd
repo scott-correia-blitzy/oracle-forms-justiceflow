@@ -2,24 +2,39 @@
 title: "One charge decision and its parity check"
 config:
   flowchart:
-    wrappingWidth: 340
-    nodeSpacing: 25
-    rankSpacing: 30
+    curve: rounded
+    wrappingWidth: 480
+    padding: 8
+    nodeSpacing: 16
+    rankSpacing: 26
 ---
 flowchart TB
-  subgraph W["Web client, on its own test database"]
-    direction LR
-    W1["1. web/features/casework<br/>sends decision, reason<br/>code and text"]:::target --> W2["2. JusticeFlow.Api<br/>receives the typed<br/>command"]:::target --> W3["3. JusticeFlow.ChargeAssessment<br/>starts the unit<br/>of work"]:::target
-  end
-  subgraph V["Same request, database side"]
-    direction LR
-    W4["4. JusticeFlow.Data<br/>checks the named user,<br/>opens the transaction"]:::target --> W5["5. JF_CROWN_API<br/>checks role and access,<br/>writes the decision"]:::rest --> W6["6. JusticeFlow.Data<br/>commits or rolls back,<br/>logs the outcome"]:::target
-  end
-  subgraph X["Parity check"]
-    direction LR
-    F1["7. Oracle Forms, own test<br/>database: same user,<br/>same step"]:::sample --> P1["8. JusticeFlow.ParityHarness<br/>compares screen, package<br/>results, rows and audit"]:::target --> P2["9. Case record:<br/>match or open<br/>difference"]:::target
-  end
-  W --> V --> X
+  N1["1. Same synthetic data in two test databases"]:::target
+  N2["2. web/features/casework sends allegation ID, assessment<br/>version ID, decision, reason code, reason text, review flag"]:::target
+  N3["3. JusticeFlow.Api receives the typed command"]:::target
+  N4["4. JusticeFlow.ChargeAssessment starts the unit of work"]:::target
+  N5["5. JusticeFlow.Data checks the named user, then<br/>opens the transaction on the first test database"]:::target
+  N6["6. JF_CROWN_API.PROPOSE_ALLEGATION_DECISION<br/>sets its savepoint first, then checks role and access,<br/>then writes the decision"]:::rest
+  N7["7. JF_SEC_PKG<br/>commits the refusal audit<br/>in its own transaction,<br/>then raises the refusal"]:::rest
+  N8["8. JF_CROWN_API<br/>rolls back to its savepoint,<br/>raises the error again"]:::rest
+  N9["9. JusticeFlow.Data rolls back<br/>in full, service log: #quot;rolled back#quot;.<br/>Screen shows the error, no reload.<br/>A refusal audit stays."]:::target
+  N10["10. JusticeFlow.Data<br/>commits, service log:<br/>#quot;committed#quot;"]:::target
+  N11["11. JusticeFlow.Data<br/>service log: #quot;commit failed#quot;.<br/>Closes the transaction. No<br/>rollback, no command retry.<br/>Screen shows #quot;Not saved#quot;."]:::target
+  N12["12. web/features/casework reloads the case<br/>detail. If that fails after #quot;committed#quot;, the<br/>change stands and only the reload is retried."]:::target
+  N13["13. Oracle Forms<br/>on the second test<br/>database: same named<br/>user, same step"]:::sample
+  N14["14. JusticeFlow.ParityHarness compares<br/>screen, package results and rows,<br/>and audit apart from them"]:::target
+  N15["15. Case record: match or open difference"]:::target
+  N1 --> N2 --> N3 --> N4 --> N5 --> N6
+  N1 ---------> N13
+  N6 -->|"access refused"| N7
+  N6 -->|"any other error"| N8
+  N6 -->|"no error,<br/>commit succeeds"| N10
+  N6 -->|"no error,<br/>commit fails"| N11
+  N7 --> N8 --> N9
+  N10 & N11 --> N12
+  N9 & N12 & N13 --> N14
+  N14 --> N15
+  linkStyle 10,12,13 interpolate stepAfter
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

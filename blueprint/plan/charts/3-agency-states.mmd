@@ -1,21 +1,25 @@
 ---
 title: "Agency states and rollback"
 config:
+  layout: elk
+  elk:
+    cycleBreakingStrategy: MODEL_ORDER
+    nodePlacementStrategy: NETWORK_SIMPLEX
   flowchart:
     wrappingWidth: 340
-    nodeSpacing: 90
+    nodeSpacing: 24
     rankSpacing: 40
 ---
 flowchart LR
   S1(["Oracle Forms<br/>only"]):::sample
-  S2(["Both clients<br/>in use"]):::target
   S3(["Web client for<br/>every module,<br/>Oracle Forms<br/>still installed"]):::target
+  S2(["Both<br/>clients<br/>in use"]):::target
   S4(["Oracle Forms<br/>retired"]):::rest
-  S1 -->|"first module<br/>approved"| S2
-  S2 -->|"only open<br/>module<br/>withdrawn"| S1
-  S2 -->|"last module<br/>approved"| S3
+  S1 -->|"first accepted,<br/>agency-approved<br/>module opens in<br/>web navigation"| S2
+  S2 -->|"only open module<br/>withdrawn"| S1
+  S2 -->|"last accepted,<br/>agency-approved<br/>module opens in<br/>web navigation"| S3
   S3 -->|"a module<br/>withdrawn"| S2
-  S3 -->|"parity sign-off,<br/>after M-10"| S4
+  S3 -->|"M-10 complete, parity<br/>sign-off for every module"| S4
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

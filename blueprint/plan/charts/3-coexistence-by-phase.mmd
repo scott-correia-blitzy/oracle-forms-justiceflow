@@ -1,23 +1,27 @@
 ---
 title: "Client that serves each agency by phase"
 config:
+  layout: elk
   flowchart:
-    wrappingWidth: 340
-    nodeSpacing: 20
-    rankSpacing: 28
+    wrappingWidth: 760
+    padding: 6
+    minNodeWidth: 90
+    subGraphTitleMargin:
+      top: 4
+      bottom: 8
 ---
-flowchart LR
-  subgraph S1["First project"]
-    direction TB
-    A["Proof slice<br/>Oracle Forms for<br/>every agency"]:::sample --> B["Sample, first pass<br/>Oracle Forms for<br/>every agency"]:::sample --> C["Sample, remainder<br/>Web opens: police reports,<br/>Crown cases, assessment"]:::target
+flowchart TB
+  subgraph S1["Oracle Forms for every agency"]
+    direction LR
+    A["Proof slice"]:::sample --> B["Sample, first pass"]:::sample
   end
-  subgraph S2["Domain waves"]
-    direction TB
-    D["Domain wave 1<br/>Web adds for the Crown:<br/>intake and review"]:::target --> E["Domain wave 2<br/>Web adds court screens, and<br/>documents for police and Crown"]:::target --> F["Domain wave 3<br/>Web adds records, audit<br/>and the reporting screen"]:::target
+  subgraph S2["Web client, module by module: opens to an agency after phase acceptance and agency approval.<br/>Until then: the separate Oracle Forms client, same named account.<br/>Every report is requested in Oracle Forms until the wave 3 reporting screen opens,<br/>even one whose replacement has passed parity. The .NET worker never takes those jobs."]
+    direction LR
+    C["Sample, remainder<br/>Police reports,<br/>Crown cases,<br/>assessment"]:::target --> D["Domain wave 1<br/>Crown intake<br/>and review"]:::target --> E["Domain wave 2<br/>Court screens,<br/>documents for<br/>police and Crown"]:::target --> F["Domain wave 3<br/>Records, audit,<br/>and the reporting<br/>screen, which takes<br/>report requests and<br/>shows their status"]:::target --> G["Cross-cutting<br/>Home, queue,<br/>menu, access<br/>administration"]:::target
   end
-  subgraph S3["Closing phases"]
-    direction TB
-    G["Cross-cutting<br/>Web adds home, queue, menu,<br/>access administration"]:::target --> H["Retirement<br/>Web client only,<br/>agency by agency"]:::rest
+  subgraph S3["Each agency's own step: switching off Oracle Forms"]
+    direction LR
+    H["Retirement<br/>Web client only, agency by agency, after M-10 and<br/>parity sign-off for every module the agency runs"]:::rest
   end
   S1 --> S2 --> S3
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
