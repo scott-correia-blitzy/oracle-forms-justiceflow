@@ -1,0 +1,25 @@
+---
+title: "How one agency adopts the web client"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 30
+    rankSpacing: 45
+---
+flowchart TB
+  subgraph S1["For each module"]
+    direction LR
+    A["1. Module accepted<br/>in its phase"]:::target --> B["2. Agency reviewers<br/>approve it"]:::target --> C["3. Module opens in the<br/>agency's web navigation"]:::target
+  end
+  subgraph S2["While some modules wait"]
+    direction LR
+    D["4. Users work in the web client<br/>on the same packages and tables"]:::target --> E["5. Waiting modules open<br/>in Oracle Forms"]:::sample --> W["Way back: withdraw the<br/>module, use Oracle Forms"]:::sample
+  end
+  subgraph S3["For the agency"]
+    direction LR
+    F["6. Every module it runs<br/>has parity sign-off"]:::target --> G["7. Oracle Forms is switched<br/>off for the agency"]:::rest
+  end
+  S1 --> S2 --> S3
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

@@ -1,0 +1,113 @@
+name,namespace,access,module,source_file,source_lines,reference_count,target_mapping
+CURSOR_BLOCK,SYSTEM,read,JF_POLICE_REPORT,forms/xml/jf_police_report_fmb.xml,167,1,The React feature tracks edits to support the unsaved-changes prompt in web/shell.
+CURSOR_BLOCK,SYSTEM,read,JF_REGISTRY,forms/xml/jf_registry_fmb.xml,140,1,The React feature tracks edits to support the unsaved-changes prompt in web/shell.
+CURSOR_BLOCK,SYSTEM,read,jf_common,forms/jf_common.pld,480,1,The React feature tracks edits to support the unsaved-changes prompt in web/shell.
+CURSOR_ITEM,SYSTEM,read,JF_DOCUMENTS,forms/xml/jf_documents_fmb.xml,150,1,The React feature tracks edits to support the unsaved-changes prompt in web/shell.
+CURSOR_ITEM,SYSTEM,read,jf_common,forms/jf_common.pld,124; 210; 477,3,The React feature tracks edits to support the unsaved-changes prompt in web/shell.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_ACCESS_ADMIN,forms/xml/jf_access_admin_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_ASSESSMENT,forms/xml/jf_assessment_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_AUDIT,forms/xml/jf_audit_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_CALENDAR,forms/xml/jf_calendar_fmb.xml,10; 59,3,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_CASE,forms/xml/jf_case_fmb.xml,11; 19; 22; 47,4,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_DOCUMENTS,forms/xml/jf_documents_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_HEARING,forms/xml/jf_hearing_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_HOME,forms/xml/jf_home_fmb.xml,10; 18,2,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_INTAKE,forms/xml/jf_intake_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_POLICE_REPORT,forms/xml/jf_police_report_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_QUEUE,forms/xml/jf_queue_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_RECORDS,forms/xml/jf_records_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_REGISTRY,forms/xml/jf_registry_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_REPORTS,forms/xml/jf_reports_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT,SYSTEM,read,JF_REVIEW,forms/xml/jf_review_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_ACCESS_ADMIN,forms/xml/jf_access_admin_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_ASSESSMENT,forms/xml/jf_assessment_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_AUDIT,forms/xml/jf_audit_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_CALENDAR,forms/xml/jf_calendar_fmb.xml,10; 59,2,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_CASE,forms/xml/jf_case_fmb.xml,11; 19; 22; 47,4,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_DOCUMENTS,forms/xml/jf_documents_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_HEARING,forms/xml/jf_hearing_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_HOME,forms/xml/jf_home_fmb.xml,10; 18,2,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_INTAKE,forms/xml/jf_intake_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_POLICE_REPORT,forms/xml/jf_police_report_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_QUEUE,forms/xml/jf_queue_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_RECORDS,forms/xml/jf_records_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_REGISTRY,forms/xml/jf_registry_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_REPORTS,forms/xml/jf_reports_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+CUSTOM_ITEM_EVENT_PARAMETERS,SYSTEM,read,JF_REVIEW,forms/xml/jf_review_fmb.xml,10,1,The hosting React feature handles a typed component callback and its payload.
+LAST_RECORD,SYSTEM,read,JF_CALENDAR,forms/xml/jf_calendar_fmb.xml,148,1,web/features/court-operations detects the end of the loaded list.
+RECORD_STATUS,SYSTEM,read,jf_common,forms/jf_common.pld,478; 479,2,The React feature tracks edits to support the unsaved-changes prompt in web/shell.
+JF_CORR_ID,GLOBAL,read,JF_CASE,forms/xml/jf_case_fmb.xml,86; 87,2,The route and web/shell hold the selected case reference.
+JF_CORR_ID,GLOBAL,write,JF_CASE,forms/xml/jf_case_fmb.xml,39; 84; 87,4,The route and web/shell hold the selected case reference.
+JF_CORR_ID,GLOBAL,write,JF_HOME,forms/xml/jf_home_fmb.xml,24; 50,2,The route and web/shell hold the selected case reference.
+JF_CORR_ID,GLOBAL,write,JF_QUEUE,forms/xml/jf_queue_fmb.xml,29; 58,2,The route and web/shell hold the selected case reference.
+JF_CORR_ID,GLOBAL,write,jf_common,forms/jf_common.pld,405; 549,2,The route and web/shell hold the selected case reference.
+JF_DIRTY,GLOBAL,read,jf_common,forms/jf_common.pld,474; 508,2,web/shell holds the unsaved-changes flag.
+JF_DIRTY,GLOBAL,write,jf_common,forms/jf_common.pld,111; 113; 115; 404; 473; 555; 580,7,web/shell holds the unsaved-changes flag.
+JF_UI_TRACE,GLOBAL,write,JF_ACCESS_ADMIN,forms/xml/jf_access_admin_fmb.xml,243,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_ASSESSMENT,forms/xml/jf_assessment_fmb.xml,153,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_AUDIT,forms/xml/jf_audit_fmb.xml,69,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_CALENDAR,forms/xml/jf_calendar_fmb.xml,153,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_CASE,forms/xml/jf_case_fmb.xml,87,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_DOCUMENTS,forms/xml/jf_documents_fmb.xml,157,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_HEARING,forms/xml/jf_hearing_fmb.xml,163,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_HOME,forms/xml/jf_home_fmb.xml,53,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_INTAKE,forms/xml/jf_intake_fmb.xml,97,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_POLICE_REPORT,forms/xml/jf_police_report_fmb.xml,168,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_QUEUE,forms/xml/jf_queue_fmb.xml,61,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_RECORDS,forms/xml/jf_records_fmb.xml,163,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_REGISTRY,forms/xml/jf_registry_fmb.xml,141,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_REPORTS,forms/xml/jf_reports_fmb.xml,86,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,JF_REVIEW,forms/xml/jf_review_fmb.xml,110,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,read,jf_common,forms/jf_common.pld,407,1,The diagnostic switch stays off by default pending a decision on central logging.
+JF_UI_TRACE,GLOBAL,write,jf_common,forms/jf_common.pld,406; 561,2,The diagnostic switch stays off by default pending a decision on central logging.
+CORR_ID,PARAMETER,read,JF_CASE,forms/xml/jf_case_fmb.xml,87,2,The route and web/shell hold the selected case reference.
+UI_TRACE,PARAMETER,read,JF_ACCESS_ADMIN,forms/xml/jf_access_admin_fmb.xml,243,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_ASSESSMENT,forms/xml/jf_assessment_fmb.xml,153,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_AUDIT,forms/xml/jf_audit_fmb.xml,69,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_CALENDAR,forms/xml/jf_calendar_fmb.xml,153,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_CASE,forms/xml/jf_case_fmb.xml,87,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_DOCUMENTS,forms/xml/jf_documents_fmb.xml,157,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_HEARING,forms/xml/jf_hearing_fmb.xml,163,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_HOME,forms/xml/jf_home_fmb.xml,53,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_INTAKE,forms/xml/jf_intake_fmb.xml,97,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_POLICE_REPORT,forms/xml/jf_police_report_fmb.xml,168,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_QUEUE,forms/xml/jf_queue_fmb.xml,61,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_RECORDS,forms/xml/jf_records_fmb.xml,163,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_REGISTRY,forms/xml/jf_registry_fmb.xml,141,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_REPORTS,forms/xml/jf_reports_fmb.xml,86,1,The diagnostic switch stays off by default pending a decision on central logging.
+UI_TRACE,PARAMETER,read,JF_REVIEW,forms/xml/jf_review_fmb.xml,110,1,The diagnostic switch stays off by default pending a decision on central logging.
+SESSION_USER,USERENV,read,sql/04_sec_pkg_and_vpd.sql,sql/04_sec_pkg_and_vpd.sql,465; 467; 523; 558; 602; 646; 682; 729,8,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/07_api_types_and_core.sql,sql/07_api_types_and_core.sql,639; 745; 793; 847; 987; 2058; 2850,7,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/08_api_court_and_ops.sql,sql/08_api_court_and_ops.sql,460; 492; 816; 1377; 1404; 1443; 1488; 1578; 2148,9,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/11_api_casework.sql,sql/11_api_casework.sql,265,1,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/12_api_handoff.sql,sql/12_api_handoff.sql,1192,1,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,74; 81; 211,3,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/14_api_handoff_trusted.sql,sql/14_api_handoff_trusted.sql,168; 417; 430; 722; 1545; 1951; 2086; 2410,8,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/16_api_gaps.sql,sql/16_api_gaps.sql,368,1,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/18_end_session.sql,sql/18_end_session.sql,33; 93,2,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/19_fix_document_digest_chunk.sql,sql/19_fix_document_digest_chunk.sql,33; 100; 133; 167,4,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/20_report_datasets.sql,sql/20_report_datasets.sql,64; 106; 522; 572; 620,5,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+SESSION_USER,USERENV,read,sql/22_process_bar_api.sql,sql/22_process_bar_api.sql,53; 217,2,Packages retain SESSION_USER as the source of caller identity. JusticeFlow.Data opens and checks named-user proxy connections. JF_REPORT_SVC connects directly.
+ACTIVE_CLAIM,JF_RPT_CTX,read,sql/04_sec_pkg_and_vpd.sql,sql/04_sec_pkg_and_vpd.sql,512,1,The context stays in Oracle. JF_REPORT_API.CLAIM_JOB sets it for the JusticeFlow.Reporting worker.
+ACTIVE_CLAIM,JF_RPT_CTX,write,sql/04_sec_pkg_and_vpd.sql,sql/04_sec_pkg_and_vpd.sql,475; 483,2,The context stays in Oracle. JF_REPORT_API.CLAIM_JOB sets it for the JusticeFlow.Reporting worker.
+JOB_ID,JF_RPT_CTX,write,sql/04_sec_pkg_and_vpd.sql,sql/04_sec_pkg_and_vpd.sql,476; 483,2,The context stays in Oracle. JF_REPORT_API.CLAIM_JOB sets it for the JusticeFlow.Reporting worker.
+REQ_PID,JF_RPT_CTX,read,sql/04_sec_pkg_and_vpd.sql,sql/04_sec_pkg_and_vpd.sql,513; 514,2,The context stays in Oracle. JF_REPORT_API.CLAIM_JOB sets it for the JusticeFlow.Reporting worker.
+REQ_PID,JF_RPT_CTX,write,sql/04_sec_pkg_and_vpd.sql,sql/04_sec_pkg_and_vpd.sql,477; 483,2,The context stays in Oracle. JF_REPORT_API.CLAIM_JOB sets it for the JusticeFlow.Reporting worker.
+CORRELATION_ID,JF_HANDOFF_CTX,read,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,226,1,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+CORRELATION_ID,JF_HANDOFF_CTX,write,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,67; 72; 100; 145,4,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+EVENT_ID,JF_HANDOFF_CTX,write,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,67; 72; 100; 141,4,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+OP,JF_HANDOFF_CTX,read,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,218,1,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+OP,JF_HANDOFF_CTX,write,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,67; 72; 100; 139,4,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+REGION_ID,JF_HANDOFF_CTX,read,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,225,1,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+REGION_ID,JF_HANDOFF_CTX,write,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,67; 72; 100; 144,4,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+REPORT_ID,JF_HANDOFF_CTX,read,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,224,1,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+REPORT_ID,JF_HANDOFF_CTX,write,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,67; 72; 100; 142,4,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+REPORT_VERSION_ID,JF_HANDOFF_CTX,write,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,67; 72; 100; 143,4,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+SET_AT,JF_HANDOFF_CTX,read,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,222,1,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+SET_AT,JF_HANDOFF_CTX,write,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,67; 72; 100; 148,4,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+TIER,JF_HANDOFF_CTX,read,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,227,1,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+TIER,JF_HANDOFF_CTX,write,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,67; 72; 100; 146,4,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+TXN,JF_HANDOFF_CTX,read,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,220,1,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+TXN,JF_HANDOFF_CTX,write,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,67; 72; 100; 147,4,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+USER,JF_HANDOFF_CTX,read,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,219,1,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.
+USER,JF_HANDOFF_CTX,write,sql/13_trusted_handoff_security.sql,sql/13_trusted_handoff_security.sql,67; 72; 100; 140,4,JF_HANDOFF_PKG retains this context inside the certifying transaction. No .NET code sets it.

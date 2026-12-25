@@ -1,0 +1,28 @@
+---
+title: "Phases from proof slice to retirement"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 45
+    rankSpacing: 30
+    subGraphTitleMargin:
+      top: 4
+      bottom: 8
+---
+flowchart TB
+  subgraph R1["First project"]
+    direction LR
+    A["Proof slice<br/>M-01, M-02"]:::sample -->|"after M-02"| B["Sample, first pass<br/>M-03"]:::sample -->|"after M-03"| C["Sample, remainder<br/>M-04, M-05"]:::sample
+  end
+  subgraph R2["Domain waves"]
+    direction LR
+    D["Wave 1: Casework &<br/>Charge Assessment<br/>M-06"]:::target -->|"after M-06"| E["Wave 2: Court Operations<br/>& Scheduling<br/>M-07"]:::target -->|"after M-07"| F["Wave 3: Records, Audit<br/>& Reporting<br/>M-08"]:::target
+  end
+  subgraph R3["Closing phases"]
+    direction LR
+    G["Cross-cutting<br/>starts after M-02<br/>beside the other phases<br/>M-09"]:::rest -->|"after M-09"| H["Retirement of Oracle Forms 14c<br/>and Oracle Reports<br/>M-10"]:::rest
+  end
+  R1 -->|"after M-05"| R2 -->|"after M-08, cross-cutting closes"| R3
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
