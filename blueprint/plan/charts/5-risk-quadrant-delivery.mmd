@@ -1,0 +1,28 @@
+---
+title: "Delivery and integration risks by severity and likelihood"
+config:
+  quadrantChart:
+    chartWidth: 700
+    chartHeight: 560
+    titleFontSize: 18
+    quadrantLabelFontSize: 14
+    pointLabelFontSize: 14
+    pointRadius: 6
+    pointTextPadding: 10
+    xAxisLabelFontSize: 14
+    yAxisLabelFontSize: 14
+---
+quadrantChart
+  x-axis "Likelihood Low" --> "Likelihood Medium or High"
+  y-axis "Severity Medium or Low" --> "Severity High"
+  quadrant-1 "Prevent first"
+  quadrant-2 "Prepare a response"
+  quadrant-3 "Watch"
+  quadrant-4 "Reduce"
+  "R-08": [0.58, 0.62]
+  "R-14": [0.66, 0.71]
+  "R-15": [0.74, 0.8]
+  "R-10": [0.25, 0.7]
+  "R-11": [0.66, 0.32]
+  "R-09 (severity Low)": [0.66, 0.12]
+  "R-07": [0.25, 0.25]

@@ -1,0 +1,30 @@
+---
+title: "Technical risks by severity and likelihood"
+config:
+  quadrantChart:
+    chartWidth: 700
+    chartHeight: 560
+    titleFontSize: 18
+    quadrantLabelFontSize: 14
+    pointLabelFontSize: 14
+    pointRadius: 6
+    pointTextPadding: 10
+    xAxisLabelFontSize: 14
+    yAxisLabelFontSize: 14
+---
+quadrantChart
+  x-axis "Likelihood Low" --> "Likelihood Medium or High"
+  y-axis "Severity Medium or Low" --> "Severity High"
+  quadrant-1 "Prevent first"
+  quadrant-2 "Prepare a response"
+  quadrant-3 "Watch"
+  quadrant-4 "Reduce"
+  "R-01": [0.58, 0.62]
+  "R-02": [0.66, 0.69]
+  "R-06": [0.74, 0.76]
+  "R-12 (likelihood High)": [0.86, 0.86]
+  "R-16": [0.25, 0.7]
+  "R-03": [0.58, 0.14]
+  "R-04": [0.66, 0.23]
+  "R-05": [0.74, 0.32]
+  "R-13": [0.25, 0.25]

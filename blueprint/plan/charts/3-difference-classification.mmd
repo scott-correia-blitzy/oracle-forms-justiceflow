@@ -1,0 +1,20 @@
+---
+title: "How a difference is classified"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 40
+    rankSpacing: 38
+---
+flowchart TB
+  C["Compare the case"]:::target --> Q1{{"Equal in every compared aspect?"}}
+  Q1 -->|"yes"| M["Match"]:::target
+  Q1 -->|"no"| Q2{{"Listed as an allowed difference?"}}
+  Q2 -->|"no"| D["Defect:<br/>case stays open"]:::sample
+  D -->|"compare again<br/>after the fix"| C
+  Q2 -->|"yes"| Q3{{"Confirmed by the customer?"}}
+  Q3 -->|"yes"| K["Confirmed<br/>difference"]:::target
+  Q3 -->|"no"| W["Case waits for<br/>the decision"]:::rest
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

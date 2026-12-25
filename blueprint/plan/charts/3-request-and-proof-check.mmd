@@ -1,0 +1,25 @@
+---
+title: "One charge decision and its parity check"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 25
+    rankSpacing: 30
+---
+flowchart TB
+  subgraph W["Web client, on its own test database"]
+    direction LR
+    W1["1. web/features/casework<br/>sends decision, reason<br/>code and text"]:::target --> W2["2. JusticeFlow.Api<br/>receives the typed<br/>command"]:::target --> W3["3. JusticeFlow.ChargeAssessment<br/>starts the unit<br/>of work"]:::target
+  end
+  subgraph V["Same request, database side"]
+    direction LR
+    W4["4. JusticeFlow.Data<br/>checks the named user,<br/>opens the transaction"]:::target --> W5["5. JF_CROWN_API<br/>checks role and access,<br/>writes the decision"]:::rest --> W6["6. JusticeFlow.Data<br/>commits or rolls back,<br/>logs the outcome"]:::target
+  end
+  subgraph X["Parity check"]
+    direction LR
+    F1["7. Oracle Forms, own test<br/>database: same user,<br/>same step"]:::sample --> P1["8. JusticeFlow.ParityHarness<br/>compares screen, package<br/>results, rows and audit"]:::target --> P2["9. Case record:<br/>match or open<br/>difference"]:::target
+  end
+  W --> V --> X
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

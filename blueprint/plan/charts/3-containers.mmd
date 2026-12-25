@@ -1,0 +1,46 @@
+---
+title: "Containers of the whole target"
+config:
+  flowchart:
+    wrappingWidth: 340
+    padding: 8
+    nodeSpacing: 12
+    rankSpacing: 22
+    subGraphTitleMargin:
+      top: 4
+      bottom: 8
+---
+flowchart TB
+  U["Named users of every agency"]
+  subgraph WEB["React web client"]
+    direction TB
+    SH["web/shell"]:::target ~~~ CO["web/components"]:::target
+    FC["web/features/<br/>casework"]:::target ~~~ FP["web/features/<br/>police-reporting"]:::target
+    FO["web/features/<br/>court-operations"]:::target ~~~ FR["web/features/<br/>records"]:::target
+    FT["web/features/<br/>reporting"]:::target ~~~ FA["web/features/<br/>access-administration"]:::target
+  end
+  subgraph NET[".NET services"]
+    direction TB
+    API["JusticeFlow.Api"]:::target
+    subgraph SVC["Services of the domains"]
+      direction TB
+      CW["JusticeFlow.<br/>Casework"]:::target ~~~ CT["JusticeFlow.<br/>CourtOperations"]:::target
+      CA["JusticeFlow.<br/>ChargeAssessment"]:::target ~~~ RE["JusticeFlow.<br/>Records"]:::target
+      PR["JusticeFlow.<br/>PoliceReporting"]:::target --> HO["JusticeFlow.<br/>Handoff"]:::target
+      RP["JusticeFlow.<br/>Reporting"]:::target ~~~ AA["JusticeFlow.<br/>AccessAdministration"]:::target
+    end
+    subgraph ACC["Database access and identity"]
+      direction LR
+      DA["JusticeFlow.Data"]:::target --> SE["JusticeFlow.Sessions"]:::target
+    end
+    API --> SVC --> ACC
+  end
+  subgraph ORA["Retained Oracle Database"]
+    direction LR
+    PK["JF_API<br/>packages"]:::rest --> SC["JF_SEC packages<br/>and row filters"]:::rest --> TB["Tables of JF_DATA<br/>and JF_SEC"]:::rest
+  end
+  PH["JusticeFlow.<br/>ParityHarness,<br/>verification only"]:::target
+  U --> WEB --> NET --> ORA
+  PH --> NET
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

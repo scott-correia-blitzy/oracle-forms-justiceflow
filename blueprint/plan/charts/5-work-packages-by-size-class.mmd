@@ -1,0 +1,22 @@
+---
+title: "Sample work packages by size class"
+config:
+  xyChart:
+    width: 700
+    height: 216
+    titleFontSize: 18
+    xAxis:
+      labelFontSize: 14
+    yAxis:
+      labelFontSize: 14
+      titleFontSize: 14
+      showLabel: false
+      showTick: false
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#E69F00"
+---
+xychart horizontal
+  x-axis ["S (2)", "M (3)", "L (1)", "XL (0)"]
+  y-axis "Work packages" 0 --> 4
+  bar [2, 3, 1, 0]

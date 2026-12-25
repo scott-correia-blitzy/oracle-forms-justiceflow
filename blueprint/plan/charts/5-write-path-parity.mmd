@@ -1,0 +1,30 @@
+---
+title: "Write-path and transaction parity method"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 40
+    rankSpacing: 28
+    subGraphTitleMargin:
+      top: 4
+      bottom: 8
+---
+flowchart TB
+  S["1. Same synthetic data<br/>in two test databases"]:::target
+  subgraph RUN["Same named user, same steps, transcript recorded"]
+    direction LR
+    F["2. Oracle Forms run"]:::sample ~~~ W["3. Web client run"]:::target
+  end
+  subgraph OBS["After each committed step"]
+    direction LR
+    P["4. Package reads<br/>by the same user"]:::target ~~~ V["5. Rows of 22 views,<br/>before and after"]:::target
+  end
+  subgraph CMP["Comparison"]
+    direction LR
+    B["6. Business rows paired<br/>by step, parent<br/>and entered values"]:::target ~~~ A["7. Audit rows<br/>compared apart"]:::target ~~~ X["8. Values no path can<br/>read: listed as<br/>not compared"]:::rest
+  end
+  R["9. Case record for the reviewers"]:::target
+  S --> RUN --> OBS --> CMP --> R
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
