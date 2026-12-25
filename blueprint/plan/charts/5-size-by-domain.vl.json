@@ -1,0 +1,116 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Lines of code by domain and module",
+    "fontSize": 18,
+    "fontWeight": "normal",
+    "color": "#000000",
+    "anchor": "middle",
+    "frame": "bounds",
+    "offset": 12
+  },
+  "description": "Lines of code by domain and module",
+  "background": "white",
+  "usermeta": {
+    "category": "domain",
+    "series": "disposition",
+    "value": "lines",
+    "label": "module",
+    "number": "no",
+    "role": {"Sample": "sample", "Other code replaced": "target", "SQL retained": "rest"}
+  },
+  "data": {
+    "values": [
+      {"no": 1, "domain": "Casework & Charge Assessment", "module": "sql/07_api_types_and_core.sql", "lines": 3477, "disposition": "Sample"},
+      {"no": 2, "domain": "Casework & Charge Assessment", "module": "sql/14_api_handoff_trusted.sql", "lines": 2434, "disposition": "Sample"},
+      {"no": 3, "domain": "Casework & Charge Assessment", "module": "sql/12_api_handoff.sql", "lines": 1553, "disposition": "Sample"},
+      {"no": 4, "domain": "Casework & Charge Assessment", "module": "sql/11_api_casework.sql", "lines": 1272, "disposition": "Sample"},
+      {"no": 5, "domain": "Casework & Charge Assessment", "module": "JfActivityTimeline", "lines": 793, "disposition": "Other code replaced"},
+      {"no": 6, "domain": "Casework & Charge Assessment", "module": "sql/04_sec_pkg_and_vpd.sql", "lines": 754, "disposition": "Sample"},
+      {"no": 7, "domain": "Casework & Charge Assessment", "module": "jf_common", "lines": 656, "disposition": "Sample"},
+      {"no": 8, "domain": "Casework & Charge Assessment", "module": "Rest of the sample", "lines": 1024, "disposition": "Sample"},
+      {"no": 9, "domain": "Casework & Charge Assessment", "module": "Other code replaced", "lines": 399, "disposition": "Other code replaced"},
+      {"no": 10, "domain": "Court Operations & Scheduling", "module": "sql/08_api_court_and_ops.sql", "lines": 2521, "disposition": "SQL retained"},
+      {"no": 11, "domain": "Court Operations & Scheduling", "module": "sql/10_api_workspace.sql", "lines": 1766, "disposition": "SQL retained"},
+      {"no": 12, "domain": "Court Operations & Scheduling", "module": "sql/16_api_gaps.sql", "lines": 1758, "disposition": "SQL retained"},
+      {"no": 13, "domain": "Court Operations & Scheduling", "module": "JfSchedulerCalendar", "lines": 1752, "disposition": "Other code replaced"},
+      {"no": 14, "domain": "Court Operations & Scheduling", "module": "Other code replaced", "lines": 1033, "disposition": "Other code replaced"},
+      {"no": 15, "domain": "Court Operations & Scheduling", "module": "SQL retained", "lines": 235, "disposition": "SQL retained"},
+      {"no": 16, "domain": "Records, Audit & Reporting", "module": "sql/20_report_datasets.sql", "lines": 650, "disposition": "SQL retained"},
+      {"no": 17, "domain": "Records, Audit & Reporting", "module": "Other code replaced", "lines": 673, "disposition": "Other code replaced"},
+      {"no": 18, "domain": "Shared Platform, Navigation & Access Administration", "module": "sql/03_data_tables.sql", "lines": 823, "disposition": "SQL retained"},
+      {"no": 19, "domain": "Shared Platform, Navigation & Access Administration", "module": "JfSideNav", "lines": 726, "disposition": "Other code replaced"},
+      {"no": 20, "domain": "Shared Platform, Navigation & Access Administration", "module": "JfMetricCards", "lines": 511, "disposition": "Other code replaced"},
+      {"no": 21, "domain": "Shared Platform, Navigation & Access Administration", "module": "Other code replaced", "lines": 1225, "disposition": "Other code replaced"},
+      {"no": 22, "domain": "Shared Platform, Navigation & Access Administration", "module": "SQL retained", "lines": 1819, "disposition": "SQL retained"}
+    ]
+  },
+  "width": 690,
+  "height": {"step": 66},
+  "layer": [
+    {
+      "mark": {"type": "bar", "height": 32, "yOffset": 10, "stroke": "#000000", "strokeWidth": 1},
+      "encoding": {
+        "y": {
+          "field": "domain", "type": "nominal", "axis": null,
+          "sort": ["Casework & Charge Assessment", "Court Operations & Scheduling", "Records, Audit & Reporting", "Shared Platform, Navigation & Access Administration"]
+        },
+        "x": {"field": "lines", "type": "quantitative", "title": "Lines of code", "stack": "zero", "scale": {"domain": [0, 13000], "nice": false}},
+        "order": {"field": "no", "type": "ordinal"},
+        "detail": {"field": "no"},
+        "color": {
+          "field": "disposition", "type": "nominal", "title": null,
+          "scale": {"domain": ["Sample", "Other code replaced", "SQL retained"], "range": ["#E69F00", "#0072B2", "#BFBFBF"]}
+        }
+      }
+    },
+    {
+      "mark": {"type": "text", "fontWeight": "bold", "fontSize": 13, "yOffset": 10},
+      "encoding": {
+        "y": {
+          "field": "domain", "type": "nominal", "axis": null,
+          "sort": ["Casework & Charge Assessment", "Court Operations & Scheduling", "Records, Audit & Reporting", "Shared Platform, Navigation & Access Administration"]
+        },
+        "x": {"field": "lines", "type": "quantitative", "title": "Lines of code", "stack": "zero", "bandPosition": 0.5, "scale": {"domain": [0, 13000], "nice": false}},
+        "order": {"field": "no", "type": "ordinal"},
+        "detail": {"field": "no"},
+        "text": {"condition": {"test": "datum.lines >= 300", "field": "no"}, "value": ""}
+      }
+    },
+    {
+      "mark": {"type": "text", "fontWeight": "bold", "fontSize": 13, "yOffset": 10, "align": "left", "dx": 5},
+      "encoding": {
+        "y": {
+          "field": "domain", "type": "nominal", "axis": null,
+          "sort": ["Casework & Charge Assessment", "Court Operations & Scheduling", "Records, Audit & Reporting", "Shared Platform, Navigation & Access Administration"]
+        },
+        "x": {"field": "lines", "type": "quantitative", "title": "Lines of code", "stack": "zero", "scale": {"domain": [0, 13000], "nice": false}},
+        "order": {"field": "no", "type": "ordinal"},
+        "detail": {"field": "no"},
+        "text": {"condition": {"test": "datum.lines < 300", "field": "no"}, "value": ""}
+      }
+    },
+    {
+      "transform": [
+        {"aggregate": [{"op": "sum", "field": "lines", "as": "total"}], "groupby": ["domain"]},
+        {"calculate": "datum.domain + ', ' + format(datum.total, ',')", "as": "head"}
+      ],
+      "mark": {"type": "text", "align": "left", "yOffset": -17},
+      "encoding": {
+        "y": {
+          "field": "domain", "type": "nominal", "axis": null,
+          "sort": ["Casework & Charge Assessment", "Court Operations & Scheduling", "Records, Audit & Reporting", "Shared Platform, Navigation & Access Administration"]
+        },
+        "x": {"datum": 0, "type": "quantitative"},
+        "text": {"field": "head"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Liberation Sans, Arial, sans-serif",
+    "axis": {"labelFontSize": 14, "titleFontSize": 14, "labelColor": "#000000", "titleColor": "#000000", "gridColor": "#E5E5E5"},
+    "legend": {"labelFontSize": 14, "titleFontSize": 14, "labelColor": "#000000", "titleColor": "#000000", "orient": "top", "labelLimit": 400},
+    "text": {"fontSize": 14, "color": "#000000"},
+    "view": {"stroke": null}
+  }
+}
