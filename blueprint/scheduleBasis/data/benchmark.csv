@@ -7,9 +7,13 @@ Shared PL/SQL libraries,1,libraries,Schedule inputs of the request
 Oracle Reports XML definitions,6,reports,Schedule inputs of the request
 SQL files,23,files,Schedule inputs of the request
 PL/SQL packages,23,packages,Schedule inputs of the request
+PL/SQL package schemas,"JF_API, JF_SEC",,Schedule inputs of the request
 Oracle tables,62,tables,Schedule inputs of the request
+Oracle table schemas,"JF_DATA, JF_SEC",,Schedule inputs of the request
 Verification views,22,views,Schedule inputs of the request
+Verification view schema,JF_VERIFY_V,,Schedule inputs of the request
 VPD policies,7,policies,Schedule inputs of the request
+Objects retained in Oracle Database,"all tables, verification views, PL/SQL packages and VPD policies",,Schedule inputs of the request
 Java components,6,components,Schedule inputs of the request
 Java files,23,files,Schedule inputs of the request
 Benchmark slice base,88000,lines,Schedule inputs of the request
@@ -24,24 +28,39 @@ Benchmark hours without Blitzy,8916,person-hours per slice,Schedule inputs of th
 First project,Casework and Charge Assessment,,Schedule inputs of the request
 First project lines,11170,lines,Schedule inputs of the request
 First project code files,12,files,Schedule inputs of the request
+First project FormModules,3,modules,Schedule inputs of the request
+First project FormModule files,"forms/xml/jf_case_fmb.xml, forms/xml/jf_assessment_fmb.xml, forms/xml/jf_police_report_fmb.xml",,Schedule inputs of the request
 First project Forms2XML lines,543,lines,Schedule inputs of the request
+First project shared library file,forms/jf_common.pld,,Schedule inputs of the request
 First project shared library lines,656,lines,Schedule inputs of the request
+First project report,JF_RPT_CROWN_PIPELINE,,Schedule inputs of the request
+First project report file,reports/xml/jf_rpt_crown_pipeline.xml,,Schedule inputs of the request
 First project report lines,140,lines,Schedule inputs of the request
+First project SQL files,"sql/04_sec_pkg_and_vpd.sql, sql/06_enable_vpd.sql, sql/07_api_types_and_core.sql, sql/11_api_casework.sql, sql/12_api_handoff.sql, sql/13_trusted_handoff_security.sql, sql/14_api_handoff_trusted.sql",,Schedule inputs of the request
+First project SQL counting rule,each file counted whole although some also hold objects outside the sample,,Schedule inputs of the request
 First project SQL lines,9831,lines,Schedule inputs of the request
 First project closing milestone,M-05,,Schedule inputs of the request
 Target stack,"idiomatic .NET backend services (strongly typed Oracle data access via ODP.NET / Dapper, explicit transaction boundaries replacing FORMS_DDL commits, VPD session context propagation) and a React web client (replacing 15 FormModules, 1 MenuModule, and 6 Swing Java Beans / PJCs) backed by the retained Oracle Database schemas and JF_API PL/SQL packages, on the dev branch",,Schedule inputs of the request
 Phase 1 span without Blitzy,1 to 2,months,Schedule inputs of the request
 Phase 1 fixed hours without Blitzy,800,person-hours,Schedule inputs of the request
+Phase 1 hours basis without Blitzy,fixed only,,Schedule inputs of the request
 Phase 2 span without Blitzy,3 to 6,months,Schedule inputs of the request
 Phase 2 fixed hours without Blitzy,1200,person-hours,Schedule inputs of the request
+Phase 2 hours basis without Blitzy,fixed plus translation,,Schedule inputs of the request
 Phase 3 span without Blitzy,6 to 10,months,Schedule inputs of the request
 Phase 3 fixed hours without Blitzy,400,person-hours,Schedule inputs of the request
+Phase 3 hours basis without Blitzy,fixed plus translation,,Schedule inputs of the request
 Phase 4 span without Blitzy,10 to 12,months,Schedule inputs of the request
 Phase 4 fixed hours without Blitzy,1200,person-hours,Schedule inputs of the request
+Phase 4 hours basis without Blitzy,fixed only,,Schedule inputs of the request
 Phase 1 fixed hours with Blitzy,20,person-hours,Schedule inputs of the request
+Phase 1 hours basis with Blitzy,fixed only,,Schedule inputs of the request
 Phase 2 fixed hours with Blitzy,40,person-hours,Schedule inputs of the request
+Phase 2 hours basis with Blitzy,fixed plus translation,,Schedule inputs of the request
 Phase 3 fixed hours with Blitzy,20,person-hours,Schedule inputs of the request
+Phase 3 hours basis with Blitzy,fixed plus translation,,Schedule inputs of the request
 Phase 4 fixed hours with Blitzy,40,person-hours,Schedule inputs of the request
+Phase 4 hours basis with Blitzy,fixed only,,Schedule inputs of the request
 Phase 4 length with Blitzy,7,calendar days,Instruction given after the request
 Parallel pipelines,2,pipelines,Schedule inputs of the request
 Staffing,not given,,Schedule inputs of the request

@@ -128,10 +128,8 @@
     {
       "transform": [
         {
-          "stack": "rules",
-          "groupby": ["rule_family"],
-          "sort": [{"field": "order"}],
-          "as": ["segment_start", "segment_end"]
+          "joinaggregate": [{"op": "sum", "field": "rules", "as": "family_total"}],
+          "groupby": ["rule_family"]
         },
         {"filter": "datum.status === 'Not preserved'"}
       ],
@@ -157,7 +155,7 @@
           ],
           "title": null
         },
-        "x": {"field": "segment_end", "type": "quantitative", "title": "Business rules"},
+        "x": {"field": "family_total", "type": "quantitative", "title": "Business rules"},
         "text": {"field": "status", "type": "nominal"}
       }
     }
@@ -170,7 +168,9 @@
       "labelColor": "#000000",
       "titleColor": "#000000",
       "labelLimit": 370,
-      "gridColor": "#E5E5E5"
+      "gridColor": "#BFBFBF",
+      "domainColor": "#000000",
+      "tickColor": "#000000"
     },
     "legend": {
       "labelFontSize": 14,

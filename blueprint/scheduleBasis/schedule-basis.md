@@ -4,44 +4,106 @@ This record shows the arithmetic behind the Implementation plan and the question
 
 ## Benchmark inputs
 
-The [benchmark input ledger](data/benchmark.csv) holds all 49 inputs. The table shows the inputs used in the comparisons.
+The [benchmark input ledger](data/benchmark.csv) holds all 68 inputs, shown here in ledger order. Each cell of the four ledgers appears in this record. Shown cells differ from the files only by thousands separators and the \~ on rounded or approximate person-hours.
 
-| Input | Value | Unit |
-| --- | ---: | --- |
-| Codebase lines | 27,854 | lines |
-| Code files | 69 | files |
-| First project lines | 11,170 | lines |
-| First project code files | 12 | files |
-| Benchmark slice base | 88,000 | lines |
-| Benchmark slice low end | 85,000 | lines |
-| Benchmark slice high end | 90,000 | lines |
-| Benchmark duration | 13 | calendar days |
-| Benchmark reverse engineering stage | 2 | calendar days |
-| Benchmark target code completion stage | 7 | calendar days |
-| Benchmark compiler and parity closure stage | 4 | calendar days |
-| Benchmark hours with Blitzy | \~190 | person-hours per slice |
-| Benchmark hours without Blitzy | \~8,916 | person-hours per slice |
-| Phase 1 span without Blitzy | 1 to 2 | months |
-| Phase 2 span without Blitzy | 3 to 6 | months |
-| Phase 3 span without Blitzy | 6 to 10 | months |
-| Phase 4 span without Blitzy | 10 to 12 | months |
-| Phase 1 fixed hours without Blitzy | 800 | person-hours |
-| Phase 2 fixed hours without Blitzy | 1,200 | person-hours |
-| Phase 3 fixed hours without Blitzy | 400 | person-hours |
-| Phase 4 fixed hours without Blitzy | 1,200 | person-hours |
-| Phase 1 fixed hours with Blitzy | 20 | person-hours |
-| Phase 2 fixed hours with Blitzy | 40 | person-hours |
-| Phase 3 fixed hours with Blitzy | 20 | person-hours |
-| Phase 4 fixed hours with Blitzy | 40 | person-hours |
-| Phase 4 length with Blitzy | 7 | calendar days |
-| Parallel pipelines | 2 | pipelines |
-| Sequence step length | 2.5 | weeks |
+### Codebase and data estate
+
+| Input | Value | Unit | Source |
+| --- | --- | --- | --- |
+| Codebase lines | 27,854 | lines | Schedule inputs of the request |
+| Code files | 69 | files | Schedule inputs of the request |
+| FormModules | 15 | modules | Schedule inputs of the request |
+| MenuModules | 1 | modules | Schedule inputs of the request |
+| Shared PL/SQL libraries | 1 | libraries | Schedule inputs of the request |
+| Oracle Reports XML definitions | 6 | reports | Schedule inputs of the request |
+| SQL files | 23 | files | Schedule inputs of the request |
+| PL/SQL packages | 23 | packages | Schedule inputs of the request |
+| PL/SQL package schemas | JF_API, JF_SEC | | Schedule inputs of the request |
+| Oracle tables | 62 | tables | Schedule inputs of the request |
+| Oracle table schemas | JF_DATA, JF_SEC | | Schedule inputs of the request |
+| Verification views | 22 | views | Schedule inputs of the request |
+| Verification view schema | JF_VERIFY_V | | Schedule inputs of the request |
+| VPD policies | 7 | policies | Schedule inputs of the request |
+| Objects retained in Oracle Database | all tables, verification views, PL/SQL packages and VPD policies | | Schedule inputs of the request |
+| Java components | 6 | components | Schedule inputs of the request |
+| Java files | 23 | files | Schedule inputs of the request |
+
+### Benchmark slice
+
+| Input | Value | Unit | Source |
+| --- | ---: | --- | --- |
+| Benchmark slice base | 88,000 | lines | Schedule inputs of the request |
+| Benchmark slice low end | 85,000 | lines | Schedule inputs of the request |
+| Benchmark slice high end | 90,000 | lines | Schedule inputs of the request |
+| Benchmark duration | 13 | calendar days | Schedule inputs of the request |
+| Benchmark reverse engineering stage | 2 | calendar days | Schedule inputs of the request |
+| Benchmark target code completion stage | 7 | calendar days | Schedule inputs of the request |
+| Benchmark compiler and parity closure stage | 4 | calendar days | Schedule inputs of the request |
+| Benchmark hours with Blitzy | \~190 | person-hours per slice | Schedule inputs of the request |
+| Benchmark hours without Blitzy | \~8,916 | person-hours per slice | Schedule inputs of the request |
 
 The benchmark records a migration from MUMPS to Rust and PostgreSQL. The schedules apply that result to Oracle Forms, .NET and React as design intent, not as a measured JusticeFlow result.
 
+### First project and target stack
+
+| Input | Value | Unit | Source |
+| --- | --- | --- | --- |
+| First project | Casework and Charge Assessment | | Schedule inputs of the request |
+| First project lines | 11,170 | lines | Schedule inputs of the request |
+| First project code files | 12 | files | Schedule inputs of the request |
+| First project FormModules | 3 | modules | Schedule inputs of the request |
+| First project FormModule files | forms/xml/jf_case_fmb.xml, forms/xml/jf_assessment_fmb.xml, forms/xml/jf_police_report_fmb.xml | | Schedule inputs of the request |
+| First project Forms2XML lines | 543 | lines | Schedule inputs of the request |
+| First project shared library file | forms/jf_common.pld | | Schedule inputs of the request |
+| First project shared library lines | 656 | lines | Schedule inputs of the request |
+| First project report | JF_RPT_CROWN_PIPELINE | | Schedule inputs of the request |
+| First project report file | reports/xml/jf_rpt_crown_pipeline.xml | | Schedule inputs of the request |
+| First project report lines | 140 | lines | Schedule inputs of the request |
+| First project SQL files | sql/04_sec_pkg_and_vpd.sql, sql/06_enable_vpd.sql, sql/07_api_types_and_core.sql, sql/11_api_casework.sql, sql/12_api_handoff.sql, sql/13_trusted_handoff_security.sql, sql/14_api_handoff_trusted.sql | | Schedule inputs of the request |
+| First project SQL counting rule | each file counted whole although some also hold objects outside the sample | | Schedule inputs of the request |
+| First project SQL lines | 9,831 | lines | Schedule inputs of the request |
+| First project closing milestone | M-05 | | Schedule inputs of the request |
+| Target stack | idiomatic .NET backend services (strongly typed Oracle data access via ODP.NET / Dapper, explicit transaction boundaries replacing FORMS_DDL commits, VPD session context propagation) and a React web client (replacing 15 FormModules, 1 MenuModule, and 6 Swing Java Beans / PJCs) backed by the retained Oracle Database schemas and JF_API PL/SQL packages, on the dev branch | | Schedule inputs of the request |
+
+### Phase basis
+
+| Input | Value | Unit | Source |
+| --- | ---: | --- | --- |
+| Phase 1 span without Blitzy | 1 to 2 | months | Schedule inputs of the request |
+| Phase 1 fixed hours without Blitzy | \~800 | person-hours | Schedule inputs of the request |
+| Phase 1 hours basis without Blitzy | fixed only | | Schedule inputs of the request |
+| Phase 2 span without Blitzy | 3 to 6 | months | Schedule inputs of the request |
+| Phase 2 fixed hours without Blitzy | \~1,200 | person-hours | Schedule inputs of the request |
+| Phase 2 hours basis without Blitzy | fixed plus translation | | Schedule inputs of the request |
+| Phase 3 span without Blitzy | 6 to 10 | months | Schedule inputs of the request |
+| Phase 3 fixed hours without Blitzy | \~400 | person-hours | Schedule inputs of the request |
+| Phase 3 hours basis without Blitzy | fixed plus translation | | Schedule inputs of the request |
+| Phase 4 span without Blitzy | 10 to 12 | months | Schedule inputs of the request |
+| Phase 4 fixed hours without Blitzy | \~1,200 | person-hours | Schedule inputs of the request |
+| Phase 4 hours basis without Blitzy | fixed only | | Schedule inputs of the request |
+| Phase 1 fixed hours with Blitzy | \~20 | person-hours | Schedule inputs of the request |
+| Phase 1 hours basis with Blitzy | fixed only | | Schedule inputs of the request |
+| Phase 2 fixed hours with Blitzy | \~40 | person-hours | Schedule inputs of the request |
+| Phase 2 hours basis with Blitzy | fixed plus translation | | Schedule inputs of the request |
+| Phase 3 fixed hours with Blitzy | \~20 | person-hours | Schedule inputs of the request |
+| Phase 3 hours basis with Blitzy | fixed plus translation | | Schedule inputs of the request |
+| Phase 4 fixed hours with Blitzy | \~40 | person-hours | Schedule inputs of the request |
+| Phase 4 hours basis with Blitzy | fixed only | | Schedule inputs of the request |
+| Phase 4 length with Blitzy | 7 | calendar days | Instruction given after the request |
+
 A later instruction sets Phase 4 with Blitzy at 1 week, or 7 calendar days. This is a planning input, not a benchmark result.
 
-Staffing is not given. The input of 157 hours per FTE-month is unused, and the `fte` column stays empty.
+### Parameters and boundary
+
+| Input | Value | Unit | Source |
+| --- | --- | --- | --- |
+| Parallel pipelines | 2 | pipelines | Schedule inputs of the request |
+| Staffing | not given | | Schedule inputs of the request |
+| Hours per FTE-month | \~157 | person-hours | Schedule inputs of the request |
+| Sequence step length | 2.5 | weeks | Schedule inputs of the request |
+| Outside the boundary | Oracle Database migration or schema replacement (the Oracle database stays in place), agency UAT and legal/compliance sign-off gates, penetration testing, live agency production cutovers, screen layout or UX redesign beyond functional parity, and cloud hosting | | Schedule inputs of the request |
+
+Staffing is not given. The input of \~157 hours per FTE-month is unused, and the `fte` column stays empty.
 
 ## Slice-equivalent arithmetic
 
@@ -86,6 +148,15 @@ Round phase hours to the nearest 10 below 1,000, to 50 from 1,000 to 9,999, and 
 
 Months 3 to 6 runs from the start of Month 3 to the end of Month 6. Months 6 and 10 each belong to two phases. The phase lengths sum to 14.0 months, but elapsed time is 12.0 months because that sum counts both overlaps twice.
 
+The ledger rows for this approach follow. `start`, `finish` and `months` are elapsed months. Phases 1 and 4 have fixed hours only, so their slice and translation cells are empty. `fte` is empty because staffing is not given.
+
+| `phase` | `approach` | `start` | `finish` | `months` | `fixed_hours` | `slice_equivalents` | `hours_per_slice` | `translation_hours` | `person_hours` | `fte` | `milestones` |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| Phase 1 | Without Blitzy | 0.0 | 2.0 | 2.0 | \~800 | | | | \~800 | | M-01 |
+| Phase 2 | Without Blitzy | 2.0 | 6.0 | 4.0 | \~1,200 | 0.127 | \~8,916 | \~1,131.7 | \~2,350 | | M-02 to M-05 |
+| Phase 3 | Without Blitzy | 5.0 | 10.0 | 5.0 | \~400 | 0.190 | \~8,916 | \~1,690.4 | \~2,100 | | M-06 to M-09 |
+| Phase 4 | Without Blitzy | 9.0 | 12.0 | 3.0 | \~1,200 | | | | \~1,200 | | M-10 |
+
 ## With Blitzy phase sizing and cycle arithmetic
 
 The fixed inputs and full slice ratios give \~180 person-hours at all three slice sizes.
@@ -116,6 +187,15 @@ Weeks equal elapsed days ÷ 7, and months equal elapsed days ÷ 30.4. Convert ea
 
 Phase 4 closes at 26 + 7 = 33 days, or Week 4.7 (Month 1.1). Each sequence step is 2.5 weeks, or 17.5 days. The second window ends on day 35, but delivery ends on day 33, so it is only partly used. The window length does not set the elapsed duration.
 
+The ledger rows for this approach follow, with the same empty cells.
+
+| `phase` | `approach` | `start` | `finish` | `months` | `fixed_hours` | `slice_equivalents` | `hours_per_slice` | `translation_hours` | `person_hours` | `fte` | `milestones` |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| Phase 1 | With Blitzy | 0.0 | 0.1 | 0.1 | \~20 | | | | \~20 | | M-01 |
+| Phase 2 | With Blitzy | 0.1 | 0.4 | 0.4 | \~40 | 0.127 | \~190 | \~24.1 | \~60 | | M-02 to M-05 |
+| Phase 3 | With Blitzy | 0.4 | 0.9 | 0.4 | \~20 | 0.190 | \~190 | \~36.0 | \~60 | | M-06 to M-09 |
+| Phase 4 | With Blitzy | 0.9 | 1.1 | 0.2 | \~40 | | | | \~40 | | M-10 |
+
 ### Savings
 
 Subtract the rounded figures without rounding the difference again. Divide that difference by the Without Blitzy value and round the percentage to one decimal.
@@ -134,24 +214,24 @@ Subtract the rounded figures without rounding the difference again. Divide that 
 
 ## Milestone finishes under each approach
 
-Implementation plan, Implementation sequencing sets milestone order and gates. The [milestone finish ledger](data/milestone-finishes.csv) gives each exit criterion.
+Implementation plan, Implementation sequencing sets milestone order and gates. The [milestone finish ledger](data/milestone-finishes.csv) holds each milestone's step, workstream, finishes and exit criterion.
 
 **With Blitzy.** M-01 closes with reverse engineering on day 2, and M-10 closes with Phase 4 on day 33. Each other milestone takes one comparison day in ID order during closure, on days 10 to 13 or 23 to 26.
 
 **Without Blitzy.** Each phase's final milestone finishes at the phase end. Its milestones divide the interval since the previous phase's final milestone evenly.
 
-| Milestone | Workstream | Phase | Day with Blitzy | Step | With Blitzy | Without Blitzy |
-| --- | --- | ---: | ---: | ---: | --- | --- |
-| M-01 | Extraction and blueprint | 1 | 2 | 1 | Week 0.3 (Month 0.1) | Week 8.7 (Month 2.0) |
-| M-02 | Proof slice | 2 | 10 | 1 | Week 1.4 (Month 0.3) | Month 3.0 |
-| M-03 | Sample, first pass | 2 | 11 | 1 | Week 1.6 (Month 0.4) | Month 4.0 |
-| M-04 | Shared runtime and sample write paths | 2 | 12 | 1 | Week 1.7 (Month 0.4) | Month 5.0 |
-| M-05 | Sample, remainder | 2 | 13 | 1 | Week 1.9 (Month 0.4) | Month 6.0 |
-| M-06 | Casework wave | 3 | 23 | 2 | Week 3.3 (Month 0.8) | Month 7.0 |
-| M-07 | Court wave | 3 | 24 | 2 | Week 3.4 (Month 0.8) | Month 8.0 |
-| M-08 | Records wave | 3 | 25 | 2 | Week 3.6 (Month 0.8) | Month 9.0 |
-| M-09 | Cross-cutting | 3 | 26 | 2 | Week 3.7 (Month 0.9) | Month 10.0 |
-| M-10 | Parity harness and cut-over tooling | 4 | 33 | 2 | Week 4.7 (Month 1.1) | Month 12 (Quarter 4) |
+| Milestone | Workstream | Phase | Day with Blitzy | Step | With Blitzy | Without Blitzy | Exit criterion |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| M-01 | Extraction and blueprint | 1 | 2 | 1 | Week 0.3 (Month 0.1) | Week 8.7 (Month 2.0) | Dependency graph, transaction map and recorded inquiry cases complete; target blueprint complete |
+| M-02 | Proof slice | 2 | 10 | 1 | Week 1.4 (Month 0.3) | Month 3.0 | All 43 mandatory cases compared and matching; comparison record |
+| M-03 | Sample, first pass | 2 | 11 | 1 | Week 1.6 (Month 0.4) | Month 4.0 | Police reads and the Crown pipeline dataset match; record per routine |
+| M-04 | Shared runtime and sample write paths | 2 | 12 | 1 | Week 1.7 (Month 0.4) | Month 5.0 | Library services and five components in use; every sample command matches in table and audit evidence |
+| M-05 | Sample, remainder | 2 | 13 | 1 | Week 1.9 (Month 0.4) | Month 6.0 | First project complete: handoffs across clients, report output and all 223 sample units that a sample module uses match; before-and-after comparison |
+| M-06 | Casework wave | 3 | 23 | 2 | Week 3.3 (Month 0.8) | Month 7.0 | JF_REVIEW, JF_INTAKE and the queue aging report match; module acceptance record |
+| M-07 | Court wave | 3 | 24 | 2 | Week 3.4 (Month 0.8) | Month 8.0 | Four forms, two reports and the scheduler component match; module acceptance record |
+| M-08 | Records wave | 3 | 25 | 2 | Week 3.6 (Month 0.8) | Month 9.0 | Three forms and two reports match; module acceptance record |
+| M-09 | Cross-cutting | 3 | 26 | 2 | Week 3.7 (Month 0.9) | Month 10.0 | JF_MENU, JF_HOME, JF_QUEUE and JF_ACCESS_ADMIN match; every interface class has a .NET or React provider for all 29 replaced modules; interface closure record |
+| M-10 | Parity harness and cut-over tooling | 4 | 33 | 2 | Week 4.7 (Month 1.1) | Month 12 (Quarter 4) | Whole-estate comparison harness and cut-over verification tooling pass; no replacement needs Oracle Forms or Oracle Reports; verification record |
 
 The unrounded finish days establish order where rounded months tie. A milestone's step is the 17.5-day window that contains its With Blitzy finish day.
 
@@ -176,26 +256,26 @@ The phase basis supports cumulative savings only at phase closes. Six savings ar
 
 The [workstream hours ledger](data/workstream-hours.csv) assigns the phase totals to nine sized workstreams and leaves two unsized.
 
-| Workstream | Without Blitzy | With Blitzy | Source of hours |
-| --- | ---: | ---: | --- |
-| Proof slice | \~340 | \~10 | Phase 2 translation |
-| Sample, first pass and remainder | \~810 | \~10 | Phase 2 translation |
-| Casework & Charge Assessment wave | \~120 | \~10 | Phase 3 translation |
-| Court Operations & Scheduling wave | \~920 | \~10 | Phase 3 translation |
-| Records, Audit & Reporting wave | \~140 | \~10 | Phase 3 translation |
-| Shared Platform, Navigation & Access Administration | \~520 | \~10 | Phase 3 translation |
-| Interfaces and shared runtime | \~1,200 | \~40 | Phase 2 fixed |
-| Recording and expert input | to be verified | to be verified | Needs agency reviewers and a live Oracle Forms baseline |
-| Technical governance | \~1,200 | \~40 | Phase 1 fixed and Phase 3 fixed |
-| Automated parity review | \~1,200 | \~40 | Phase 4 fixed |
-| Data tooling | to be verified | to be verified | Needs an allocation from Phase 4's fixed hours |
-| **Total of the nine sized rows** | **\~6,450** | **\~180** | |
+| Workstream | Without Blitzy | With Blitzy | Sized | Source of hours |
+| --- | ---: | ---: | --- | --- |
+| Proof slice | \~340 | \~10 | yes | Phase 2 translation |
+| Sample, first pass and remainder | \~810 | \~10 | yes | Phase 2 translation |
+| Casework & Charge Assessment wave | \~120 | \~10 | yes | Phase 3 translation |
+| Court Operations & Scheduling wave | \~920 | \~10 | yes | Phase 3 translation |
+| Records, Audit & Reporting wave | \~140 | \~10 | yes | Phase 3 translation |
+| Shared Platform, Navigation & Access Administration | \~520 | \~10 | yes | Phase 3 translation |
+| Interfaces and shared runtime | \~1,200 | \~40 | yes | Phase 2 fixed |
+| Recording and expert input | to be verified | to be verified | no | Needs agency reviewers and a live Oracle Forms baseline |
+| Technical governance | \~1,200 | \~40 | yes | Phase 1 fixed and Phase 3 fixed |
+| Automated parity review | \~1,200 | \~40 | yes | Phase 4 fixed |
+| Data tooling | to be verified | to be verified | no | Needs an allocation from Phase 4's fixed hours |
+| **Total of the nine sized rows** | **\~6,450** | **\~180** | | |
 
 Technical governance combines the fixed hours of Phases 1 and 3: 800 + 400 without Blitzy and 20 + 20 with Blitzy. The two parts are already included in that workstream and do not appear separately in its ledger.
 
 Translation pools use the rounded phase total less fixed hours. Phase 2 uses 2,350 − 1,200 = 1,150 and 60 − 40 = 20. Phase 3 uses 2,100 − 400 = 1,700 and 60 − 20 = 40.
 
-The phase sizing ledger's `translation_hours` column shows the values before phase rounding, to one decimal. These are 1,131.7 and 1,690.4 without Blitzy, and 24.1 and 36.0 with Blitzy.
+The phase sizing ledger's `translation_hours` column shows the values before phase rounding, to one decimal. These are \~1,131.7 and \~1,690.4 without Blitzy, and \~24.1 and \~36.0 with Blitzy.
 
 Each fixed pool goes whole to one workstream. Divide each translation pool into units of 10 person-hours. Allocate whole units first, then assign remaining units in descending order of the fractional remainders. A sized row with zero units takes one from the largest allocation.
 

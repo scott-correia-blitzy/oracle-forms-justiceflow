@@ -8,13 +8,24 @@ config:
     curve: monotoneX
 ---
 flowchart LR
-  P(["Planned"]):::rest -->|"phase gate<br/>opens"| C(["Under<br/>comparison"]):::target
-  C -->|"&nbsp;match, or only&nbsp;<br/>confirmed<br/>differences"| M(["Met"]):::target
-  C -->|"defect<br/>found"| O(["Open"]):::sample
-  O -->|"defect fixed,<br/>then<br/>compared again"| C
-  C -->|"difference needs<br/>the customer"| H(["On hold"]):::rest
-  H -->|"decision<br/>given"| C
-  M -->|"reviewers<br/>approve"| S(["Signed off"]):::target
+  P(["Planned"]):::rest -->|"`phase gate
+opens`"| C(["`Under
+comparison`"]):::target
+  C -->|"`match, or only
+confirmed differences,
+with no required
+difference missing`"| M(["Met"]):::target
+  C -->|"`defect
+found`"| O(["Open"]):::sample
+  O -->|"`defect fixed,
+then
+compared again`"| C
+  C -->|"`difference needs
+the customer`"| H(["On hold"]):::rest
+  H -->|"`decision
+given`"| C
+  M -->|"`reviewers
+approve`"| S(["Signed off"]):::target
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

@@ -2,18 +2,21 @@
 title: "One sample requirement from rule to acceptance"
 config:
   flowchart:
-    wrappingWidth: 340
+    wrappingWidth: 700
+    padding: 10
     nodeSpacing: 25
-    rankSpacing: 30
+    rankSpacing: 32
 ---
-flowchart LR
-  subgraph A["What must hold"]
-    direction TB
-    F["FBR-02<br/>Business logic runs in service<br/>layers and existing packages"]:::target --> R["REQ-38<br/>Record a decision with a reason<br/>code and text per selected allegation"]:::target
-  end
-  subgraph B["How it is delivered and accepted"]
-    direction TB
-    L["BL-16<br/>Assessment and decision<br/>commands"]:::target --> T["TC-38<br/>Same step in both clients,<br/>rows and audit compared"]:::target --> C["AC-38<br/>Both clients store the<br/>same decision"]:::target
-  end
-  A --> B
+flowchart TB
+  F["`Future-state rule FBR-02
+Business logic runs in service layers and existing packages`"]:::target
+  R["`Requirement REQ-38
+Record a decision with a reason code and text per selected allegation`"]:::target
+  L["`Backlog item BL-16
+Assessment and decision commands`"]:::target
+  T["`Test TC-38
+Same step in both clients, rows and audit compared`"]:::target
+  C["`Criterion AC-38
+Both clients store the same decision for the same allegation and assessment version, with equal reason code, reason text and review flag. A missing required input creates no decision.`"]:::target
+  F --> R --> L --> T --> C
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
