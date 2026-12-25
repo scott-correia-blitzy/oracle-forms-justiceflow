@@ -1,0 +1,11 @@
+milestone_id,step,workstream,with_blitzy_finish,without_blitzy_finish,exit_criterion
+M-01,1,Extraction and blueprint,Week 0.3 (Month 0.1),Week 8.7 (Month 2.0),"Dependency graph, transaction map and recorded inquiry cases complete; target blueprint complete"
+M-02,1,Proof slice,Week 1.4 (Month 0.3),Month 3.0,All 43 mandatory cases compared and matching; comparison record
+M-03,1,"Sample, first pass",Week 1.6 (Month 0.4),Month 4.0,Police reads and the Crown pipeline dataset match; record per routine
+M-04,1,Shared runtime and sample write paths,Week 1.7 (Month 0.4),Month 5.0,Library services and five components in use; every sample command matches in table and audit evidence
+M-05,1,"Sample, remainder",Week 1.9 (Month 0.4),Month 6.0,"First project complete: handoffs across clients, report output and all 223 sample units that a sample module uses match; before-and-after comparison"
+M-06,2,Casework wave,Week 3.3 (Month 0.8),Month 7.0,"JF_REVIEW, JF_INTAKE and the queue aging report match; module acceptance record"
+M-07,2,Court wave,Week 3.4 (Month 0.8),Month 8.0,"Four forms, two reports and the scheduler component match; module acceptance record"
+M-08,2,Records wave,Week 3.6 (Month 0.8),Month 9.0,Three forms and two reports match; module acceptance record
+M-09,2,Cross-cutting,Week 3.7 (Month 0.9),Month 10.0,"JF_MENU, JF_HOME, JF_QUEUE and JF_ACCESS_ADMIN match; every interface class has a .NET or React provider for all 29 replaced modules; interface closure record"
+M-10,2,Parity harness and cut-over tooling,Week 4.7 (Month 1.1),Month 12 (Quarter 4),Whole-estate comparison harness and cut-over verification tooling pass; no replacement needs Oracle Forms or Oracle Reports; verification record
