@@ -1,0 +1,194 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": [
+      "Program milestones by sequence step (each step ≈ 2.5 weeks of autonomous",
+      "codebase execution; steps 1 to 2 = 1.1 months, step 2 closing at Week 4.7)"
+    ],
+    "fontSize": 18,
+    "fontWeight": "normal",
+    "color": "#000000",
+    "anchor": "middle",
+    "frame": "bounds",
+    "offset": 12
+  },
+  "description": "Program milestones by sequence step (each step ≈ 2.5 weeks of autonomous codebase execution; steps 1 to 2 = 1.1 months, step 2 closing at Week 4.7)",
+  "background": "white",
+  "usermeta": {
+    "category": "phase",
+    "role": {
+      "Phase span": "target",
+      "Conditional phase span": "conditional",
+      "Program milestone": "milestone"
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "order": 1, "phase": "Proof slice",
+        "first_step": 1, "last_step": 1,
+        "milestones": "M-01, M-02", "milestone_step": 1, "series": "Phase span"
+      },
+      {
+        "order": 2, "phase": "Sample, first pass",
+        "first_step": 1, "last_step": 1,
+        "milestones": "M-03", "milestone_step": 1, "series": "Phase span"
+      },
+      {
+        "order": 3, "phase": "Sample, remainder",
+        "first_step": 1, "last_step": 1,
+        "milestones": "M-04, M-05", "milestone_step": 1, "series": "Phase span"
+      },
+      {
+        "order": 4, "phase": "Casework & Charge Assessment wave",
+        "first_step": 1, "last_step": 2,
+        "milestones": "M-06", "milestone_step": 2, "series": "Phase span"
+      },
+      {
+        "order": 5, "phase": "Court Operations & Scheduling wave",
+        "first_step": 1, "last_step": 2,
+        "milestones": "M-07", "milestone_step": 2, "series": "Phase span"
+      },
+      {
+        "order": 6, "phase": "Records, Audit & Reporting wave",
+        "first_step": 1, "last_step": 2,
+        "milestones": "M-08", "milestone_step": 2, "series": "Phase span"
+      },
+      {
+        "order": 7, "phase": "Later ranking sets (conditional)",
+        "first_step": null, "last_step": null,
+        "milestones": "none: every module has a phase", "milestone_step": null,
+        "series": "Conditional phase span"
+      },
+      {
+        "order": 8, "phase": "Cross-cutting",
+        "first_step": 1, "last_step": 2,
+        "milestones": "M-09", "milestone_step": 2, "series": "Phase span"
+      },
+      {
+        "order": 9, "phase": "Retirement of Oracle Forms 14c and Oracle Reports",
+        "first_step": 2, "last_step": 2,
+        "milestones": "M-10", "milestone_step": 2, "series": "Phase span"
+      }
+    ]
+  },
+  "width": 410,
+  "height": {"step": 38},
+  "transform": [
+    {"calculate": "datum.first_step - 0.5", "as": "x1"},
+    {"calculate": "datum.last_step + 0.5", "as": "x2"},
+    {"calculate": "datum.milestone_step - 0.2", "as": "xm"}
+  ],
+  "layer": [
+    {
+      "transform": [{"filter": "datum.first_step !== null && datum.series == 'Phase span'"}],
+      "mark": {"type": "bar", "height": 26, "color": "#0072B2"},
+      "encoding": {
+        "y": {
+          "field": "phase", "type": "nominal",
+          "sort": [
+            "Proof slice", "Sample, first pass", "Sample, remainder",
+            "Casework & Charge Assessment wave", "Court Operations & Scheduling wave",
+            "Records, Audit & Reporting wave", "Later ranking sets (conditional)",
+            "Cross-cutting", "Retirement of Oracle Forms 14c and Oracle Reports"
+          ],
+          "title": null, "axis": {"labelLimit": 370}
+        },
+        "x": {
+          "field": "x1", "type": "quantitative",
+          "scale": {"domain": [0.5, 2.5], "nice": false},
+          "axis": {"values": [1, 2], "format": "d", "grid": false, "orient": "top", "labelFontSize": 14},
+          "title": "Sequence step"
+        },
+        "x2": {"field": "x2"}
+      }
+    },
+    {
+      "transform": [{"filter": "datum.first_step !== null && datum.series == 'Conditional phase span'"}],
+      "mark": {"type": "bar", "height": 26, "color": "#F0E442", "stroke": "#000000", "strokeDash": [6, 4]},
+      "encoding": {
+        "y": {
+          "field": "phase", "type": "nominal",
+          "sort": [
+            "Proof slice", "Sample, first pass", "Sample, remainder",
+            "Casework & Charge Assessment wave", "Court Operations & Scheduling wave",
+            "Records, Audit & Reporting wave", "Later ranking sets (conditional)",
+            "Cross-cutting", "Retirement of Oracle Forms 14c and Oracle Reports"
+          ],
+          "title": null, "axis": {"labelLimit": 370}
+        },
+        "x": {"field": "x1", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}},
+        "x2": {"field": "x2"}
+      }
+    },
+    {
+      "data": {"values": [{"b": 1.5}]},
+      "mark": {"type": "rule", "strokeDash": [3, 3], "color": "#000000"},
+      "encoding": {
+        "x": {"field": "b", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}}
+      }
+    },
+    {
+      "transform": [{"filter": "datum.milestone_step !== null"}],
+      "mark": {"type": "point", "shape": "diamond", "size": 260, "filled": true, "color": "#E69F00", "stroke": "#000000", "opacity": 1},
+      "encoding": {
+        "y": {
+          "field": "phase", "type": "nominal",
+          "sort": [
+            "Proof slice", "Sample, first pass", "Sample, remainder",
+            "Casework & Charge Assessment wave", "Court Operations & Scheduling wave",
+            "Records, Audit & Reporting wave", "Later ranking sets (conditional)",
+            "Cross-cutting", "Retirement of Oracle Forms 14c and Oracle Reports"
+          ],
+          "title": null, "axis": {"labelLimit": 370}
+        },
+        "x": {"field": "xm", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}}
+      }
+    },
+    {
+      "transform": [{"filter": "datum.milestone_step !== null"}],
+      "mark": {"type": "text", "align": "left", "dx": 14, "fontWeight": "bold"},
+      "encoding": {
+        "y": {
+          "field": "phase", "type": "nominal",
+          "sort": [
+            "Proof slice", "Sample, first pass", "Sample, remainder",
+            "Casework & Charge Assessment wave", "Court Operations & Scheduling wave",
+            "Records, Audit & Reporting wave", "Later ranking sets (conditional)",
+            "Cross-cutting", "Retirement of Oracle Forms 14c and Oracle Reports"
+          ],
+          "title": null, "axis": {"labelLimit": 370}
+        },
+        "x": {"field": "xm", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}},
+        "text": {"field": "milestones"}
+      }
+    },
+    {
+      "transform": [{"filter": "datum.first_step === null"}],
+      "mark": {"type": "text", "align": "left", "fontSize": 13},
+      "encoding": {
+        "y": {
+          "field": "phase", "type": "nominal",
+          "sort": [
+            "Proof slice", "Sample, first pass", "Sample, remainder",
+            "Casework & Charge Assessment wave", "Court Operations & Scheduling wave",
+            "Records, Audit & Reporting wave", "Later ranking sets (conditional)",
+            "Cross-cutting", "Retirement of Oracle Forms 14c and Oracle Reports"
+          ],
+          "title": null, "axis": {"labelLimit": 370}
+        },
+        "x": {"datum": 0.52, "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}},
+        "text": {"field": "milestones"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Liberation Sans, Arial, sans-serif",
+    "axis": {
+      "labelFontSize": 14, "titleFontSize": 14, "labelColor": "#000000", "titleColor": "#000000",
+      "labelLimit": 370, "gridColor": "#E5E5E5"
+    },
+    "text": {"fontSize": 14, "color": "#000000"},
+    "view": {"stroke": null}
+  }
+}

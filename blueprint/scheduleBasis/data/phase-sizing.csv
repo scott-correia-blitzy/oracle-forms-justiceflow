@@ -1,0 +1,9 @@
+phase,approach,start,finish,months,fixed_hours,slice_equivalents,hours_per_slice,translation_hours,person_hours,fte,milestones
+Phase 1,Without Blitzy,0.0,2.0,2.0,800,,,,800,,M-01
+Phase 2,Without Blitzy,2.0,6.0,4.0,1200,0.127,8916,1131.7,2350,,M-02 to M-05
+Phase 3,Without Blitzy,5.0,10.0,5.0,400,0.190,8916,1690.4,2100,,M-06 to M-09
+Phase 4,Without Blitzy,9.0,12.0,3.0,1200,,,,1200,,M-10
+Phase 1,With Blitzy,0.0,0.1,0.1,20,,,,20,,M-01
+Phase 2,With Blitzy,0.1,0.4,0.4,40,0.127,190,24.1,60,,M-02 to M-05
+Phase 3,With Blitzy,0.4,0.9,0.4,20,0.190,190,36.0,60,,M-06 to M-09
+Phase 4,With Blitzy,0.9,1.1,0.2,40,,,,40,,M-10
