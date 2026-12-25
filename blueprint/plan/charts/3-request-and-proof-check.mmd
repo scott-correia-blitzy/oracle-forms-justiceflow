@@ -3,26 +3,26 @@ title: "One charge decision and its parity check"
 config:
   flowchart:
     curve: rounded
-    wrappingWidth: 480
-    padding: 8
+    wrappingWidth: 760
+    padding: 6
     nodeSpacing: 16
-    rankSpacing: 26
+    rankSpacing: 24
 ---
 flowchart TB
   N1["1. Same synthetic data in two test databases"]:::target
   N2["2. web/features/casework sends allegation ID, assessment<br/>version ID, decision, reason code, reason text, review flag"]:::target
   N3["3. JusticeFlow.Api receives the typed command"]:::target
   N4["4. JusticeFlow.ChargeAssessment starts the unit of work"]:::target
-  N5["5. JusticeFlow.Data checks the named user, then<br/>opens the transaction on the first test database"]:::target
-  N6["6. JF_CROWN_API.PROPOSE_ALLEGATION_DECISION<br/>sets its savepoint first, then checks role and access,<br/>then writes the decision"]:::rest
-  N7["7. JF_SEC_PKG<br/>commits the refusal audit<br/>in its own transaction,<br/>then raises the refusal"]:::rest
+  N5["5. JusticeFlow.Data checks the named user, then opens the transaction on the first test database"]:::target
+  N6["6. JF_CROWN_API.PROPOSE_ALLEGATION_DECISION sets its savepoint first,<br/>then checks role and access, then writes the decision"]:::rest
+  N7["7. JF_SEC_PKG<br/>commits the refusal<br/>audit in its own<br/>transaction, then<br/>raises the refusal"]:::rest
   N8["8. JF_CROWN_API<br/>rolls back to its savepoint,<br/>raises the error again"]:::rest
-  N9["9. JusticeFlow.Data rolls back<br/>in full, service log: #quot;rolled back#quot;.<br/>Screen shows the error, no reload.<br/>A refusal audit stays."]:::target
+  N9["9. JusticeFlow.Data rolls<br/>back in full, service log:<br/>#quot;rolled back#quot;. Screen shows the<br/>error, no reload. A refusal audit<br/>stays only if step 7 logged one."]:::target
   N10["10. JusticeFlow.Data<br/>commits, service log:<br/>#quot;committed#quot;"]:::target
-  N11["11. JusticeFlow.Data<br/>service log: #quot;commit failed#quot;.<br/>Closes the transaction. No<br/>rollback, no command retry.<br/>Screen shows #quot;Not saved#quot;."]:::target
-  N12["12. web/features/casework reloads the case<br/>detail. If that fails after #quot;committed#quot;, the<br/>change stands and only the reload is retried."]:::target
-  N13["13. Oracle Forms<br/>on the second test<br/>database: same named<br/>user, same step"]:::sample
-  N14["14. JusticeFlow.ParityHarness compares<br/>screen, package results and rows,<br/>and audit apart from them"]:::target
+  N11["11. JusticeFlow.Data service log:<br/>#quot;commit failed#quot;. Closes the<br/>transaction. No rollback, no<br/>command retry. Screen sets the<br/>change flag, shows #quot;Not saved#quot; and<br/>asks the user to refresh and check."]:::target
+  N12["12. web/features/casework reloads the case detail.<br/>After step 11, a successful reload clears neither<br/>the change flag nor #quot;Not saved#quot;. If the reload<br/>fails after #quot;committed#quot;, the change stands<br/>and only the reload is retried."]:::target
+  N13["13. Oracle Forms<br/>on the second test<br/>database: same<br/>named user,<br/>same step"]:::sample
+  N14["14. JusticeFlow.ParityHarness compares screen,<br/>package results and rows. Audit is compared apart:<br/>after a refusal, the same refusal audit row in both runs;<br/>after any other error, none in either run."]:::target
   N15["15. Case record: match or open difference"]:::target
   N1 --> N2 --> N3 --> N4 --> N5 --> N6
   N1 ---------> N13

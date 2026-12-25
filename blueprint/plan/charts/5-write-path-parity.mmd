@@ -2,10 +2,10 @@
 title: "Write-path and transaction parity method"
 config:
   flowchart:
-    wrappingWidth: 340
+    wrappingWidth: 420
     padding: 8
-    nodeSpacing: 40
-    rankSpacing: 28
+    nodeSpacing: 20
+    rankSpacing: 22
     subGraphTitleMargin:
       top: 4
       bottom: 8
@@ -17,23 +17,34 @@ flowchart TB
     F["2. Oracle Forms run"]:::sample ~~~ W["3. Web client run"]:::target
   end
   subgraph HELD["Only on Records and Access Admin, before Save"]
-    direction LR
-    H["4. Screens of both clients<br/>compared, each after<br/>its own reload"]:::target ~~~ C["5. Package results<br/>captured on the web<br/>client's held connection"]:::target ~~~ O["6. Another connection<br/>confirms that held work<br/>is not visible to others"]:::target
+    direction TB
+    H["4. Screens of both<br/>clients compared,<br/>each after its<br/>own reload"]:::target
+    C["5. Package results<br/>captured on the<br/>web client's held<br/>connection"]:::target
+    O["6. Another connection<br/>confirms that held<br/>work is not visible<br/>to others"]:::target
+    N["7. Failed Save or Cancel: the<br/>user stays, same transaction<br/>held. Change flag and message<br/>compared, steps 4 to 6 repeat."]:::target
   end
-  subgraph OBS["After each commit, rollback or Discard, in both clients"]
+  subgraph OBS["After each commit, reported commit failure, rollback or Discard, in both clients"]
     direction LR
-    P["7. Package reads by the same<br/>named user, before and after: the<br/>only path to the six filtered tables"]:::target ~~~ V["8. Test-only account JF_VERIFY<br/>reads committed rows of the<br/>22 views, before and after"]:::target
+    P["8. Package reads by the same<br/>named user, before and after: the<br/>only path to the six filtered tables"]:::target ~~~ V["9. Test-only account JF_VERIFY<br/>reads committed rows of the<br/>22 views, before and after"]:::target
   end
   subgraph CMP["Comparison"]
-    direction LR
-    B["9. After a commit: business and<br/>handoff rows paired by step,<br/>parent and entered values"]:::target ~~~ K["10. After a rollback or Discard:<br/>business and handoff rows<br/>back to their earlier state"]:::target
-    A["11. Audit rows and used<br/>sequence numbers stay:<br/>compared apart"]:::target ~~~ X["12. Listed as not compared:<br/>values no path can read, or that<br/>Forms does not show before Save"]:::rest
+    direction TB
+    B["10. After a commit:<br/>business and handoff rows<br/>paired by step, parent<br/>and entered values"]:::target
+    K["11. After a rollback or<br/>Discard: business and<br/>handoff rows back to<br/>their earlier state"]:::target
+    E["12. After a reported commit failure outside<br/>held work: change flag, mark and message,<br/>then what the next step, usually a reload,<br/>shows. Web service log: #quot;commit failed#quot;."]:::target
+    A["13. Audit rows and used<br/>sequence numbers stay:<br/>compared apart"]:::target
+    X["14. Listed as not compared: values no path can read,<br/>or that Forms does not show before Save. Also listed:<br/>whether Forms still holds changes after a failed commit."]:::rest
+    B ~~~ A
+    K ~~~ A
+    K ~~~ X
+    E ~~~ X
   end
-  R["13. Case record for the reviewers"]:::target
+  R["15. Case record for the reviewers"]:::target
   S --> RUN
   RUN -->|"Held work"| HELD
   RUN -->|"All other<br/>steps"| OBS
   HELD -->|"Successful Save, Discard<br/>or end of the session"| OBS
+  RUN ~~~ OBS
   OBS --> CMP --> R
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000

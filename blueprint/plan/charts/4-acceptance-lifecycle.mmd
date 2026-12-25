@@ -9,7 +9,7 @@ config:
 ---
 flowchart LR
   P(["Planned"]):::rest -->|"phase gate<br/>opens"| C(["Under<br/>comparison"]):::target
-  C -->|"evidence<br/>matches"| M(["Met"]):::target
+  C -->|"&nbsp;match, or only&nbsp;<br/>confirmed<br/>differences"| M(["Met"]):::target
   C -->|"defect<br/>found"| O(["Open"]):::sample
   O -->|"defect fixed,<br/>then<br/>compared again"| C
   C -->|"difference needs<br/>the customer"| H(["On hold"]):::rest
