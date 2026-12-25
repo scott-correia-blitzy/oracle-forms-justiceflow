@@ -11,7 +11,7 @@ flowchart LR
   P(["Planned"]):::rest -->|"phase gate<br/>opens"| C(["Under<br/>comparison"]):::target
   C -->|"evidence<br/>matches"| M(["Met"]):::target
   C -->|"defect<br/>found"| O(["Open"]):::sample
-  O -->|"compared<br/>again"| C
+  O -->|"defect fixed,<br/>then<br/>compared again"| C
   C -->|"difference needs<br/>the customer"| H(["On hold"]):::rest
   H -->|"decision<br/>given"| C
   M -->|"reviewers<br/>approve"| S(["Signed off"]):::target

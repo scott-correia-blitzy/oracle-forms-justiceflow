@@ -3,6 +3,7 @@ title: "Write-path and transaction parity method"
 config:
   flowchart:
     wrappingWidth: 340
+    padding: 8
     nodeSpacing: 40
     rankSpacing: 28
     subGraphTitleMargin:
@@ -10,21 +11,30 @@ config:
       bottom: 8
 ---
 flowchart TB
-  S["1. Same synthetic data<br/>in two test databases"]:::target
+  S["1. Same synthetic data in two test databases"]:::target
   subgraph RUN["Same named user, same steps, transcript recorded"]
     direction LR
     F["2. Oracle Forms run"]:::sample ~~~ W["3. Web client run"]:::target
   end
-  subgraph OBS["After each committed step"]
+  subgraph HELD["Only on Records and Access Admin, before Save"]
     direction LR
-    P["4. Package reads<br/>by the same user"]:::target ~~~ V["5. Rows of 22 views,<br/>before and after"]:::target
+    H["4. Screens of both clients<br/>compared, each after<br/>its own reload"]:::target ~~~ C["5. Package results<br/>captured on the web<br/>client's held connection"]:::target ~~~ O["6. Another connection<br/>confirms that held work<br/>is not visible to others"]:::target
+  end
+  subgraph OBS["After each commit, rollback or Discard, in both clients"]
+    direction LR
+    P["7. Package reads by the same<br/>named user, before and after: the<br/>only path to the six filtered tables"]:::target ~~~ V["8. Test-only account JF_VERIFY<br/>reads committed rows of the<br/>22 views, before and after"]:::target
   end
   subgraph CMP["Comparison"]
     direction LR
-    B["6. Business rows paired<br/>by step, parent<br/>and entered values"]:::target ~~~ A["7. Audit rows<br/>compared apart"]:::target ~~~ X["8. Values no path can<br/>read: listed as<br/>not compared"]:::rest
+    B["9. After a commit: business and<br/>handoff rows paired by step,<br/>parent and entered values"]:::target ~~~ K["10. After a rollback or Discard:<br/>business and handoff rows<br/>back to their earlier state"]:::target
+    A["11. Audit rows and used<br/>sequence numbers stay:<br/>compared apart"]:::target ~~~ X["12. Listed as not compared:<br/>values no path can read, or that<br/>Forms does not show before Save"]:::rest
   end
-  R["9. Case record for the reviewers"]:::target
-  S --> RUN --> OBS --> CMP --> R
+  R["13. Case record for the reviewers"]:::target
+  S --> RUN
+  RUN -->|"Held work"| HELD
+  RUN -->|"All other<br/>steps"| OBS
+  HELD -->|"Successful Save, Discard<br/>or end of the session"| OBS
+  OBS --> CMP --> R
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
