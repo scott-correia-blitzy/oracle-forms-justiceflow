@@ -3,12 +3,14 @@ title: "Containers of the whole target"
 config:
   flowchart:
     wrappingWidth: 340
-    padding: 8
-    nodeSpacing: 12
-    rankSpacing: 22
+    minNodeWidth: 0
+    padding: 5
+    nodeSpacing: 7
+    rankSpacing: 13
+    titleTopMargin: 16
     subGraphTitleMargin:
-      top: 4
-      bottom: 8
+      top: 0
+      bottom: 18
 ---
 flowchart TB
   U["Named users of every agency"]
@@ -19,28 +21,43 @@ flowchart TB
     FO["web/features/<br/>court-operations"]:::target ~~~ FR["web/features/<br/>records"]:::target
     FT["web/features/<br/>reporting"]:::target ~~~ FA["web/features/<br/>access-administration"]:::target
   end
+  PH["JusticeFlow.<br/>ParityHarness,<br/>verification only"]:::target
   subgraph NET[".NET services"]
-    direction TB
     API["JusticeFlow.Api"]:::target
+    SE["JusticeFlow.Sessions"]:::target
+    DA["JusticeFlow.Data"]:::target
     subgraph SVC["Services of the domains"]
       direction TB
       CW["JusticeFlow.<br/>Casework"]:::target ~~~ CT["JusticeFlow.<br/>CourtOperations"]:::target
-      CA["JusticeFlow.<br/>ChargeAssessment"]:::target ~~~ RE["JusticeFlow.<br/>Records"]:::target
+      RP["JusticeFlow.<br/>Reporting"]:::target ~~~ RE["JusticeFlow.<br/>Records"]:::target
       PR["JusticeFlow.<br/>PoliceReporting"]:::target --> HO["JusticeFlow.<br/>Handoff"]:::target
-      RP["JusticeFlow.<br/>Reporting"]:::target ~~~ AA["JusticeFlow.<br/>AccessAdministration"]:::target
+      CA["JusticeFlow.<br/>ChargeAssessment"]:::target ~~~ AA["JusticeFlow.<br/>AccessAdministration"]:::target
     end
-    subgraph ACC["Database access and identity"]
-      direction LR
-      DA["JusticeFlow.Data"]:::target --> SE["JusticeFlow.Sessions"]:::target
-    end
-    API --> SVC --> ACC
   end
   subgraph ORA["Retained Oracle Database"]
-    direction LR
-    PK["JF_API<br/>packages"]:::rest --> SC["JF_SEC packages<br/>and row filters"]:::rest --> TB["Tables of JF_DATA<br/>and JF_SEC"]:::rest
+    SC["JF_SEC packages<br/>and row filters"]:::rest
+    PK["JF_API<br/>packages"]:::rest
+    TB["Tables of JF_DATA<br/>and JF_SEC"]:::rest
   end
-  PH["JusticeFlow.<br/>ParityHarness,<br/>verification only"]:::target
-  U --> WEB --> NET --> ORA
-  PH --> NET
+  U --> WEB
+  WEB -->|"HTTP"| API
+  SC -..->|"row filter policies"| TB
+  API --> SVC
+  API --->|"signed-in<br/>user"| SE
+  DA -...->|"report worker calls<br/>as JF_REPORT_SVC,<br/>signed in directly, to<br/>JF_REPORT_API only"| PK
+  DA --> SE
+  PK --->|"helper calls"| SC
+  PH -->|"report jobs<br/>over HTTP"| API
+  API -->|"session start<br/>and sign-out"| DA
+  SVC ---> DA
+  PH -..->|"typed<br/>contracts"| SVC
+  PK -->|"reads and writes"| TB
+  PH -.->|"typed<br/>contracts"| DA
+  DA ----->|"requests made as the named user<br/>on a checked connection"| PK
+  WEB ~~~ API
+  DA ~~~ PK
+  PK ~~~ TB
+  API ~~~ SVC
+  SE ~~~ PK
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

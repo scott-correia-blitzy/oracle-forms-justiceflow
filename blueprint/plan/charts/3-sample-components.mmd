@@ -1,35 +1,45 @@
 ---
 title: "Components that serve the sample"
 config:
+  layout: elk
+  elk:
+    nodePlacementStrategy: NETWORK_SIMPLEX
+    forceNodeModelOrder: true
+  themeCSS: ".edgeLabel rect { opacity: 1; }"
   htmlLabels: false
   flowchart:
+    curve: linear
     wrappingWidth: 340
     padding: 8
-    nodeSpacing: 18
-    rankSpacing: 32
 ---
 flowchart TB
+  PH["JusticeFlow.ParityHarness<br/>verification only"]:::target
   FC["web/features/casework<br/>for JF_CASE and<br/>JF_ASSESSMENT"]:::target
   FP["web/features/police-reporting<br/>for JF_POLICE_REPORT"]:::target
-  SH["web/shell<br/>for navigation and<br/>prompts of jf_common"]:::target
   CO["web/components<br/>for five Java<br/>components"]:::target
-  API["JusticeFlow.Api<br/>new HTTP boundary"]:::target
-  PR["JusticeFlow.<br/>PoliceReporting<br/>for police triggers"]:::target
-  CW["JusticeFlow.<br/>Casework<br/>for case reads"]:::target
-  CA["JusticeFlow.<br/>ChargeAssessment<br/>for its triggers"]:::target
-  RP["JusticeFlow.<br/>Reporting<br/>for the pipeline report"]:::target
-  HO["JusticeFlow.Handoff<br/>reads handoff status"]:::target
-  DA["JusticeFlow.Data<br/>for FORMS_DDL commits"]:::target
+  SH["web/shell<br/>for navigation, prompts and<br/>trace messages of jf_common"]:::target
+  API["JusticeFlow.Api<br/>new HTTP boundary, holds the<br/>off-by-default trace switch"]:::target
+  subgraph SVC["Services of the sample"]
+    CW["JusticeFlow.<br/>Casework<br/>for case reads"]:::target
+    CA["JusticeFlow.<br/>ChargeAssessment<br/>for its triggers"]:::target
+    PR["JusticeFlow.<br/>PoliceReporting<br/>for police triggers"]:::target
+    HO["JusticeFlow.Handoff<br/>reads handoff status"]:::target
+    RP["JusticeFlow.<br/>Reporting<br/>for the pipeline report"]:::target
+  end
+  DA["JusticeFlow.Data<br/>for FORMS_DDL commits<br/>and boundary records"]:::target
   SE["JusticeFlow.Sessions<br/>for the sign-in context"]:::target
-  DB[("Retained packages<br/>and row filters")]:::rest
-  FC & FP --> SH & CO
+  DB[("Retained Oracle Database:<br/>packages and row filters")]:::rest
+  FC & FP --> CO & SH
   SH --> API
   FC & FP --> API
-  API --> PR & CW & CA & RP
+  PH -->|"report jobs over HTTP:<br/>the only report caller<br/>before wave 3"| API
+  API --> CW & CA & PR & RP
   PR --> HO
-  PR & CW & CA & RP & HO --> DA
+  SVC --> DA
   API --> DA
   API --> SE
+  PH -.->|"typed calls for<br/>verification"| SVC
+  PH -.->|"typed calls for<br/>verification"| DA
   DA --> SE & DB
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

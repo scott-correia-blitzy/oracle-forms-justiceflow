@@ -15,7 +15,7 @@ JF_REGISTRY,Court Operations & Scheduling,form,187,Oracle Forms 14c form with 26
 JF_REPORTS,"Records, Audit & Reporting",form,112,Oracle Forms 14c form with 12 triggers and 14 program units,web/features/reporting; JusticeFlow.Reporting,replaced,Domain wave 3,,,
 JF_REVIEW,Casework & Charge Assessment,form,136,Oracle Forms 14c form with 19 triggers and 16 program units,web/features/casework; JusticeFlow.Casework; JusticeFlow.ChargeAssessment,replaced,Domain wave 1,,,
 JF_MENU,"Shared Platform, Navigation & Access Administration",menu,39,Oracle Forms 14c menu with 17 shared-library call sites,web/shell,replaced,Cross-cutting,,,
-jf_common,Casework & Charge Assessment,library,656,Shared PL/SQL library with 29 routines,web/shell; JusticeFlow.Sessions; JusticeFlow.Data,replaced,"Sample, remainder",0,0,29
+jf_common,Casework & Charge Assessment,library,656,Shared PL/SQL library with 29 routines,web/shell; JusticeFlow.Api; JusticeFlow.Sessions; JusticeFlow.Data,replaced,"Sample, remainder",0,0,29
 JF_RPT_CASE_AUDIT_HISTORY,"Records, Audit & Reporting",report,140,Oracle Reports layout of the regional audit history over one claimed dataset,JusticeFlow.Reporting,replaced,Domain wave 3,,,
 JF_RPT_CROWN_PIPELINE,Casework & Charge Assessment,report,140,Oracle Reports layout of the Crown prosecution pipeline by stage over one claimed dataset,JusticeFlow.Reporting,replaced,"Sample, remainder",1,0,1
 JF_RPT_DAILY_DOCKET,Court Operations & Scheduling,report,140,Oracle Reports layout of hearings booked on the daily court docket over one claimed dataset,JusticeFlow.Reporting,replaced,Domain wave 2,,,
