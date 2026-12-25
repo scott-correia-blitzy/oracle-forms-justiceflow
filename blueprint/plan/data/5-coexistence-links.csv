@@ -1,0 +1,30 @@
+link_kind,earlier_module,earlier_phase,later_module,later_phase,call_sites,reference_sites,usable,source_file,source_lines,served_until
+menu access,jf_common,"Sample, remainder",JF_MENU,Cross-cutting,2,1,Y,forms/jf_common.pld,322; 324,Cross-cutting
+navigation,jf_common,"Sample, remainder",JF_HOME,Cross-cutting,1,5,Y,forms/jf_common.pld,54; 258; 285; 287; 288; 595,Cross-cutting
+navigation,jf_common,"Sample, remainder",JF_CALENDAR,Domain wave 2,1,3,Y,forms/jf_common.pld,57; 595; 626; 627,Domain wave 2
+navigation,jf_common,"Sample, remainder",JF_HEARING,Domain wave 2,1,3,Y,forms/jf_common.pld,58; 595; 628; 629,Domain wave 2
+navigation,jf_common,"Sample, remainder",JF_INTAKE,Domain wave 1,1,3,Y,forms/jf_common.pld,55; 595; 620; 621,Domain wave 1
+navigation,jf_common,"Sample, remainder",JF_REGISTRY,Domain wave 2,1,3,Y,forms/jf_common.pld,57; 595; 624; 625,Domain wave 2
+navigation,jf_common,"Sample, remainder",JF_REVIEW,Domain wave 1,1,3,Y,forms/jf_common.pld,56; 595; 622; 623,Domain wave 1
+navigation,jf_common,"Sample, remainder",JF_ACCESS_ADMIN,Cross-cutting,1,1,Y,forms/jf_common.pld,59; 595,Cross-cutting
+navigation,jf_common,"Sample, remainder",JF_AUDIT,Domain wave 3,1,1,Y,forms/jf_common.pld,60; 595,Domain wave 3
+navigation,jf_common,"Sample, remainder",JF_DOCUMENTS,Domain wave 2,1,1,Y,forms/jf_common.pld,58; 595,Domain wave 2
+navigation,JF_CASE,"Sample, remainder",JF_INTAKE,Domain wave 1,1,1,N,forms/xml/jf_case_fmb.xml | sql/07_api_types_and_core.sql,39 | 863; 890; 917,Domain wave 1
+navigation,jf_common,"Sample, remainder",JF_QUEUE,Cross-cutting,1,1,Y,forms/jf_common.pld,54; 595,Cross-cutting
+navigation,jf_common,"Sample, remainder",JF_RECORDS,Domain wave 3,1,1,Y,forms/jf_common.pld,59; 595,Domain wave 3
+navigation,jf_common,"Sample, remainder",JF_REPORTS,Domain wave 3,1,1,Y,forms/jf_common.pld,60; 595,Domain wave 3
+static only,JF_ASSESSMENT,"Sample, remainder",JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_assessment_fmb.xml,3,Cross-cutting
+static only,JF_AUDIT,Domain wave 3,JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_audit_fmb.xml,3,Cross-cutting
+static only,JF_CALENDAR,Domain wave 2,JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_calendar_fmb.xml,3,Cross-cutting
+static only,JF_CASE,"Sample, remainder",JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_case_fmb.xml,3,Cross-cutting
+static only,JF_DOCUMENTS,Domain wave 2,JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_documents_fmb.xml,3,Cross-cutting
+static only,JF_HEARING,Domain wave 2,JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_hearing_fmb.xml,3,Cross-cutting
+static only,JF_INTAKE,Domain wave 1,JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_intake_fmb.xml,3,Cross-cutting
+static only,JF_POLICE_REPORT,"Sample, remainder",JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_police_report_fmb.xml,3,Cross-cutting
+static only,JF_RECORDS,Domain wave 3,JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_records_fmb.xml,3,Cross-cutting
+static only,JF_REGISTRY,Domain wave 2,JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_registry_fmb.xml,3,Cross-cutting
+static only,JF_REPORTS,Domain wave 3,JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_reports_fmb.xml,3,Cross-cutting
+static only,JF_REVIEW,Domain wave 1,JF_MENU,Cross-cutting,0,1,Y,forms/xml/jf_review_fmb.xml,3,Cross-cutting
+handover,JF_POLICE_REPORT,"Sample, remainder",JF_INTAKE,Domain wave 1,0,0,Y,sql/14_api_handoff_trusted.sql,577,Domain wave 1
+handover,JF_ASSESSMENT,"Sample, remainder",JF_REVIEW,Domain wave 1,0,0,Y,sql/07_api_types_and_core.sql | sql/11_api_casework.sql,2563 | 1157,Domain wave 1
+handover,JF_REVIEW,Domain wave 1,JF_REGISTRY,Domain wave 2,0,0,Y,sql/14_api_handoff_trusted.sql,686,Domain wave 2
