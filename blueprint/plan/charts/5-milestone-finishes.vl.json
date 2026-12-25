@@ -81,7 +81,7 @@
       "scale": {"domain": [0, 12]},
       "axis": {
         "values": [0, 3, 6, 9, 12],
-        "labelExpr": "datum.value == 0 ? 'Start' : 'Quarter ' + datum.value / 3"
+        "labelExpr": "{'0': 'Start', '3': 'Quarter 1', '6': 'Quarter 2', '9': 'Quarter 3', '12': 'Quarter 4'}[datum.value]"
       }
     }
   },

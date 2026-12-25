@@ -71,92 +71,52 @@
   },
   "width": 410,
   "height": {"step": 38},
-  "transform": [
-    {"calculate": "datum.first_step - 0.5", "as": "x1"},
-    {"calculate": "datum.last_step + 0.5", "as": "x2"},
-    {"calculate": "datum.milestone_step - 0.2", "as": "xm"}
-  ],
+  "encoding": {
+    "y": {"field": "phase", "type": "nominal", "sort": {"field": "order"}, "title": null, "axis": {"labelLimit": 370}}
+  },
   "layer": [
     {
       "transform": [{"filter": "datum.first_step !== null && datum.series == 'Phase span'"}],
-      "mark": {"type": "bar", "height": 26, "color": "#0072B2"},
+      "mark": {"type": "bar", "height": 26, "color": "#0072B2", "xOffset": -102.5, "x2Offset": 102.5},
       "encoding": {
-        "y": {
-          "field": "phase", "type": "nominal",
-          "sort": [
-            "Proof slice", "Sample, first pass", "Sample, remainder",
-            "Casework & Charge Assessment wave", "Court Operations & Scheduling wave",
-            "Records, Audit & Reporting wave", "Later ranking sets (conditional)",
-            "Cross-cutting", "Retirement of Oracle Forms 14c and Oracle Reports"
-          ],
-          "title": null, "axis": {"labelLimit": 370}
-        },
         "x": {
-          "field": "x1", "type": "quantitative",
+          "field": "first_step", "type": "quantitative",
           "scale": {"domain": [0.5, 2.5], "nice": false},
           "axis": {"values": [1, 2], "format": "d", "grid": false, "orient": "top", "labelFontSize": 14},
           "title": "Sequence step (position in the order)"
         },
-        "x2": {"field": "x2"}
+        "x2": {"field": "last_step"}
       }
     },
     {
       "transform": [{"filter": "datum.first_step !== null && datum.series == 'Conditional phase span'"}],
-      "mark": {"type": "bar", "height": 26, "color": "#F0E442", "stroke": "#000000", "strokeDash": [6, 4]},
+      "mark": {"type": "bar", "height": 26, "color": "#F0E442", "stroke": "#000000", "strokeDash": [6, 4], "xOffset": -102.5, "x2Offset": 102.5},
       "encoding": {
-        "y": {
-          "field": "phase", "type": "nominal",
-          "sort": [
-            "Proof slice", "Sample, first pass", "Sample, remainder",
-            "Casework & Charge Assessment wave", "Court Operations & Scheduling wave",
-            "Records, Audit & Reporting wave", "Later ranking sets (conditional)",
-            "Cross-cutting", "Retirement of Oracle Forms 14c and Oracle Reports"
-          ],
-          "title": null, "axis": {"labelLimit": 370}
-        },
-        "x": {"field": "x1", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}},
-        "x2": {"field": "x2"}
+        "x": {"field": "first_step", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}},
+        "x2": {"field": "last_step"}
       }
     },
     {
       "data": {"values": [{"b": 1.5}]},
       "mark": {"type": "rule", "strokeDash": [3, 3], "color": "#000000"},
       "encoding": {
-        "x": {"field": "b", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}}
+        "x": {"field": "b", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}},
+        "y": {"value": 0},
+        "y2": {"value": "height"}
       }
     },
     {
       "transform": [{"filter": "datum.milestone_step !== null"}],
-      "mark": {"type": "point", "shape": "diamond", "size": 260, "filled": true, "color": "#E69F00", "stroke": "#000000", "opacity": 1},
+      "mark": {"type": "point", "shape": "diamond", "size": 260, "filled": true, "color": "#E69F00", "stroke": "#000000", "opacity": 1, "xOffset": -41},
       "encoding": {
-        "y": {
-          "field": "phase", "type": "nominal",
-          "sort": [
-            "Proof slice", "Sample, first pass", "Sample, remainder",
-            "Casework & Charge Assessment wave", "Court Operations & Scheduling wave",
-            "Records, Audit & Reporting wave", "Later ranking sets (conditional)",
-            "Cross-cutting", "Retirement of Oracle Forms 14c and Oracle Reports"
-          ],
-          "title": null, "axis": {"labelLimit": 370}
-        },
-        "x": {"field": "xm", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}}
+        "x": {"field": "milestone_step", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}}
       }
     },
     {
       "transform": [{"filter": "datum.milestone_step !== null"}],
-      "mark": {"type": "text", "align": "left", "dx": 14, "fontWeight": "bold"},
+      "mark": {"type": "text", "align": "left", "dx": 14, "fontWeight": "bold", "xOffset": -41},
       "encoding": {
-        "y": {
-          "field": "phase", "type": "nominal",
-          "sort": [
-            "Proof slice", "Sample, first pass", "Sample, remainder",
-            "Casework & Charge Assessment wave", "Court Operations & Scheduling wave",
-            "Records, Audit & Reporting wave", "Later ranking sets (conditional)",
-            "Cross-cutting", "Retirement of Oracle Forms 14c and Oracle Reports"
-          ],
-          "title": null, "axis": {"labelLimit": 370}
-        },
-        "x": {"field": "xm", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}},
+        "x": {"field": "milestone_step", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}},
         "text": {"field": "milestones"}
       }
     },
@@ -164,16 +124,6 @@
       "transform": [{"filter": "datum.first_step === null"}],
       "mark": {"type": "text", "align": "left", "fontSize": 13},
       "encoding": {
-        "y": {
-          "field": "phase", "type": "nominal",
-          "sort": [
-            "Proof slice", "Sample, first pass", "Sample, remainder",
-            "Casework & Charge Assessment wave", "Court Operations & Scheduling wave",
-            "Records, Audit & Reporting wave", "Later ranking sets (conditional)",
-            "Cross-cutting", "Retirement of Oracle Forms 14c and Oracle Reports"
-          ],
-          "title": null, "axis": {"labelLimit": 370}
-        },
         "x": {"datum": 0.52, "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}},
         "text": {"field": "milestones"}
       }
