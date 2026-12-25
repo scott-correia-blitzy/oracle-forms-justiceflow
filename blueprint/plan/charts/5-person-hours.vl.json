@@ -1,0 +1,199 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Person-hours by workstream under both approaches",
+    "fontSize": 18,
+    "fontWeight": "normal",
+    "color": "#000000",
+    "anchor": "middle",
+    "frame": "bounds",
+    "offset": 12
+  },
+  "description": "Person-hours by workstream under both approaches",
+  "background": "white",
+  "usermeta": {
+    "category": "workstream",
+    "series": "approach",
+    "value": "hours",
+    "text": "label",
+    "panel": "detail",
+    "role": {
+      "Without Blitzy": "sample",
+      "With Blitzy": "target"
+    }
+  },
+  "data": {
+    "values": [
+      {"order": 1, "workstream": "Proof slice", "approach": "Without Blitzy", "hours": 340, "label": "~340", "main": true, "detail": null},
+      {"order": 1, "workstream": "Proof slice", "approach": "With Blitzy", "hours": 10, "label": "~10", "main": true, "detail": null},
+      {"order": 2, "workstream": "Sample, first pass and remainder", "approach": "Without Blitzy", "hours": 810, "label": "~810", "main": true, "detail": null},
+      {"order": 2, "workstream": "Sample, first pass and remainder", "approach": "With Blitzy", "hours": 10, "label": "~10", "main": true, "detail": null},
+      {"order": 3, "workstream": "Casework & Charge Assessment wave", "approach": "Without Blitzy", "hours": 120, "label": "~120", "main": true, "detail": "smaller workstreams"},
+      {"order": 3, "workstream": "Casework & Charge Assessment wave", "approach": "With Blitzy", "hours": 10, "label": "~10", "main": true, "detail": "smaller workstreams"},
+      {"order": 4, "workstream": "Court Operations & Scheduling wave", "approach": "Without Blitzy", "hours": 920, "label": "~920", "main": true, "detail": null},
+      {"order": 4, "workstream": "Court Operations & Scheduling wave", "approach": "With Blitzy", "hours": 10, "label": "~10", "main": true, "detail": null},
+      {"order": 5, "workstream": "Records, Audit & Reporting wave", "approach": "Without Blitzy", "hours": 140, "label": "~140", "main": true, "detail": "smaller workstreams"},
+      {"order": 5, "workstream": "Records, Audit & Reporting wave", "approach": "With Blitzy", "hours": 10, "label": "~10", "main": true, "detail": "smaller workstreams"},
+      {"order": 6, "workstream": "Shared Platform, Navigation & Access Administration", "approach": "Without Blitzy", "hours": 520, "label": "~520", "main": true, "detail": null},
+      {"order": 6, "workstream": "Shared Platform, Navigation & Access Administration", "approach": "With Blitzy", "hours": 10, "label": "~10", "main": true, "detail": null},
+      {"order": 7, "workstream": "Interfaces and shared runtime", "approach": "Without Blitzy", "hours": 1200, "label": "~1,200", "main": true, "detail": null},
+      {"order": 7, "workstream": "Interfaces and shared runtime", "approach": "With Blitzy", "hours": 40, "label": "~40", "main": true, "detail": null},
+      {"order": 8, "workstream": "Recording and expert input", "approach": "Without Blitzy", "hours": null, "label": "to be verified", "main": true, "detail": null},
+      {"order": 8, "workstream": "Recording and expert input", "approach": "With Blitzy", "hours": null, "label": "to be verified", "main": true, "detail": null},
+      {"order": 9, "workstream": "Technical governance", "approach": "Without Blitzy", "hours": 1200, "label": "~1,200", "main": true, "detail": null},
+      {"order": 9, "workstream": "Technical governance", "approach": "With Blitzy", "hours": 40, "label": "~40", "main": true, "detail": null},
+      {"order": 10, "workstream": "Automated parity review", "approach": "Without Blitzy", "hours": 1200, "label": "~1,200", "main": true, "detail": null},
+      {"order": 10, "workstream": "Automated parity review", "approach": "With Blitzy", "hours": 40, "label": "~40", "main": true, "detail": null},
+      {"order": 11, "workstream": "Data tooling", "approach": "Without Blitzy", "hours": null, "label": "to be verified", "main": true, "detail": null},
+      {"order": 11, "workstream": "Data tooling", "approach": "With Blitzy", "hours": null, "label": "to be verified", "main": true, "detail": null},
+      {"order": 12, "workstream": "Technical governance, Phase 1 part", "approach": "Without Blitzy", "hours": 800, "label": "~800", "main": false, "detail": "technical governance"},
+      {"order": 12, "workstream": "Technical governance, Phase 1 part", "approach": "With Blitzy", "hours": 20, "label": "~20", "main": false, "detail": "technical governance"},
+      {"order": 13, "workstream": "Technical governance, Phase 3 part", "approach": "Without Blitzy", "hours": 400, "label": "~400", "main": false, "detail": "technical governance"},
+      {"order": 13, "workstream": "Technical governance, Phase 3 part", "approach": "With Blitzy", "hours": 20, "label": "~20", "main": false, "detail": "technical governance"}
+    ]
+  },
+  "vconcat": [
+    {
+      "width": 410,
+      "height": {"step": 13, "for": "offset"},
+      "transform": [{"filter": "datum.main"}],
+      "encoding": {
+        "y": {
+          "field": "workstream",
+          "type": "nominal",
+          "sort": {"field": "order", "op": "min", "order": "ascending"},
+          "title": null,
+          "axis": {"labelLimit": 370, "labelFontSize": 13}
+        }
+      },
+      "layer": [
+        {
+          "transform": [{"filter": "datum.hours !== null"}],
+          "mark": {"type": "bar", "stroke": "#000000", "strokeWidth": 1},
+          "encoding": {
+            "x": {"field": "hours", "type": "quantitative", "title": "Person-hours", "scale": {"domain": [0, 1350], "nice": false}},
+            "yOffset": {"field": "approach", "type": "nominal", "sort": ["Without Blitzy", "With Blitzy"]},
+            "color": {
+              "field": "approach", "type": "nominal", "title": null,
+              "scale": {"domain": ["Without Blitzy", "With Blitzy"], "range": ["#E69F00", "#0072B2"]}
+            },
+            "strokeDash": {
+              "field": "approach", "type": "nominal", "title": null,
+              "scale": {"domain": ["Without Blitzy", "With Blitzy"], "range": [[5, 3], [1, 0]]}
+            }
+          }
+        },
+        {
+          "transform": [{"filter": "datum.hours !== null"}],
+          "mark": {"type": "text", "align": "left", "dx": 5, "fontSize": 12},
+          "encoding": {
+            "x": {"field": "hours", "type": "quantitative", "title": "Person-hours", "scale": {"domain": [0, 1350], "nice": false}},
+            "yOffset": {"field": "approach", "type": "nominal", "sort": ["Without Blitzy", "With Blitzy"]},
+            "text": {"field": "label"}
+          }
+        },
+        {
+          "transform": [{"filter": "datum.hours === null && datum.approach === 'Without Blitzy'"}],
+          "mark": {"type": "text", "align": "left", "dx": 5, "dy": 6.5, "fontStyle": "italic"},
+          "encoding": {
+            "x": {"datum": 0, "type": "quantitative"},
+            "yOffset": {"field": "approach", "type": "nominal", "sort": ["Without Blitzy", "With Blitzy"]},
+            "text": {"field": "label"}
+          }
+        }
+      ]
+    },
+    {
+      "title": {"text": "Detail: smaller workstreams", "fontSize": 14, "anchor": "start", "color": "#000000"},
+      "width": 410,
+      "height": {"step": 13, "for": "offset"},
+      "transform": [{"filter": "datum.detail === 'smaller workstreams'"}],
+      "encoding": {
+        "y": {
+          "field": "workstream",
+          "type": "nominal",
+          "sort": {"field": "order", "op": "min", "order": "ascending"},
+          "title": null,
+          "axis": {"labelLimit": 370, "labelFontSize": 13}
+        },
+        "x": {"field": "hours", "type": "quantitative", "title": "Person-hours", "scale": {"domain": [0, 160]}}
+      },
+      "layer": [
+        {
+          "mark": {"type": "bar", "stroke": "#000000", "strokeWidth": 1},
+          "encoding": {
+            "yOffset": {"field": "approach", "type": "nominal", "sort": ["Without Blitzy", "With Blitzy"]},
+            "color": {
+              "field": "approach", "type": "nominal", "title": null,
+              "scale": {"domain": ["Without Blitzy", "With Blitzy"], "range": ["#E69F00", "#0072B2"]}
+            },
+            "strokeDash": {
+              "field": "approach", "type": "nominal", "title": null,
+              "scale": {"domain": ["Without Blitzy", "With Blitzy"], "range": [[5, 3], [1, 0]]}
+            }
+          }
+        },
+        {
+          "mark": {"type": "text", "align": "left", "dx": 5, "fontSize": 12},
+          "encoding": {
+            "yOffset": {"field": "approach", "type": "nominal", "sort": ["Without Blitzy", "With Blitzy"]},
+            "text": {"field": "label"}
+          }
+        }
+      ]
+    },
+    {
+      "title": {"text": "Detail: technical governance", "fontSize": 14, "anchor": "start", "color": "#000000"},
+      "width": 410,
+      "height": {"step": 13, "for": "offset"},
+      "transform": [{"filter": "datum.detail === 'technical governance'"}],
+      "encoding": {
+        "y": {
+          "field": "workstream",
+          "type": "nominal",
+          "sort": {"field": "order", "op": "min", "order": "ascending"},
+          "title": null,
+          "axis": {"labelLimit": 370, "labelFontSize": 13}
+        },
+        "x": {"field": "hours", "type": "quantitative", "title": "Person-hours", "scale": {"domain": [0, 1350]}}
+      },
+      "layer": [
+        {
+          "mark": {"type": "bar", "stroke": "#000000", "strokeWidth": 1},
+          "encoding": {
+            "yOffset": {"field": "approach", "type": "nominal", "sort": ["Without Blitzy", "With Blitzy"]},
+            "color": {
+              "field": "approach", "type": "nominal", "title": null,
+              "scale": {"domain": ["Without Blitzy", "With Blitzy"], "range": ["#E69F00", "#0072B2"]}
+            },
+            "strokeDash": {
+              "field": "approach", "type": "nominal", "title": null,
+              "scale": {"domain": ["Without Blitzy", "With Blitzy"], "range": [[5, 3], [1, 0]]}
+            }
+          }
+        },
+        {
+          "mark": {"type": "text", "align": "left", "dx": 5, "fontSize": 12},
+          "encoding": {
+            "yOffset": {"field": "approach", "type": "nominal", "sort": ["Without Blitzy", "With Blitzy"]},
+            "text": {"field": "label"}
+          }
+        }
+      ]
+    }
+  ],
+  "resolve": {"scale": {"color": "shared"}},
+  "config": {
+    "font": "Liberation Sans, Arial, sans-serif",
+    "axis": {
+      "labelFontSize": 14, "titleFontSize": 14, "labelColor": "#000000", "titleColor": "#000000",
+      "labelLimit": 370, "gridColor": "#E5E5E5"
+    },
+    "legend": {
+      "labelFontSize": 14, "titleFontSize": 14, "labelColor": "#000000", "titleColor": "#000000",
+      "orient": "top", "labelLimit": 400
+    },
+    "text": {"fontSize": 14, "color": "#000000"},
+    "view": {"stroke": null}
+  }
+}

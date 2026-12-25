@@ -1,0 +1,138 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Milestone finishes under both approaches",
+    "fontSize": 18,
+    "fontWeight": "normal",
+    "color": "#000000",
+    "anchor": "middle",
+    "frame": "bounds",
+    "offset": 12
+  },
+  "description": "Milestone finishes under both approaches",
+  "background": "white",
+  "usermeta": {
+    "category": "label",
+    "series": "approach",
+    "value": "finish_months",
+    "text": "finish",
+    "role": {
+      "Without Blitzy": "sample",
+      "With Blitzy": "target"
+    }
+  },
+  "data": {
+    "values": [
+      {"milestone": "M-01", "label": "M-01, without Blitzy", "approach": "Without Blitzy", "step": 1, "finish_months": 2.0, "finish": "Week 8.7 (Month 2.0)"},
+      {"milestone": "M-01", "label": "M-01, with Blitzy", "approach": "With Blitzy", "step": 1, "finish_months": 0.1, "finish": "Week 0.3 (Month 0.1)"},
+      {"milestone": "M-02", "label": "M-02, without Blitzy", "approach": "Without Blitzy", "step": 1, "finish_months": 3.0, "finish": "Month 3.0"},
+      {"milestone": "M-02", "label": "M-02, with Blitzy", "approach": "With Blitzy", "step": 1, "finish_months": 0.3, "finish": "Week 1.4 (Month 0.3)"},
+      {"milestone": "M-03", "label": "M-03, without Blitzy", "approach": "Without Blitzy", "step": 1, "finish_months": 4.0, "finish": "Month 4.0"},
+      {"milestone": "M-03", "label": "M-03, with Blitzy", "approach": "With Blitzy", "step": 1, "finish_months": 0.4, "finish": "Week 1.6 (Month 0.4)"},
+      {"milestone": "M-04", "label": "M-04, without Blitzy", "approach": "Without Blitzy", "step": 1, "finish_months": 5.0, "finish": "Month 5.0"},
+      {"milestone": "M-04", "label": "M-04, with Blitzy", "approach": "With Blitzy", "step": 1, "finish_months": 0.4, "finish": "Week 1.7 (Month 0.4)"},
+      {"milestone": "M-05", "label": "M-05, without Blitzy", "approach": "Without Blitzy", "step": 1, "finish_months": 6.0, "finish": "Month 6.0"},
+      {"milestone": "M-05", "label": "M-05, with Blitzy", "approach": "With Blitzy", "step": 1, "finish_months": 0.4, "finish": "Week 1.9 (Month 0.4)"},
+      {"milestone": "M-06", "label": "M-06, without Blitzy", "approach": "Without Blitzy", "step": 2, "finish_months": 7.0, "finish": "Month 7.0"},
+      {"milestone": "M-06", "label": "M-06, with Blitzy", "approach": "With Blitzy", "step": 2, "finish_months": 0.8, "finish": "Week 3.3 (Month 0.8)"},
+      {"milestone": "M-07", "label": "M-07, without Blitzy", "approach": "Without Blitzy", "step": 2, "finish_months": 8.0, "finish": "Month 8.0"},
+      {"milestone": "M-07", "label": "M-07, with Blitzy", "approach": "With Blitzy", "step": 2, "finish_months": 0.8, "finish": "Week 3.4 (Month 0.8)"},
+      {"milestone": "M-08", "label": "M-08, without Blitzy", "approach": "Without Blitzy", "step": 2, "finish_months": 9.0, "finish": "Month 9.0"},
+      {"milestone": "M-08", "label": "M-08, with Blitzy", "approach": "With Blitzy", "step": 2, "finish_months": 0.8, "finish": "Week 3.6 (Month 0.8)"},
+      {"milestone": "M-09", "label": "M-09, without Blitzy", "approach": "Without Blitzy", "step": 2, "finish_months": 10.0, "finish": "Month 10.0"},
+      {"milestone": "M-09", "label": "M-09, with Blitzy", "approach": "With Blitzy", "step": 2, "finish_months": 0.9, "finish": "Week 3.7 (Month 0.9)"},
+      {"milestone": "M-10", "label": "M-10, without Blitzy", "approach": "Without Blitzy", "step": 2, "finish_months": 12.0, "finish": "Month 12 (Quarter 4)"},
+      {"milestone": "M-10", "label": "M-10, with Blitzy", "approach": "With Blitzy", "step": 2, "finish_months": 1.1, "finish": "Week 4.7 (Month 1.1)"}
+    ]
+  },
+  "width": 420,
+  "height": {"step": 26},
+  "encoding": {
+    "y": {
+      "field": "label",
+      "type": "nominal",
+      "sort": [
+        "M-01, without Blitzy", "M-01, with Blitzy",
+        "M-02, without Blitzy", "M-02, with Blitzy",
+        "M-03, without Blitzy", "M-03, with Blitzy",
+        "M-04, without Blitzy", "M-04, with Blitzy",
+        "M-05, without Blitzy", "M-05, with Blitzy",
+        "M-06, without Blitzy", "M-06, with Blitzy",
+        "M-07, without Blitzy", "M-07, with Blitzy",
+        "M-08, without Blitzy", "M-08, with Blitzy",
+        "M-09, without Blitzy", "M-09, with Blitzy",
+        "M-10, without Blitzy", "M-10, with Blitzy"
+      ],
+      "title": null,
+      "axis": {
+        "labelFontWeight": {
+          "condition": {
+            "test": "substring(datum.label, 0, 4) == 'M-05' || substring(datum.label, 0, 4) == 'M-10'",
+            "value": "bold"
+          },
+          "value": "normal"
+        }
+      }
+    },
+    "x": {
+      "field": "finish_months",
+      "type": "quantitative",
+      "title": "Quarters from notice to proceed",
+      "scale": {"domain": [0, 12]},
+      "axis": {
+        "values": [0, 3, 6, 9, 12],
+        "labelExpr": "datum.value == 0 ? 'Start' : 'Quarter ' + datum.value / 3"
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {"type": "bar", "stroke": "#000000", "strokeWidth": 1},
+      "encoding": {
+        "color": {
+          "field": "approach",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": ["Without Blitzy", "With Blitzy"],
+            "range": ["#E69F00", "#0072B2"]
+          }
+        },
+        "strokeDash": {
+          "field": "approach",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": ["Without Blitzy", "With Blitzy"],
+            "range": [[5, 3], [1, 0]]
+          }
+        }
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "left", "dx": 6},
+      "encoding": {"text": {"field": "finish"}}
+    }
+  ],
+  "config": {
+    "font": "Liberation Sans, Arial, sans-serif",
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 14,
+      "labelColor": "#000000",
+      "titleColor": "#000000",
+      "labelLimit": 370,
+      "gridColor": "#E5E5E5"
+    },
+    "legend": {
+      "labelFontSize": 14,
+      "titleFontSize": 14,
+      "labelColor": "#000000",
+      "titleColor": "#000000",
+      "orient": "top",
+      "labelLimit": 400
+    },
+    "text": {"fontSize": 14, "color": "#000000"},
+    "view": {"stroke": null}
+  }
+}
