@@ -31,9 +31,12 @@ flowchart LR
   F -->|"748 library calls"| L
   F -->|"445 call pairs"| U
   F -->|"89 package calls"| A
-  F -->|"`28 hosted instances,
-14 event triggers,
-15 event checks`"| J
+  F -->|"28 hosted instances"| J
+  J -->|"`15 event checks
+in 14 triggers:
+JfSideNav 12,
+JfSchedulerCalendar 2,
+JfMetricCards 1`"| F
   R -->|"5 dataset calls"| Q
   P -->|"8 handoff calls"| H
   T -->|"4 policies"| V
