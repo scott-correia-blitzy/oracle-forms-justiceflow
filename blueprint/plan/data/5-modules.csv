@@ -8,7 +8,7 @@ sql/12_api_handoff.sql,script,Casework & Charge Assessment,"Sample, remainder",6
 sql/11_api_casework.sql,script,Casework & Charge Assessment,"Sample, remainder",7,sql/04_sec_pkg_and_vpd.sql,retained,1,1272,1282,L,Y
 JfActivityTimeline,component,Casework & Charge Assessment,"Sample, remainder",8,,replaced,4,793,793,M,N
 JfSideNav,component,"Shared Platform, Navigation & Access Administration","Sample, remainder",9,,replaced,3,726,726,M,N
-jf_common,library,Casework & Charge Assessment,"Sample, remainder",10,sql/18_end_session.sql,replaced,1,656,956,L,Y
+jf_common,library,Casework & Charge Assessment,"Sample, remainder",10,JF_MENU; sql/18_end_session.sql,replaced,1,656,956,L,Y
 JfMetricCards,component,"Shared Platform, Navigation & Access Administration","Sample, remainder",11,,replaced,4,511,511,M,N
 JfProcessBar,component,"Shared Platform, Navigation & Access Administration","Sample, remainder",12,,replaced,3,429,429,M,N
 JfAppHeader,component,"Shared Platform, Navigation & Access Administration","Sample, remainder",13,,replaced,3,325,325,M,N
@@ -34,7 +34,7 @@ sql/20_report_datasets.sql,script,"Records, Audit & Reporting",Domain wave 3,1,s
 JF_RECORDS,form,"Records, Audit & Reporting",Domain wave 3,2,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/08_api_court_and_ops.sql; sql/16_api_gaps.sql,replaced,1,186,746,M,N
 JF_RPT_CASE_AUDIT_HISTORY,report,"Records, Audit & Reporting",Domain wave 3,3,sql/20_report_datasets.sql,replaced,1,140,150,S,N
 JF_RPT_RECORDS_RETENTION,report,"Records, Audit & Reporting",Domain wave 3,4,sql/20_report_datasets.sql,replaced,1,140,150,S,N
-JF_REPORTS,form,"Records, Audit & Reporting",Domain wave 3,5,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/16_api_gaps.sql; sql/20_report_datasets.sql,replaced,1,112,442,M,N
+JF_REPORTS,form,"Records, Audit & Reporting",Domain wave 3,5,JF_MENU; JF_RPT_CASE_AUDIT_HISTORY; JF_RPT_CROWN_PIPELINE; JF_RPT_DAILY_DOCKET; JF_RPT_QUEUE_AGING; JF_RPT_RECORDS_RETENTION; JF_RPT_ROOM_UTILIZATION; JfAppHeader; JfSideNav; jf_common; sql/16_api_gaps.sql; sql/20_report_datasets.sql,replaced,1,112,442,M,N
 JF_AUDIT,form,"Records, Audit & Reporting",Domain wave 3,6,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/16_api_gaps.sql,replaced,1,95,335,M,N
 sql/03_data_tables.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,1,,retained,1,823,823,L,N
 sql/05_smoke_seed.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,2,,retained,1,399,399,M,N

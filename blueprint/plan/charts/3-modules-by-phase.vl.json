@@ -67,8 +67,8 @@
       }
     ]
   },
-  "width": 390,
-  "height": { "step": 40 },
+  "width": 600,
+  "height": { "step": 60 },
   "layer": [
     {
       "mark": { "type": "bar", "stroke": "#000000", "strokeWidth": 1 },
@@ -82,13 +82,19 @@
             "Records, Audit & Reporting",
             "Shared Platform, Navigation & Access Administration"
           ],
-          "title": null
+          "title": null,
+          "scale": { "paddingInner": 0.4, "paddingOuter": 0.4 },
+          "axis": {
+            "labelExpr": "[split(datum.label, ' & ')[0], '& ' + split(datum.label, ' & ')[1]]",
+            "labelOffset": -8
+          }
         },
         "x": {
           "field": "modules",
           "type": "quantitative",
           "title": "Modules",
-          "stack": "zero"
+          "stack": "zero",
+          "axis": { "tickCount": 5 }
         },
         "order": { "field": "order", "type": "ordinal" },
         "color": {
@@ -126,6 +132,33 @@
         "order": { "field": "order", "type": "ordinal" },
         "detail": { "field": "series" },
         "text": { "field": "modules" }
+      }
+    },
+    {
+      "mark": { "type": "text", "fontSize": 13, "baseline": "bottom", "dy": -3 },
+      "encoding": {
+        "y": {
+          "field": "domain",
+          "type": "nominal",
+          "sort": [
+            "Casework & Charge Assessment",
+            "Court Operations & Scheduling",
+            "Records, Audit & Reporting",
+            "Shared Platform, Navigation & Access Administration"
+          ],
+          "title": null,
+          "bandPosition": 0
+        },
+        "x": {
+          "field": "modules",
+          "type": "quantitative",
+          "title": "Modules",
+          "stack": "zero",
+          "bandPosition": 0.5
+        },
+        "order": { "field": "order", "type": "ordinal" },
+        "detail": { "field": "series" },
+        "text": { "field": "phase" }
       }
     }
   ],
