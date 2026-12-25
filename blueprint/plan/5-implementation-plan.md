@@ -1023,7 +1023,7 @@ For `web/features/reporting`, BL-34 adds two API reads: `LIST_REPORT_CATALOGUE` 
 
 | Owner | Checks for web DTOs and report operations |
 | --- | --- |
-| **`JusticeFlow.Api`** | Request shape and types. Required report code, at most 50 characters. Numeric lifetime and job number. Identity from the session, never the request. Harness-only output. |
+| **`JusticeFlow.Api`** | Request shape and types. Required report code, fitting the `CREATE_JOB` field. Numeric lifetime and job number. Identity from the session, never the request. Harness-only output. |
 | **Feature services** | Forms checks, such as case and person selection. |
 | **Oracle database** | Report code allowlist, lifetime limits, roles, row filters, record versions and reasons. Requester, ownership and expiry before metadata use. Its audit rows stay unchanged. |
 

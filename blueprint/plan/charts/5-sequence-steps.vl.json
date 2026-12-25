@@ -133,7 +133,7 @@
     "font": "Liberation Sans, Arial, sans-serif",
     "axis": {
       "labelFontSize": 14, "titleFontSize": 14, "labelColor": "#000000", "titleColor": "#000000",
-      "labelLimit": 370, "gridColor": "#E5E5E5"
+      "labelLimit": 370, "gridColor": "#BFBFBF", "domainColor": "#000000", "tickColor": "#000000"
     },
     "text": {"fontSize": 14, "color": "#000000"},
     "view": {"stroke": null}
