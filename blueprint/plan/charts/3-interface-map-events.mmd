@@ -1,0 +1,31 @@
+---
+title: "Policies, handoffs and component events of the sample"
+config:
+  flowchart:
+    wrappingWidth: 340
+    padding: 8
+    nodeSpacing: 18
+    rankSpacing: 22
+---
+flowchart LR
+  F1["JF_CASE"]:::sample
+  F2["JF_ASSESSMENT"]:::sample
+  F3["JF_POLICE_REPORT"]:::sample
+  A["JfActivityTimeline<br/>TIMELINE_SELECTED"]:::target
+  M["JfMetricCards<br/>CARD_CLICKED"]:::target
+  B["JfProcessBar<br/>STAGE_CLICKED"]:::target
+  N["JfSideNav<br/>ITEM_CLICKED"]:::target
+  H["JfAppHeader<br/>no event used"]:::target
+  H --- F1 & F3 & F2
+  F1 --- A & M & B & N
+  F3 --- B & N
+  F2 --- N
+  KA["JF_POLICE_API"]:::rest -->|"filtered<br/>by"| P3["JF_VPD_POL_RPT<br/>on JF_POLICE_REPORT"]:::rest
+  KA -->|"emits<br/>events"| HI["JF_HANDOFF_INTERNAL"]:::rest
+  KC["JF_CROWN_API"]:::rest -.->|"not reached<br/>by a sample<br/>screen"| HI
+  KC -->|"filtered<br/>by"| P1["JF_VPD_PROS_CASE<br/>on JF_PROSECUTION_CASE"]:::rest
+  HI -->|"asks for"| IP["Insert permission,<br/>checked by<br/>JF_VPD_HANDOFF"]:::rest
+  IP --> P2["JF_VPD_PROS_CASE_INS<br/>on JF_PROSECUTION_CASE"]:::rest
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
