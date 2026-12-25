@@ -1,0 +1,37 @@
+construct,layer,count,sample_count,match_rule,target_handling
+WHEN-BUTTON-PRESSED,Form events,142,36,Trigger XML element with Name=WHEN-BUTTON-PRESSED in a FormModule,React button action with the same guards and command or navigation behavior
+WHEN-VALIDATE-ITEM,Form events,40,13,Trigger XML element with Name=WHEN-VALIDATE-ITEM in a FormModule,React field validation with the same unsaved-change behavior
+WHEN-CUSTOM-ITEM-EVENT,Form events,20,6,Trigger XML element with Name=WHEN-CUSTOM-ITEM-EVENT in a FormModule,Typed React callback with the same event name and values
+WHEN-LIST-CHANGED,Form events,19,5,Trigger XML element with Name=WHEN-LIST-CHANGED in a FormModule,React selection-change handler with the existing follow-up behavior
+WHEN-NEW-RECORD-INSTANCE,Form events,18,3,Trigger XML element with Name=WHEN-NEW-RECORD-INSTANCE in a FormModule,React active-record handler with the existing detail and action refreshes
+APP_DISCARD,Form events,15,3,Trigger XML element with Name=APP_DISCARD in a FormModule,React discard action with each screen’s existing rollback or message behavior
+APP_REFRESH,Form events,15,3,Trigger XML element with Name=APP_REFRESH in a FormModule,React refresh action that reloads the current screen’s data
+APP_SAVE,Form events,15,3,Trigger XML element with Name=APP_SAVE in a FormModule,React save action with each screen’s existing commit or message behavior
+ON-ERROR,Form events,15,3,Trigger XML element with Name=ON-ERROR in a FormModule,Shared error mapping and screen status with the existing visible result
+ON-MESSAGE,Form events,15,3,Trigger XML element with Name=ON-MESSAGE in a FormModule,Shared status handling with the existing message suppression rules
+WHEN-NEW-FORM-INSTANCE,Form events,15,3,Trigger XML element with Name=WHEN-NEW-FORM-INSTANCE in a FormModule,React route initialization with the same session context and initial load
+WHEN-MOUSE-DOUBLECLICK,Form events,3,1,Trigger XML element with Name=WHEN-MOUSE-DOUBLECLICK in a FormModule,React double-click handler for the same record action
+WHEN-TIMER-EXPIRED,Form events,1,0,Trigger XML element with Name=WHEN-TIMER-EXPIRED in a FormModule,React one-shot callback to reload document versions for the selected row
+WHEN OTHERS,Forms built-ins,189,81,WHEN OTHERS exception handler in decoded form or menu code or jf_common.pld outside comments and literals,"Error, fallback or suppressed result as in the current screen"
+COPY,Forms built-ins,91,25,COPY call in decoded form or menu code or jf_common.pld outside comments and literals,Typed state writes in the owning feature or shell
+SET_CUSTOM_PROPERTY,Forms built-ins,43,26,SET_CUSTOM_PROPERTY call in decoded form or menu code or jf_common.pld outside comments and literals,Typed React properties preserving the component contract
+FORMS_DDL,Forms built-ins,39,20,FORMS_DDL call in decoded form or menu code or jf_common.pld outside comments and literals,Explicit OracleTransaction commit and rollback in JusticeFlow.Data
+NAME_IN,Forms built-ins,23,13,NAME_IN call in decoded form or menu code or jf_common.pld outside comments and literals,Typed state reads in the owning feature or shell
+DEFAULT_VALUE,Forms built-ins,22,10,DEFAULT_VALUE call in decoded form or menu code or jf_common.pld outside comments and literals,Explicit initial values without overwriting existing state
+EXECUTE_TRIGGER,Forms built-ins,5,2,EXECUTE_TRIGGER call in decoded form or menu code or jf_common.pld outside comments and literals,"Explicit dispatch to the active screen’s refresh, save or discard action"
+TEXT_IO,Forms built-ins,4,4,TEXT_IO qualified member reference (including FILE_TYPE) in decoded form or menu code or jf_common.pld outside comments and literals,Diagnostic switch kept off by default
+ERASE,Forms built-ins,3,3,ERASE call in decoded form or menu code or jf_common.pld outside comments and literals,Explicit removal of the corresponding shell state
+Form exits,Forms built-ins,3,3,"CLEAR_FORM, EXIT_FORM or NEW_FORM call in decoded form or menu code or jf_common.pld outside comments and literals",Route or sign-out after the unsaved-changes prompt; implicit effects on pending work not stated in the plan
+CREATE_TIMER,Forms built-ins,1,0,CREATE_TIMER call in decoded form or menu code or jf_common.pld outside comments and literals,Replaceable one-shot timer for document-version lookup
+SHOW_ALERT,Forms built-ins,1,1,SHOW_ALERT call in decoded form or menu code or jf_common.pld outside comments and literals,"React prompt offering Save, Discard and Cancel"
+ROLLBACK TO,"Database, in force",73,50,ROLLBACK TO statement outside comments and literals in package bodies in force,Existing PL/SQL rollback to a savepoint inside the caller transaction
+WHEN OTHERS,"Database, in force",73,48,WHEN OTHERS exception handler outside comments and literals in package bodies in force,Existing PL/SQL exception handling with Oracle error mapping in JusticeFlow.Data
+Savepoints,"Database, in force",69,46,SAVEPOINT statement outside comments and literals in package bodies in force,Existing PL/SQL savepoints inside the caller transaction
+Row locks,"Database, in force",58,38,FOR UPDATE clause including OF and WAIT variants outside comments and literals in package bodies in force,Existing PL/SQL row locks and transaction lifetime
+SET_CONTEXT,"Database, in force",13,13,DBMS_SESSION.SET_CONTEXT call outside comments and literals in package bodies in force,Existing trusted context setters and cleanup in PL/SQL
+Policies,"Database, in force",7,3,"DBMS_RLS policy per schema, table and name after applying ADD_POLICY and DROP_POLICY in installation order; sample counts JF_VPD_PROS_CASE, JF_VPD_PROS_CASE_INS and JF_VPD_POL_RPT",Existing Oracle VPD policies under the named session user
+Units with restricted callers,"Database, in force",4,4,Distinct package or routine with ACCESSIBLE BY in a definition in force; repeated clauses count once,Existing Oracle caller restrictions; .NET calls public packages only
+Application contexts,"Database, in force",2,2,Distinct CREATE CONTEXT name in installation scripts,Retained Oracle contexts set and cleared by their trusted PL/SQL packages
+Autonomous transactions,"Database, in force",2,2,PRAGMA AUTONOMOUS_TRANSACTION declaration outside comments and literals in package bodies in force,Existing autonomous audit commits independent of caller rollback
+Shared array types,"Database, in force",2,2,TYPE ... IS TABLE OF ... INDEX BY declaration in a package specification in force,ODP.NET associative array parameter mapping in JusticeFlow.Data
+Pipelined functions,"Database, in force",1,0,Distinct function marked PIPELINED in a definition in force; its specification and body count once,Existing pipelined dataset read by JusticeFlow.Reporting

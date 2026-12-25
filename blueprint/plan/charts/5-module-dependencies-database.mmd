@@ -1,0 +1,28 @@
+---
+title: "Dependencies between retained scripts"
+config:
+  flowchart:
+    curve: linear
+    wrappingWidth: 340
+    nodeSpacing: 14
+    rankSpacing: 60
+---
+flowchart LR
+  S07["sql/07"]:::rest -->|"1"| S14["sql/14"]:::rest
+  S08["sql/08"]:::rest -->|"1"| S14
+  S16["sql/16"]:::rest -->|"1"| S19["sql/19"]:::rest
+  S14 -->|"5"| S13["sql/13"]:::rest
+  S04["sql/04"]:::rest
+  S07 -->|"74"| S04
+  S08 -->|"38"| S04
+  S14 -->|"52"| S04
+  S13 -->|"4"| S04
+  S16 -->|"26"| S04
+  S19 -->|"27"| S04
+  S11["sql/11"]:::rest -->|"36"| S04
+  S12["sql/12"]:::rest -->|"8"| S04
+  S18["sql/18"]:::rest -->|"9"| S04
+  S20["sql/20"]:::rest -->|"33"| S04
+  S22["sql/22"]:::rest -->|"11"| S04
+  S06["sql/06"]:::rest -.->|"5 policies"| S04
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

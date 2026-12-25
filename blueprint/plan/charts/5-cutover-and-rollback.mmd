@@ -1,0 +1,18 @@
+---
+title: "Cut-over of one agency, with rollback"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 40
+    rankSpacing: 30
+---
+flowchart TB
+  A["1. Oracle Forms in use"]:::sample --> B["2. Module accepted and<br/>approved by the agency"]:::target --> C["3. Module opens in the<br/>web navigation"]:::target --> Q{{"4. Works for the agency?"}}
+  Q -->|"no"| R["Way back: withdraw it from the<br/>web navigation and use<br/>the Forms version"]:::sample
+  R -->|"after the fix"| B
+  Q -->|"yes"| N{{"5. Every module moved?"}}
+  N -->|"no, next<br/>module"| B
+  N -->|"yes"| S["6. Parity sign-off for<br/>every module, after M-10"]:::target --> Z["7. Oracle Forms switched off,<br/>no way back"]:::rest
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
