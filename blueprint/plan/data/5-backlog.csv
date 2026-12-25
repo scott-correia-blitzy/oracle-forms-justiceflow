@@ -1,5 +1,5 @@
 bl_id,title,module,work_package,phase,size_class,depends_on,req_ids
-BL-01,"Named-user connection, identity check and session context per request",,WP-01,Proof slice,S,,REQ-03; REQ-09; REQ-15; REQ-16; REQ-17; REQ-18
+BL-01,Named-user connection checked on each checkout; session context loaded and enabled roles verified at sign-in,,WP-01,Proof slice,S,,REQ-03; REQ-09; REQ-15; REQ-16; REQ-17; REQ-18
 BL-02,JF_CASE overview,JF_CASE,WP-01,Proof slice,S,BL-01,REQ-11; REQ-12; REQ-19; REQ-47; REQ-48
 BL-03,JF_ASSESSMENT inquiry,JF_ASSESSMENT,WP-01,Proof slice,S,BL-01,REQ-19
 BL-04,Recorded cases and comparison harness,,WP-01,Proof slice,S,BL-02; BL-03,REQ-08; REQ-17; REQ-18
@@ -12,9 +12,9 @@ BL-10,ProcessBar component,JfProcessBar,WP-03,"Sample, remainder",L,BL-04,REQ-05
 BL-11,MetricCards component,JfMetricCards,WP-03,"Sample, remainder",L,BL-04,REQ-05; REQ-49; REQ-50; REQ-54
 BL-12,ActivityTimeline component,JfActivityTimeline,WP-03,"Sample, remainder",L,BL-04,REQ-05; REQ-49; REQ-50; REQ-55
 BL-13,Transaction runner and boundary records,JF_ASSESSMENT; JF_POLICE_REPORT,WP-03,"Sample, remainder",L,BL-04,REQ-04; REQ-22
-BL-14,Police report and allegation commands,JF_POLICE_REPORT,WP-04,"Sample, remainder",M,BL-05; BL-07; BL-13,REQ-16; REQ-21; REQ-23; REQ-24; REQ-25
+BL-14,Police report and allegation commands,JF_POLICE_REPORT,WP-04,"Sample, remainder",M,BL-05; BL-06; BL-07; BL-08; BL-09; BL-10; BL-11; BL-12; BL-13,REQ-16; REQ-21; REQ-23; REQ-24; REQ-25
 BL-15,"Review, certify, return and answer commands",JF_POLICE_REPORT,WP-04,"Sample, remainder",M,BL-14,REQ-16; REQ-21; REQ-26; REQ-27; REQ-28; REQ-31; REQ-33
-BL-16,Assessment and decision commands,JF_ASSESSMENT,WP-05,"Sample, remainder",M,BL-05; BL-06; BL-07; BL-13,REQ-16; REQ-21; REQ-36; REQ-37; REQ-38; REQ-39; REQ-40; REQ-41; REQ-42
+BL-16,Assessment and decision commands,JF_ASSESSMENT,WP-05,"Sample, remainder",M,BL-05; BL-06; BL-07; BL-08; BL-09; BL-10; BL-11; BL-12; BL-13,REQ-16; REQ-21; REQ-36; REQ-37; REQ-38; REQ-39; REQ-40; REQ-41; REQ-42
 BL-17,Prosecution commands,JF_ASSESSMENT,WP-05,"Sample, remainder",M,BL-16,REQ-16; REQ-21; REQ-43
 BL-18,Handoff across the two clients,JF_POLICE_REPORT,WP-06,"Sample, remainder",M,BL-15; BL-17,REQ-07; REQ-17; REQ-30; REQ-31; REQ-32; REQ-33; REQ-34; REQ-35
 BL-19,Report endpoint and worker,JF_RPT_CROWN_PIPELINE,WP-06,"Sample, remainder",M,BL-06; BL-15; BL-17,REQ-06; REQ-44; REQ-46

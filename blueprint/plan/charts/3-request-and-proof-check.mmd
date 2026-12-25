@@ -16,9 +16,9 @@ case selected, allegation selected, assessment version present, reason code chos
 The first that fails shows its own Forms message and makes no call.
 Otherwise the screen sends allegation ID, assessment version ID, decision,
 reason code, trimmed reason text, and the review flag, N if unset."]:::target
-  N3["3. JusticeFlow.Api receives the typed command and checks its structure, types and required IDs"]:::target
-  N4["4. JusticeFlow.ChargeAssessment checks lengths and allowed values, then starts the unit of work.
-A request that fails a check in step 3 or 4 ends before any Oracle call."]:::target
+  N3["3. JusticeFlow.Api receives the typed command, checks structure, types, required IDs, lengths"]:::target
+  N4["4. JusticeFlow.ChargeAssessment checks guards and allowed values, then starts the unit of work.
+A request that fails a check in step 3 or 4 never reaches step 6."]:::target
   N5["5. JusticeFlow.Data checks the named user, then opens the transaction on the first test database"]:::target
   N6["6. JF_CROWN_API.PROPOSE_ALLEGATION_DECISION sets its savepoint first.
 It then checks role and access and applies its own business checks,
