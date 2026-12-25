@@ -1,0 +1,21 @@
+---
+title: "Replaced modules of Casework & Charge Assessment"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 12
+    rankSpacing: 70
+---
+flowchart LR
+  D["Casework &<br/>Charge Assessment"]:::target
+  D --> M01["jf_common: services and shell"]:::sample
+  D --> M02["JfActivityTimeline: React component"]:::target
+  D --> M03["JF_CASE: case overview screen"]:::sample
+  D --> M04["JF_ASSESSMENT: inquiry and commands"]:::sample
+  D --> M05["JF_POLICE_REPORT: reads and commands"]:::sample
+  D --> M06["JF_RPT_CROWN_PIPELINE: dataset and worker"]:::sample
+  D --> M07["JF_RPT_QUEUE_AGING: report endpoint"]:::target
+  D --> M08["JF_REVIEW: review and release screen"]:::target
+  D --> M09["JF_INTAKE: intake screen"]:::target
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000

@@ -1,0 +1,121 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Planned proof-slice cases by class and parity scope",
+    "fontSize": 18,
+    "fontWeight": "normal",
+    "color": "#000000",
+    "anchor": "middle",
+    "frame": "bounds",
+    "offset": 12
+  },
+  "description": "Planned proof-slice cases by class and parity scope",
+  "background": "white",
+  "usermeta": {
+    "category": "case_class",
+    "series": "parity_scope",
+    "value": "cases",
+    "role": {
+      "In parity scope": "target",
+      "Deferred": "rest"
+    }
+  },
+  "data": {
+    "values": [
+      {"case_class": "Authorized read", "parity_scope": "In parity scope", "cases": 9, "order": 1},
+      {"case_class": "Screen events and state", "parity_scope": "In parity scope", "cases": 4, "order": 1},
+      {"case_class": "Lists and paging", "parity_scope": "In parity scope", "cases": 3, "order": 1},
+      {"case_class": "Row visibility and grants", "parity_scope": "In parity scope", "cases": 7, "order": 1},
+      {"case_class": "Refusal on an open screen", "parity_scope": "In parity scope", "cases": 3, "order": 1},
+      {"case_class": "Refused session", "parity_scope": "In parity scope", "cases": 1, "order": 1},
+      {"case_class": "Package probe", "parity_scope": "In parity scope", "cases": 16, "order": 1},
+      {"case_class": "Presentation", "parity_scope": "Deferred", "cases": 2, "order": 1}
+    ]
+  },
+  "width": 520,
+  "height": {"step": 34},
+  "layer": [
+    {
+      "mark": {"type": "bar", "stroke": "#000000", "strokeWidth": 1},
+      "encoding": {
+        "y": {
+          "field": "case_class",
+          "type": "nominal",
+          "sort": [
+            "Authorized read",
+            "Screen events and state",
+            "Lists and paging",
+            "Row visibility and grants",
+            "Refusal on an open screen",
+            "Refused session",
+            "Package probe",
+            "Presentation"
+          ],
+          "title": null
+        },
+        "x": {"field": "cases", "type": "quantitative", "title": "Planned cases", "stack": "zero"},
+        "order": {"field": "order", "type": "ordinal"},
+        "color": {
+          "field": "parity_scope",
+          "type": "nominal",
+          "title": "Parity scope",
+          "scale": {
+            "domain": ["In parity scope", "Deferred"],
+            "range": ["#0072B2", "#BFBFBF"]
+          }
+        }
+      }
+    },
+    {
+      "mark": {"type": "text", "fontWeight": "bold", "fontSize": 14},
+      "encoding": {
+        "y": {
+          "field": "case_class",
+          "type": "nominal",
+          "sort": [
+            "Authorized read",
+            "Screen events and state",
+            "Lists and paging",
+            "Row visibility and grants",
+            "Refusal on an open screen",
+            "Refused session",
+            "Package probe",
+            "Presentation"
+          ],
+          "title": null
+        },
+        "x": {
+          "field": "cases",
+          "type": "quantitative",
+          "title": "Planned cases",
+          "stack": "zero",
+          "bandPosition": 0.5
+        },
+        "order": {"field": "order", "type": "ordinal"},
+        "detail": {"field": "parity_scope"},
+        "text": {"field": "cases"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Liberation Sans, Arial, sans-serif",
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 14,
+      "labelColor": "#000000",
+      "titleColor": "#000000",
+      "labelLimit": 370,
+      "gridColor": "#E5E5E5"
+    },
+    "legend": {
+      "labelFontSize": 14,
+      "titleFontSize": 14,
+      "labelColor": "#000000",
+      "titleColor": "#000000",
+      "orient": "top",
+      "labelLimit": 400
+    },
+    "text": {"fontSize": 14, "color": "#000000"},
+    "view": {"stroke": null}
+  }
+}

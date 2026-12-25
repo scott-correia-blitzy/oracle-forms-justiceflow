@@ -1,0 +1,23 @@
+---
+title: "Modules of Court Operations & Scheduling"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 10
+    rankSpacing: 70
+---
+flowchart LR
+  D["Court Operations<br/>& Scheduling"]:::target
+  D --> M01["JfSchedulerCalendar: React component"]:::target
+  D --> M02["JF_HEARING: hearing screen"]:::target
+  D --> M03["JF_REGISTRY: court file screen"]:::target
+  D --> M04["JF_DOCUMENTS: document screen"]:::target
+  D --> M05["JF_CALENDAR: scheduling screen"]:::target
+  D --> M06["JF_RPT_DAILY_DOCKET: report endpoint"]:::target
+  D --> M07["JF_RPT_ROOM_UTILIZATION: report endpoint"]:::target
+  D --> M08["sql/08_api_court_and_ops.sql: retained"]:::rest
+  D --> M09["sql/10_api_workspace.sql: retained"]:::rest
+  D --> M10["sql/16_api_gaps.sql: retained"]:::rest
+  D --> M11["sql/19_fix_document_digest_chunk.sql: retained"]:::rest
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

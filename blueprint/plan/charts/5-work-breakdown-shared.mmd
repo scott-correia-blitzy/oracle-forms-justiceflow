@@ -1,0 +1,19 @@
+---
+title: "Replaced modules of Shared Platform, Navigation & Access Administration"
+config:
+  flowchart:
+    wrappingWidth: 460
+    nodeSpacing: 12
+    rankSpacing: 70
+---
+flowchart LR
+  D["Shared Platform,<br/>Navigation & Access<br/>Administration"]:::target
+  D --> M01["JfAppHeader: React component"]:::target
+  D --> M02["JfSideNav: React component"]:::target
+  D --> M03["JfProcessBar: React component"]:::target
+  D --> M04["JfMetricCards: React component"]:::target
+  D --> M05["JF_MENU: web navigation"]:::target
+  D --> M06["JF_ACCESS_ADMIN: administration screen, held Save"]:::target
+  D --> M07["JF_QUEUE: work queue screen"]:::target
+  D --> M08["JF_HOME: dashboard screen"]:::target
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
