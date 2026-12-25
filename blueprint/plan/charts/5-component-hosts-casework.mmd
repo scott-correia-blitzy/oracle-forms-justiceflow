@@ -1,0 +1,26 @@
+---
+title: "Casework & Charge Assessment forms and the Java components they host"
+config:
+  layout: elk
+  flowchart:
+    wrappingWidth: 340
+    padding: 32
+---
+flowchart LR
+  JF_CASE["JF_CASE"]:::sample
+  JF_POLICE_REPORT["JF_POLICE_REPORT"]:::sample
+  JF_ASSESSMENT["JF_ASSESSMENT"]:::sample
+  JF_INTAKE["JF_INTAKE"]:::target
+  JF_REVIEW["JF_REVIEW"]:::target
+  JfActivityTimeline(["JfActivityTimeline"]):::target
+  JfMetricCards(["JfMetricCards"]):::target
+  JfProcessBar(["JfProcessBar"]):::target
+  JfAppHeader(["JfAppHeader"]):::target
+  JfSideNav(["JfSideNav"]):::target
+  JF_CASE --> JfActivityTimeline & JfMetricCards & JfProcessBar & JfAppHeader & JfSideNav
+  JF_POLICE_REPORT --> JfProcessBar & JfAppHeader & JfSideNav
+  JF_ASSESSMENT --> JfAppHeader & JfSideNav
+  JF_INTAKE --> JfAppHeader & JfSideNav
+  JF_REVIEW --> JfAppHeader & JfSideNav
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000

@@ -1,0 +1,24 @@
+---
+title: "Retained scripts of Shared Platform, Navigation & Access Administration"
+config:
+  htmlLabels: false
+  flowchart:
+    wrappingWidth: 460
+    nodeSpacing: 10
+    rankSpacing: 70
+---
+flowchart LR
+  D["Shared Platform,<br/>Navigation & Access<br/>Administration"]:::target
+  D --> M01["sql/00_uninstall.sql: removal script"]:::rest
+  D --> M02["sql/01_accounts_and_roles.sql: accounts and roles"]:::rest
+  D --> M03["sql/02_sec_tables.sql: 11 security tables"]:::rest
+  D --> M04["sql/03_data_tables.sql: 51 data tables"]:::rest
+  D --> M05["sql/05_smoke_seed.sql: seed data"]:::rest
+  D --> M06["sql/09_api_grants.sql: grants"]:::rest
+  D --> M07["sql/15_verify_schema.sql: 22 verification views"]:::rest
+  D --> M08["sql/17_nav_targets.sql: replaced definition"]:::rest
+  D --> M09["sql/18_end_session.sql: session package"]:::rest
+  D --> M10["sql/21_demo_reference_data.sql: reference data"]:::rest
+  D --> M11["sql/22_process_bar_api.sql: process bar package"]:::rest
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

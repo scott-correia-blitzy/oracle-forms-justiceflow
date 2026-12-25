@@ -1,0 +1,43 @@
+bl_id,title,module,work_package,phase,size_class,depends_on,req_ids
+BL-01,"Named-user connection, identity check and session context per request",,WP-01,Proof slice,S,,REQ-03; REQ-09; REQ-15; REQ-16; REQ-17; REQ-18
+BL-02,JF_CASE overview,JF_CASE,WP-01,Proof slice,S,BL-01,REQ-11; REQ-12; REQ-19; REQ-47; REQ-48
+BL-03,JF_ASSESSMENT inquiry,JF_ASSESSMENT,WP-01,Proof slice,S,BL-01,REQ-19
+BL-04,Recorded cases and comparison harness,,WP-01,Proof slice,S,BL-02; BL-03,REQ-08; REQ-17; REQ-18
+BL-05,Police read-only screens,JF_POLICE_REPORT,WP-02,"Sample, first pass",S,BL-04,REQ-16; REQ-17; REQ-29; REQ-47; REQ-48
+BL-06,Crown pipeline dataset,JF_RPT_CROWN_PIPELINE,WP-02,"Sample, first pass",S,BL-04,REQ-06; REQ-44; REQ-45; REQ-46
+BL-07,Library services and React shell,jf_common,WP-03,"Sample, remainder",L,BL-04,REQ-01; REQ-02; REQ-10; REQ-13; REQ-14
+BL-08,AppHeader component,JfAppHeader,WP-03,"Sample, remainder",L,BL-04,REQ-05; REQ-49; REQ-50; REQ-51
+BL-09,SideNav component,JfSideNav,WP-03,"Sample, remainder",L,BL-04,REQ-05; REQ-49; REQ-50; REQ-52
+BL-10,ProcessBar component,JfProcessBar,WP-03,"Sample, remainder",L,BL-04,REQ-05; REQ-49; REQ-50; REQ-53
+BL-11,MetricCards component,JfMetricCards,WP-03,"Sample, remainder",L,BL-04,REQ-05; REQ-49; REQ-50; REQ-54
+BL-12,ActivityTimeline component,JfActivityTimeline,WP-03,"Sample, remainder",L,BL-04,REQ-05; REQ-49; REQ-50; REQ-55
+BL-13,Transaction runner and boundary records,JF_ASSESSMENT; JF_POLICE_REPORT,WP-03,"Sample, remainder",L,BL-04,REQ-04; REQ-22
+BL-14,Police report and allegation commands,JF_POLICE_REPORT,WP-04,"Sample, remainder",M,BL-05; BL-07; BL-13,REQ-16; REQ-21; REQ-23; REQ-24; REQ-25
+BL-15,"Review, certify, return and answer commands",JF_POLICE_REPORT,WP-04,"Sample, remainder",M,BL-14,REQ-16; REQ-21; REQ-26; REQ-27; REQ-28; REQ-31; REQ-33
+BL-16,Assessment and decision commands,JF_ASSESSMENT,WP-05,"Sample, remainder",M,BL-05; BL-06; BL-07; BL-13,REQ-16; REQ-21; REQ-36; REQ-37; REQ-38; REQ-39; REQ-40; REQ-41; REQ-42
+BL-17,Prosecution commands,JF_ASSESSMENT,WP-05,"Sample, remainder",M,BL-16,REQ-16; REQ-21; REQ-43
+BL-18,Handoff across the two clients,JF_POLICE_REPORT,WP-06,"Sample, remainder",M,BL-15; BL-17,REQ-07; REQ-17; REQ-30; REQ-31; REQ-32; REQ-33; REQ-34; REQ-35
+BL-19,Report endpoint and worker,JF_RPT_CROWN_PIPELINE,WP-06,"Sample, remainder",M,BL-06; BL-15; BL-17,REQ-06; REQ-44; REQ-46
+BL-20,Whole-sample comparison,JF_CASE; JF_ASSESSMENT; JF_POLICE_REPORT; jf_common; JF_RPT_CROWN_PIPELINE,WP-06,"Sample, remainder",M,BL-18; BL-19,REQ-08; REQ-20
+BL-21,Queue aging report,JF_RPT_QUEUE_AGING,,Domain wave 1,S,BL-19,REQ-06; REQ-56
+BL-22,Supervisory review and release,JF_REVIEW,,Domain wave 1,M,BL-07; BL-08; BL-09,REQ-57
+BL-23,Referral triage and routing,JF_INTAKE,,Domain wave 1,M,BL-07; BL-08; BL-09,REQ-58
+BL-24,SchedulerCalendar component,JfSchedulerCalendar,,Domain wave 2,L,,REQ-05; REQ-59
+BL-25,Hearings and dispositions,JF_HEARING,,Domain wave 2,M,BL-07; BL-08; BL-09,REQ-60
+BL-26,Registry referrals and court files,JF_REGISTRY,,Domain wave 2,M,BL-07; BL-08; BL-09; BL-10,REQ-61
+BL-27,Document versions and release,JF_DOCUMENTS,,Domain wave 2,M,BL-07; BL-08; BL-09,REQ-62
+BL-28,Calendar and bookings,JF_CALENDAR,,Domain wave 2,M,BL-07; BL-08; BL-09; BL-24,REQ-63
+BL-29,Daily docket report,JF_RPT_DAILY_DOCKET,,Domain wave 2,S,BL-19,REQ-06; REQ-64
+BL-30,Room utilization report,JF_RPT_ROOM_UTILIZATION,,Domain wave 2,S,BL-19,REQ-06; REQ-65
+BL-31,Records changes held until Save,JF_RECORDS,,Domain wave 3,M,BL-07; BL-08; BL-09,REQ-66
+BL-32,Case audit history report,JF_RPT_CASE_AUDIT_HISTORY,,Domain wave 3,S,BL-19,REQ-06; REQ-67
+BL-33,Records retention report,JF_RPT_RECORDS_RETENTION,,Domain wave 3,S,BL-19,REQ-06; REQ-68
+BL-34,Report requests and job status,JF_REPORTS,,Domain wave 3,M,BL-07; BL-08; BL-09; BL-19; BL-21; BL-29; BL-30; BL-32; BL-33,REQ-69
+BL-35,Read-only audit screen,JF_AUDIT,,Domain wave 3,M,BL-07; BL-08; BL-09,REQ-70
+BL-36,Role-based menu and action dispatch,JF_MENU,,Cross-cutting,S,BL-07,REQ-71
+BL-37,Access administration changes held until Save,JF_ACCESS_ADMIN,,Cross-cutting,L,BL-07; BL-08; BL-09; BL-36,REQ-72
+BL-38,Scoped work queue,JF_QUEUE,,Cross-cutting,S,BL-07; BL-08; BL-09; BL-36,REQ-73
+BL-39,Dashboard and work queue preview,JF_HOME,,Cross-cutting,S,BL-07; BL-08; BL-09; BL-11; BL-36,REQ-74
+BL-40,Interface closure for all 29 replaced modules,,,Cross-cutting,,BL-20; BL-21; BL-22; BL-23; BL-24; BL-25; BL-26; BL-27; BL-28; BL-29; BL-30; BL-31; BL-32; BL-33; BL-34; BL-35; BL-36; BL-37; BL-38; BL-39,REQ-01
+BL-41,Whole-estate comparison harness,,,Retirement,,BL-40,REQ-02; REQ-03; REQ-04; REQ-08
+BL-42,Cut-over verification tooling,,,Retirement,,BL-41,REQ-01; REQ-07

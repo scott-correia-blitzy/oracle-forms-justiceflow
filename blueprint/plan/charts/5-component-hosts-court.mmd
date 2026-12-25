@@ -1,0 +1,25 @@
+---
+title: "Court Operations & Scheduling forms and the Java components they host"
+config:
+  themeCSS: ".edgeLabel rect { opacity: 1; }"
+  htmlLabels: false
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 40
+    rankSpacing: 200
+---
+flowchart LR
+  JF_CALENDAR["JF_CALENDAR"]:::target
+  JF_DOCUMENTS["JF_DOCUMENTS"]:::target
+  JF_HEARING["JF_HEARING"]:::target
+  JF_REGISTRY["JF_REGISTRY"]:::target
+  JfSchedulerCalendar(["JfSchedulerCalendar"]):::target
+  JfAppHeader(["JfAppHeader"]):::target
+  JfSideNav(["JfSideNav"]):::target
+  JfProcessBar(["JfProcessBar"]):::target
+  JF_CALENDAR --> JfSchedulerCalendar & JfAppHeader & JfSideNav
+  JF_DOCUMENTS --> JfAppHeader & JfSideNav
+  JF_HEARING --> JfAppHeader & JfSideNav
+  JF_REGISTRY --> JfAppHeader & JfSideNav
+  JF_REGISTRY -->|"hosts twice"| JfProcessBar
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
