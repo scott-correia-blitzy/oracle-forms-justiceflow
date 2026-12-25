@@ -1,0 +1,19 @@
+---
+title: "One sample requirement from rule to acceptance"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 25
+    rankSpacing: 30
+---
+flowchart LR
+  subgraph A["What must hold"]
+    direction TB
+    F["FBR-02<br/>Business logic runs in service<br/>layers and existing packages"]:::target --> R["REQ-38<br/>Record a decision with a reason<br/>code and text per selected allegation"]:::target
+  end
+  subgraph B["How it is delivered and accepted"]
+    direction TB
+    L["BL-16<br/>Assessment and decision<br/>commands"]:::target --> T["TC-38<br/>Same step in both clients,<br/>rows and audit compared"]:::target --> C["AC-38<br/>Both clients store the<br/>same decision"]:::target
+  end
+  A --> B
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
