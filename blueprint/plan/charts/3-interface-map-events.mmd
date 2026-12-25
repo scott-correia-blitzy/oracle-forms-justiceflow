@@ -6,7 +6,7 @@ config:
     nodePlacementStrategy: NETWORK_SIMPLEX
   flowchart:
     wrappingWidth: 340
-    padding: 7
+    padding: 5
     nodeSpacing: 18
     rankSpacing: 22
 ---
@@ -14,25 +14,28 @@ flowchart LR
   subgraph database["Current Oracle Database policies and trusted handoffs"]
     direction LR
     KC["`JF_CROWN_API
-sending package`"]:::rest
+sample package,
+sender`"]:::sample
     KA["`JF_POLICE_API
-sending package`"]:::rest
-    HI["JF_HANDOFF_INTERNAL"]:::rest
+sample package,
+sender`"]:::sample
+    HI["`JF_HANDOFF_INTERNAL
+sample package`"]:::sample
     P1["`JF_VPD_PROS_CASE
-1 registration on table
-JF_PROSECUTION_CASE,
-predicate in JF_VPD`"]:::rest
+sample policy, 1 registration on
+table JF_PROSECUTION_CASE,
+predicate in JF_VPD`"]:::sample
     P3["`JF_VPD_POL_RPT
-1 registration on table
-JF_POLICE_REPORT,
-predicate in JF_VPD`"]:::rest
+sample policy, 1 registration on
+table JF_POLICE_REPORT,
+predicate in JF_VPD`"]:::sample
     P2["`JF_VPD_PROS_CASE_INS
-1 registration on table
-JF_PROSECUTION_CASE,
-predicate in JF_VPD_HANDOFF`"]:::rest
+sample policy, 1 registration on
+table JF_PROSECUTION_CASE,
+predicate in JF_VPD_HANDOFF`"]:::sample
     IP["`Insert permission,
-set by context helper
-JF_HANDOFF_PKG
+set by supporting
+package JF_HANDOFF_PKG
 in JF_HANDOFF_CTX`"]:::rest
     KA -->|"5 calls"| HI
     KC -.->|"`1 call,
@@ -56,11 +59,11 @@ ITEM_CLICKED, 3 event checks`"]:::target
     B["`JfProcessBar
 STAGE_CLICKED, 1 event check`"]:::target
     F1["`JF_CASE
-Forms screen`"]:::sample
+sample form`"]:::sample
     F3["`JF_POLICE_REPORT
-Forms screen`"]:::sample
+sample form`"]:::sample
     F2["`JF_ASSESSMENT
-Forms screen`"]:::sample
+sample form`"]:::sample
     H["`JfAppHeader
 no event used,
 0 event checks`"]:::target

@@ -8,7 +8,7 @@ config:
   flowchart:
     curve: linear
     wrappingWidth: 340
-    minNodeWidth: 60
+    minNodeWidth: 140
     padding: 16
 ---
 flowchart LR
@@ -33,7 +33,7 @@ flowchart LR
   JF_HEARING --> jf_common
   JF_REGISTRY -->|"6"| sql16
   JF_REGISTRY --> jf_common
-  JF_REGISTRY -->|"3"| sql14["sql/14"]:::rest
+  JF_REGISTRY -->|"3"| sql14["sql/14"]:::sample
   JF_REGISTRY -->|"2"| sql22["sql/22"]:::rest
   JF_RPT_DAILY_DOCKET -->|"1"| sql20["sql/20"]:::rest
   JF_RPT_ROOM_UTILIZATION -->|"1"| sql20

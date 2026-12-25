@@ -7,36 +7,53 @@ config:
   flowchart:
     curve: linear
     wrappingWidth: 340
-    padding: 8
+    padding: 4
     nodeSpacing: 32
     rankSpacing: 70
 ---
 flowchart LR
   T3["`Triggers of
-JF_POLICE_REPORT`"]:::sample -->|"`23 trigger-to-unit
+JF_POLICE_
+REPORT,
+sample form`"]:::sample -->|"`23 trigger-to-unit
 45 unit-to-unit
-pairs`"| F3["JF_POLICE_REPORT"]:::sample
+pairs`"| F3["`JF_POLICE_
+REPORT
+sample form`"]:::sample
   T1["`Triggers of
-JF_CASE`"]:::sample -->|"`16 trigger-to-unit
+JF_CASE,
+sample form`"]:::sample -->|"`16 trigger-to-unit
 5 unit-to-unit
-pairs`"| F1["JF_CASE"]:::sample
+pairs`"| F1["`JF_CASE
+sample form`"]:::sample
   R["`JF_RPT_CROWN_
-PIPELINE`"]:::sample --->|"1"| E["JF_REPORT_API"]:::rest
+PIPELINE
+sample report`"]:::sample --->|"1 call"| E["`JF_REPORT_API
+supporting package`"]:::rest
   T2["`Triggers of
-JF_ASSESSMENT`"]:::sample -->|"`25 trigger-to-unit
+JF_ASSESSMENT,
+sample form`"]:::sample -->|"`25 trigger-to-unit
 49 unit-to-unit
-pairs`"| F2["JF_ASSESSMENT"]:::sample
-  F3 -->|"9"| O["JF_POLICE_API"]:::rest
-  F3 -->|"94"| L["jf_common"]:::sample
-  F3 -->|"7"| C["JF_CASEWORK_API"]:::rest
-  F3 -->|"1"| P["JF_PROCESS_API"]:::rest
-  F1 -->|"4"| Q["JF_QUEUE_API"]:::rest
-  F1 -->|"48"| L
-  F1 -->|"1"| P
-  F2 -->|"2"| Q
-  F2 -->|"12"| K["JF_CROWN_API"]:::rest
-  F2 -->|"104"| L
-  F2 -->|"4"| C
-  L -->|"2"| S["JF_SESSION_API"]:::rest
+pairs`"| F2["`JF_ASSESSMENT
+sample form`"]:::sample
+  F3 -->|"9 calls"| O["`JF_POLICE_API
+sample package`"]:::sample
+  F3 -->|"94 calls"| L["`jf_common
+sample module`"]:::sample
+  F3 -->|"7 calls"| C["`JF_CASEWORK_API
+sample package`"]:::sample
+  F3 -->|"1 call"| P["`JF_PROCESS_API
+supporting package`"]:::rest
+  F1 -->|"4 calls"| Q["`JF_QUEUE_API
+supporting package`"]:::rest
+  F1 -->|"48 calls"| L
+  F1 -->|"1 call"| P
+  F2 -->|"2 calls"| Q
+  F2 -->|"12 calls"| K["`JF_CROWN_API
+sample package`"]:::sample
+  F2 -->|"104 calls"| L
+  F2 -->|"4 calls"| C
+  L -->|"2 calls"| S["`JF_SESSION_API
+supporting package`"]:::rest
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

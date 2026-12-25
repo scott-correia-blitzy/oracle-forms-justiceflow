@@ -24,8 +24,8 @@ flowchart LR
   48 library calls`"]:::sample
   JF_RPT_CROWN_PIPELINE["JF_RPT_CROWN_PIPELINE"]:::sample
   JF_RPT_QUEUE_AGING["JF_RPT_QUEUE_AGING"]:::target
-  JF_REVIEW -->|"6"| sql14["sql/14"]:::rest
-  JF_REVIEW -->|"6"| sql11["sql/11"]:::rest
+  JF_REVIEW -->|"6"| sql14["sql/14"]:::sample
+  JF_REVIEW -->|"6"| sql11["sql/11"]:::sample
   JF_REVIEW --> jf_common["jf_common"]:::sample
   JF_POLICE_REPORT -->|"9"| sql14
   JF_POLICE_REPORT -->|"7"| sql11
@@ -33,7 +33,7 @@ flowchart LR
   JF_POLICE_REPORT -->|"1"| sql22["sql/22"]:::rest
   JF_INTAKE -->|"5"| sql11
   JF_INTAKE --> jf_common
-  JF_INTAKE -->|"3"| sql07["sql/07"]:::rest
+  JF_INTAKE -->|"3"| sql07["sql/07"]:::sample
   JF_ASSESSMENT -->|"4"| sql11
   JF_ASSESSMENT --> jf_common
   JF_ASSESSMENT -->|"14"| sql07

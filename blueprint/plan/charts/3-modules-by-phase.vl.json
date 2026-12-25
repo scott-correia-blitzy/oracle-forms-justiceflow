@@ -170,7 +170,7 @@
       "labelColor": "#000000",
       "titleColor": "#000000",
       "labelLimit": 370,
-      "gridColor": "#BFBFBF",
+      "grid": false,
       "domainColor": "#000000",
       "tickColor": "#000000"
     },

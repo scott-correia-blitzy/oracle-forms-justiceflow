@@ -10,7 +10,7 @@ config:
 ---
 flowchart TB
   S07["`sql/07
-  Queue and Crown`"]:::rest
+  Queue and Crown`"]:::sample
   S08["`sql/08
   Schedule, hearings, tasks,
   records and audit`"]:::rest
@@ -18,15 +18,15 @@ flowchart TB
   Workspace`"]:::rest
   S14["`sql/14
   Handoff, police,
-  review and registry`"]:::rest
+  review and registry`"]:::sample
   S19["`sql/19
   Documents`"]:::rest
   S11["`sql/11
-  Casework`"]:::rest
+  Casework`"]:::sample
   S12["`sql/12
-  Access administration`"]:::rest
+  Access administration`"]:::sample
   S13["`sql/13
-  Handoff security`"]:::rest
+  Handoff security`"]:::sample
   S18["`sql/18
   Session`"]:::rest
   S20["`sql/20
@@ -34,9 +34,9 @@ flowchart TB
   S22["`sql/22
   Process bar`"]:::rest
   S06["`sql/06
-  Row filter policies`"]:::rest
+  Row filter policies`"]:::sample
   S04["`sql/04
-  Security checks, audit writes and row filters`"]:::rest
+  Security checks, audit writes and row filters`"]:::sample
   S07 -->|"1"| S14
   S08 -->|"1"| S14
   S16 -->|"1"| S19
@@ -55,4 +55,5 @@ flowchart TB
   S06 -.->|"5 policies"| S04
   S11 ~~~ S18 ~~~ S22
   S12 ~~~ S20 ~~~ S06
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

@@ -6,25 +6,25 @@ Document 2 of 5; document 1 is the Technical Specification.
 
 The project modernizes all of JusticeFlow, about 27,900 lines of code across 69 code files (16 Forms2XML modules, 1 shared PL/SQL library, 6 Oracle Reports XML definitions, 23 SQL and PL/SQL files, and 23 Java Bean files), from Oracle Forms 14c to .NET and React while retaining the Oracle database; Casework and Charge Assessment (JF_CASE, JF_ASSESSMENT, and JF_POLICE_REPORT with jf_common.pld, core casework and handoff PL/SQL packages, VPD policies, and JF_RPT_CROWN_PIPELINE) is the representative sample chosen in consultation with the client. (see Implementation plan, Defined scope of delivery).
 
-Current rules determine what the target preserves. Security findings identify controls to review before parity sign-off.
+The target preserves 336 of the sample's 338 rules (Business rules catalog). The security review lists 20 findings, 13 of them High, each with the phase that decides it (Security and vulnerability assessment).
 
-**Rules cross layers.** Forms and the shared library decide when to call a package, while Oracle decides which rows the caller can see.
+**Rules cross layers.** Forms and the shared library decide when to call a package, while Oracle decides which rows the caller can see (Current-state business rules).
 
-**Transactions have two owners today.** Forms controls command commits. Oracle preserves package savepoints and commits audit records independently.
+**Transactions have two owners today.** Forms controls command commits. Oracle preserves package savepoints and commits audit records independently (Future-state business rules).
 
-**Authorization checks differ.** The case list checks assignment dates. The prosecution case filter checks the active flag but not those dates, so counsel can still see a case after the assignment ends. An empty result does not always mean a refused call.
+**Authorization checks differ.** The case list checks assignment dates. The prosecution case filter checks the active flag but not those dates, so counsel can still see a case after the assignment ends. An empty result does not always mean a refused call (Security and vulnerability assessment, SF-03).
 
-**First read comparison.** The read-only case overview and charge assessment inquiry path (`JF_CASE` and `JF_ASSESSMENT`) is proposed to show that its read rules hold in .NET.
+**Proof slice, first read comparison.** The read-only case overview and charge assessment inquiry path (`JF_CASE` and `JF_ASSESSMENT`) is proposed to show that its read rules hold in .NET. This proof slice is the first part to be built and compared with Forms (Current-state business rules).
 
 **Evidence limits.** The evidence covers the committed JusticeFlow repository (69 code files, 27,854 lines of code) and the Technical Specification; no proof slice has been built or executed against a live Oracle Forms 14c runtime, process sign-off items remain open, and no claim goes beyond that evidence.
 
-**Next technical decision.** Confirm the named-user access design and the acceptance criteria for comparing case visibility and refusal behavior.
+**Next technical decision.** The named-user access design and the criteria for comparing case visibility and refusals await confirmation.
 
 ## Business rules catalog
 
-JusticeFlow distributes its rules across client code, database packages and Oracle Virtual Private Database (VPD) policies. VPD limits which rows a database statement can use. The measured sample classifies these rules by what they govern and whether the target keeps their behavior.
+JusticeFlow's rules span Casework, Court Operations, Records and Reporting, and Shared Platform. Client code, database packages and Oracle Virtual Private Database (VPD) policies hold them. VPD limits which rows a statement can use. The sample's rules form 13 families.
 
-🟦 preserved · ⬜ not preserved · each square ≈ 5 rules, rounded up so every non-zero count shows
+🟦 Preserved · ⬜ Not preserved · each square ≈ 5 rules, rounded up so every non-zero count shows
 
 | Rule family | Bar | Count |
 | --- | --- | ---: |
@@ -64,7 +64,7 @@ A rule is preserved when a retained package or policy enforces it, or a user can
 
 ### Current-state business rules
 
-The whole-system module counts and lines are measured. The domain assignment is design intent based on each module's work or the callers of its retained code.
+The whole-system module counts and lines are measured. The domain assignment is design intent, meaning planned but not proven. It follows each module's work or the callers of its retained code.
 
 | Domain | Modules | Lines | Rules and principal modules |
 | --- | ---: | ---: | --- |
@@ -73,20 +73,22 @@ The whole-system module counts and lines are measured. The domain assignment is 
 | **Records, Audit & Reporting** | 6 | 1,323 | `JF_RECORDS` uses `JF_RECORDS_API` (3 codes). `JF_REPORTS` and all six report definitions use `JF_REPORT_API` (2). `JF_RECORDS`, `JF_AUDIT` and `JF_REPORTS` read lists from `JF_WORKSPACE_API`, counted in the Court row. No form calls `JF_AUDIT_QUERY_API` (1). |
 | **Shared Platform, Navigation & Access Administration** | 19 | 5,104 | `JF_HOME` and `JF_QUEUE` use `JF_QUEUE_API`, counted in the Casework row. `JF_ACCESS_ADMIN` uses `JF_ACCESS_ADMIN_API` (4 codes) and `JF_WORKSPACE_API`, counted in the Court row. Every form starts its session through `JF_SESSION_API` (3). `JF_CASE`, `JF_POLICE_REPORT` and `JF_REGISTRY` read progress from `JF_PROCESS_API` (1). `JF_MENU` calls no package. |
 
-Numbers in parentheses count each package's distinct `JF-` rule codes, once per package. Module order and dependencies are in Implementation plan, Defined scope of delivery and Work dependency matrix. Outside the sample, rule codes are counted by package only.
+Numbers in parentheses count each package's distinct `JF-` rule codes, once per package. Domain order and module dependencies are in Implementation plan, Defined scope of delivery and Work dependency matrix. Outside the sample, rule codes are counted by package only.
 
-The counted sample spans 11,170 lines in 12 files. Its forms contain 82 triggers, 57 program units and 151 items. The shared library has 29 routines across 656 lines. Its five counted packages are `JF_CASEWORK_API`, `JF_CROWN_API`, `JF_POLICE_API`, `JF_HANDOFF_INTERNAL` and `JF_VPD_HANDOFF`.
+The sample's files and lines are in Implementation plan, Defined scope of delivery. Its forms contain 82 triggers, 57 program units and 151 items. The shared library has 29 routines across 656 lines. Its five counted packages are `JF_CASEWORK_API`, `JF_CROWN_API`, `JF_POLICE_API`, `JF_HANDOFF_INTERNAL` and `JF_VPD_HANDOFF`.
 
 The three counted policies are `JF_VPD_PROS_CASE`, `JF_VPD_PROS_CASE_INS` and `JF_VPD_POL_RPT`. `JF_VPD_HANDOFF.CASE_INSERT_PREDICATE` applies the case insert rule separately. The investigation, court file and document policies are supporting rules, not part of that count.
 
-The sample table groups the families, then ranks selected rules by the number of modules affected. The [complete catalog](data/2-business-rules.csv) contains 338 rows. Reach includes a rule's own module and modules that depend on the rule through calls or shared behavior.
+Selected rules rank by modules affected. The [complete business rules catalog](data/2-business-rules.csv) contains 338 rules. The numbers BR-160 to BR-163 are unassigned and count in no total. Reach includes a rule's own module and modules that depend on the rule through calls or shared behavior.
+
+**Read comparison.** Yes: a rule planned for the proof-slice comparison, not a result. Text: the part compared. Blank: not compared in the proof slice, or a family row. Case inquiry and Client effects name further compared rules. REQ-09 is in Requirements and acceptance, Functional requirements.
 
 | Family or ID | Current rule or family coverage | Modules affected | Proof-slice read comparison |
 | --- | --- | ---: | --- |
 | **Identity and session** | Session identity, principal state and sign-out. | | |
 | **Role and scope** | Membership, regional or agency scope, and refusals. | | |
 | **Row visibility** | Policy predicates and caller-specific reads. | | |
-| **Tiers and grants** | Restrictions for privileged and sealed records. | | |
+| **Tiers and grants** | Restrictions by sensitivity tier. Tier P3 is privileged Crown work, restricted contact details and document content, meant for the case team. Tier P4 is sealed: meant to open only with a case grant, an approved, time-limited permission for one person and case. Security and vulnerability assessment lists where the code grants more. | | |
 | **Police reporting** | Investigations, report versions, supervision and answers. | | |
 | **Agency handoff** | Trusted delivery, matching inserts and command-specific repeats. | | |
 | **Assessment and decision** | Assessments, notes, allegations, reasons and review. | | |
@@ -99,7 +101,7 @@ The sample table groups the families, then ranks selected rules by the number of
 | **BR-002** | Each sign-in uses a named Oracle account. Most package calls then require an active user record that matches the Oracle session name. | 36 | Yes |
 | **BR-208** | Business audit accepts allow, deny, error and information outcomes. Access audit accepts only allow and deny. | 36 | |
 | **BR-021** | Shared denials store the internal reason and return `ORA-20100`. | 35 | Yes |
-| **BR-213** | Business and access audit rows commit independently of the calling transaction. The sample remainder compares their survival through rollback under REQ-22 in Requirements and acceptance. | 35 | Access audit rows on refusals only |
+| **BR-213** | Business and access audit rows commit independently of the calling transaction. The sample remainder compares their survival through rollback under REQ-22 (Requirements and acceptance, Functional requirements). | 35 | Access audit rows on refusals only |
 | **BR-020** | The scope helpers take one current membership without defining an order. They do not skip a missing unit or location. | 34 | Yes |
 | **BR-019** | Role and scope checks require an active principal and a current membership within its effective interval. | 33 | Yes |
 | **BR-271** | Report filters require an active claim marker and numeric requester identifier. The report package clears the context. | 28 | |
@@ -114,13 +116,20 @@ The sample table groups the families, then ranks selected rules by the number of
 | **BR-045** | The case filter limits report claims to nonsealed cases with a flagged assignment to the requester. | 20 | |
 | **BR-046** | Supervisor and intake case visibility follows region. Tier P4 needs a current grant. | 20 | Yes |
 | **BR-047** | Counsel visibility uses a flagged assignment below tier P4 or a current tier P4 grant. The filter does not check assignment dates. | 20 | Yes |
-| **BR-010** | Session start and end refuse inactive or unknown principals. The sample remainder compares sign-out under REQ-14 in Requirements and acceptance. | 18 | Session start only |
-| **BR-033** | Session start returns current memberships in role order and refuses users who have none. | 17 | |
+| **BR-010** | Session start and end refuse inactive or unknown principals. The sample remainder compares sign-out under REQ-14 (Requirements and acceptance, Functional requirements). | 18 | Session start only |
+| **BR-033** | Session start returns current memberships in role order and refuses users who have none. | 17 | Sign-in check under REQ-09 |
 | **BR-245** | Tracing is off by default. The unsaved-work check can include part of the current field when tracing is on. | 17 | |
 | **BR-246** | Shared error handling cuts a message at its first `ORA-06512`, but only when that marker starts after the first character. A message that starts with the marker keeps it. Line breaks become spaces, and the result has at most 240 characters. | 17 | Yes |
 | **BR-247** | The shell tracks pending edits separately from the status displayed to the user. | 17 | |
 | **BR-250** | Navigation matches known labels without regard to letter case or surrounding spaces. | 17 | |
 | **BR-251** | Dashboard comes first. Known server routes appear once in the navigation rail and determine menu availability. | 17 | Yes |
+| **BR-252** | The rail highlights the current screen only when that screen is among the offered routes. | 17 | |
+| **BR-253** | The shell prompts for unsaved edits. Unvalidated text counts only in a nonempty field of a single-record block, on a new or changed record. Filter, search, query, sort, find and paging fields do not count. | 17 | |
+| **BR-254** | With edits pending and no prompt available, navigation stops and asks for Save or Discard. | 17 | |
+| **BR-255** | Save at the prompt runs the screen's `APP_SAVE`. The user leaves only when it succeeds and clears the change flag. | 17 | |
+| **BR-256** | Discard at the prompt runs `APP_DISCARD`, clears the change flag and lets the user leave. Only `JF_ACCESS_ADMIN` and `JF_RECORDS` roll back held changes. Cancel stays. | 17 | |
+| **BR-258** | The shell refuses unknown or unavailable routes. It checks for unsaved changes before it opens a permitted screen. | 17 | |
+| **BR-265** | Navigation follows the first role that matches. Only the counsel branch offers both My Cases and Assessments. | 17 | Sign-in check under REQ-09 |
 
 **Refusals and visibility.** The uniform error applies only when a package uses the shared denial routine. VPD can hide rows without an error. The case list returns no rows for an unknown principal. Missing `EXECUTE` fails in Oracle before package code runs. Security and vulnerability assessment describes the Oracle roles that carry this right. Business-rule exceptions use their own error numbers.
 
@@ -138,7 +147,7 @@ The sample table groups the families, then ranks selected rules by the number of
 
 ### Future-state business rules
 
-The target rules apply to every agency. Database protection stays in Oracle. Services and React components take over behavior that now sits in Forms.
+The target rules apply to every agency. Database protection stays in Oracle.
 
 ![Future-state rules by class][chart-2-future-rules-by-class]
 
@@ -152,82 +161,68 @@ The target rules apply to every agency. Database protection stays in Oracle. Ser
 
 | ID | Future-state business rule | Why it exists | Where the target enforces it |
 | --- | --- | --- | --- |
-| **FBR-01** | Unified .NET backend services and a React web client replace Oracle Forms 14c FSAL and WebLogic Forms Services while retaining the Oracle database tier. | All agencies move without changing databases. | `JusticeFlow.Api` and the React shell and features. |
-| **FBR-02** | Business logic executes through explicit .NET service layers and existing Oracle JF_API and JF_SEC PL/SQL packages rather than client-side Forms triggers or jf_common.pld. | Both clients use the same retained rules during coexistence. | Feature services through `JusticeFlow.Data` and public packages. |
-| **FBR-03** | Oracle Virtual Private Database (VPD / DBMS_RLS) row-level security and named agency session context remain enforced at the database tier on every request. | The database applies each caller's authority. | `JusticeFlow.Data` checks Oracle session identity; packages and policies authorize the call. |
-| **FBR-04** | Every transaction boundary, including commits and rollbacks previously issued through FORMS_DDL, is explicit and auditable in the .NET data access layer. | Save and rollback preserve their observable effects. | `JusticeFlow.Data` owns transactions and records their outcomes. |
-| **FBR-05** | All six custom Oracle Forms Java Beans / PJCs (JfAppHeader, JfSideNav, JfProcessBar, JfMetricCards, JfActivityTimeline, JfSchedulerCalendar) are replaced by equivalent React components preserving existing event contracts. | Screens still interpret the same events and values. | `web/components` and the hosting features use typed callbacks. |
-| **FBR-06** | All six Oracle Reports XML definitions are replaced by server-side reporting endpoints generating scoped, watermarked outputs from JF_REPORT_SVC job snapshots. | The requester scope and layout projection survive the runtime change. | `JusticeFlow.Reporting` with retained job packages. |
-| **FBR-07** | Agency-by-agency coexistence preserves cross-agency trusted handoffs (JF_HANDOFF_INTERNAL, outbox/inbox queues) while agencies transition from Oracle Forms to .NET and React. | Agencies can adopt independently without a data copy. | Public packages and retained transactional delivery. |
-| **FBR-08** | Initial migration preserves current functional behavior and data contracts; screen layout and workflow redesign are deferred to a separate post-parity phase. | Cut-over depends on observable parity. | `JusticeFlow.ParityHarness` and agency acceptance gates. |
+| **FBR-01** | Unified .NET backend services and a React web client replace Oracle Forms 14c FSAL and WebLogic Forms Services while retaining the Oracle database tier. | Agencies move without changing databases. | `JusticeFlow.Api`, React shell and features. |
+| **FBR-02** | Business logic executes through explicit .NET service layers and existing Oracle JF_API and JF_SEC PL/SQL packages rather than client-side Forms triggers or jf_common.pld. | Both clients share the retained rules. | Feature services, `JusticeFlow.Data`, public packages. |
+| **FBR-03** | Oracle Virtual Private Database (VPD / DBMS_RLS) row-level security and named agency session context remain enforced at the database tier on every request. | The database applies each caller's authority. | Packages and policies; `JusticeFlow.Data` checks identity. |
+| **FBR-04** | Every transaction boundary, including commits and rollbacks previously issued through FORMS_DDL, is explicit and auditable in the .NET data access layer. | Save and rollback keep their effects. | `JusticeFlow.Data`. |
+| **FBR-05** | All six custom Oracle Forms Java Beans / PJCs (JfAppHeader, JfSideNav, JfProcessBar, JfMetricCards, JfActivityTimeline, JfSchedulerCalendar) are replaced by equivalent React components preserving existing event contracts. | Screens receive the same events. | `web/components` and hosting features. |
+| **FBR-06** | All six Oracle Reports XML definitions are replaced by server-side reporting endpoints generating scoped, watermarked outputs from JF_REPORT_SVC job snapshots. | Report scope and layout survive. | `JusticeFlow.Reporting`, retained job packages. |
+| **FBR-07** | Agency-by-agency coexistence preserves cross-agency trusted handoffs (JF_HANDOFF_INTERNAL, outbox/inbox queues) while agencies transition from Oracle Forms to .NET and React. | Agencies move independently. | Public packages, retained delivery. |
+| **FBR-08** | Initial migration preserves current functional behavior and data contracts; screen layout and workflow redesign are deferred to a separate post-parity phase. | Cut-over depends on observable parity. | `JusticeFlow.ParityHarness`, agency acceptance gates. |
 
-These enforcement choices are design intent. FBR-08 authorizes no behavior change by itself. A proposed difference needs customer confirmation under Requirements and acceptance, Functional parity matrix.
+These enforcement choices are design intent. FBR-06 covers how output is generated, not whether users receive a file. Customers confirm this and other proposed differences under Requirements and acceptance, Functional parity matrix.
 
-**Commit inventory.** The [source-level inventory](data/2-commit-inventory.csv) records 814 rows.
-
-The 20 individual boundaries rank multi-command commits, held Save, autonomous commits, form exits, then the default commit key. Forms follow by commit points: their explicit `FORMS_DDL` commits and rollbacks.
+**Transaction boundaries.** The [commit inventory](data/2-commit-inventory.csv) contains 814 rows. Sites rank by boundary type, then forms by commit points.
 
 | Kind, class or site | Measured | .NET handling |
 | --- | --- | --- |
 | **`FORMS_DDL('COMMIT')`** | 11 | Explicit commit. |
 | **`FORMS_DDL('ROLLBACK')`** | 28 | Explicit rollback. |
-| **Save and Discard dispatch** | 4: two menu items, two prompt choices | Runs the open form's handler. |
-| **`APP_SAVE` and `APP_DISCARD`** | 30 handlers | By class, below. |
+| **Save and Discard dispatch** | 4 | Runs the form's handler. |
+| **`APP_SAVE` and `APP_DISCARD`** | 30 | Depends on transaction class. |
 | **Form exit** | 3 | Open question. |
-| **SQL commit in a script** | 3 | Installation only. |
-| **SQL commit in a package** | 2 | Stays autonomous. |
+| **SQL commit, script** | 3 | Installation. |
+| **SQL commit, package** | 2 | Autonomous. |
 | **Savepoint** | 113; 69 in force | Retained. |
 | **`ROLLBACK TO`** | 121; 73 in force | Retained. |
-| **DDL statement** | 466 | Implicit commits at installation. |
-| **`DBMS_RLS` call** | 10 | Installation only. |
-| **`EXECUTE IMMEDIATE` in installation** | 3 | Installation only. |
-| **`EXECUTE IMMEDIATE` in removal** | 5 | Removal only. |
-| **Default commit key** | 15 potential paths | Open question. |
-| **One command, then commit** | Assessment, Intake, Police, Review | One `OracleTransaction`: commit on success, roll back on error. |
-| **Several commands, one commit** | Review `DO_APPROVE`, Police `DO_START` | One transaction; a later failure undoes the earlier call. |
-| **Commit with no explicit rollback** | Calendar, Documents, Hearing, Registry, Reports | One transaction; the rollback becomes explicit. |
+| **DDL statement** | 466 | Installation. |
+| **`DBMS_RLS` call** | 10 | Installation. |
+| **`EXECUTE IMMEDIATE`, installation** | 3 | Installation. |
+| **`EXECUTE IMMEDIATE`, removal** | 5 | Removal. |
+| **Default commit key** | 15 paths | Open question. |
+| **One command, then commit** | Assessment, Intake, Police, Review | Success commits; an error rolls back. |
+| **Several commands, one commit** | Review, Police | All succeed or none does. |
+| **Commit with no explicit rollback** | Calendar, Documents, Hearing, Registry, Reports | Rollback becomes explicit. |
 | **Held until Save** | Records, Access Admin | One transaction per user and screen. |
-| **Rollback to a savepoint** | Package code in force | A refused command keeps earlier held work. |
-| **Autonomous audit commit** | Both audit routines | Audit rows survive a rollback. |
-| **Report worker** | No commit site | Commit the claim, then completion separately. |
-| **Save, Discard and exit, held work** | Four handlers, four dispatch sites | Save commits; Discard rolls back. At the prompt, Cancel or a failed Save keeps the user and held work. |
-| **Save, Discard and exit, other 13 forms** | 26 message-only handlers, same four sites | No transaction call. At the prompt, Save or Cancel keeps the user and change flag. Discard clears the flag and leaves, losing typed text. |
-| **Default commit key and form exit** | 18 potential effects | Open question: no web equivalent until the Forms effect is known. |
-| **Installation script** | 482 installation, 5 removal | Outside service transactions. |
-| **Review: `DO_APPROVE`** | Approves the decision, then its snapshot. | Failed commit: release fields stay filled. |
-| **Police: `DO_START`** | Starts an investigation, then an optional report. | Failed commit: entered text still clears. |
-| **Records: `DO_SAVE`** | Commits hold and retention commands. | Failed commit: change flag stays set. |
-| **Records: `DO_DISCARD`** | Rolls them back. | Clears the flag. |
-| **Access Admin: `DO_SAVE`** | Commits role, grant and membership commands. | As on Records. |
-| **Access Admin: `DO_DISCARD`** | Rolls them back. | As on Records. |
-| **Package: `LOG_BUSINESS_AUDIT`** | Business events. | Compared apart from business tables. |
-| **Package: `LOG_ACCESS_AUDIT`** | Refusals and document downloads. | A refused command keeps its `DENY` row. |
-| **Library: `SIGN_OUT`, `CLEAR_FORM`** | After the prompt and `END_SESSION`. | Open question. |
-| **Library: `SIGN_OUT`, `EXIT_FORM`** | After `CLEAR_FORM`. | Open question. |
-| **Library: `ROUTE_NAV_CODE`, `NEW_FORM`** | After the role check and prompt. | Open question. |
-| **Assessment: `FORM:KEY-COMMIT`** | Stands for every form; none overrides it. | Open question. |
-| **Assessment: `COMMIT_NOW`** | 12 points. | Failures, below. |
-| **Police: `COMMIT_NOW`** | 8 points. | Failed commit: a list reload clears the `Not saved` mark, except after `DO_ADD_ALLEG`. |
-| **Review: `COMMIT_NOW`** | 6 points. | Failed commit: `DO_RELEASE` leaves the release fields empty. |
-| **Intake: `COMMIT_NOW`** | 4 points. | Failed commit: the list reload clears the mark. |
-| **Calendar: `COMMIT_NOW`** | 1 point. | Failed commit: an empty list's text replaces the message. |
-| **Documents: `DO_SAVE`** | 1 point. | Failed commit: completion text replaces the failure text, as on Reports; no flag or mark. |
-| **Hearing: `COMMIT_NOW`** | 1 point. | As on Calendar. An adjournment's completion text also replaces it. |
-| **Registry: `COMMIT_NOW`** | 1 point. | As on Calendar. Registration still shows its success text. |
+| **Rollback to a savepoint** | Packages in force | Earlier held work stays. |
+| **Autonomous audit commit** | Two audit routines | Rows survive rollback. |
+| **Report worker** | No commit site | Claim and completion commit separately. |
+| **Save, Discard and exit, held work** | 8 sites | Save commits; Discard rolls back. |
+| **Save, Discard and exit, other 13 forms** | 26 handlers | Messages only. |
+| **Default commit key and form exit** | 18 potential effects | Open question. |
+| **Installation script** | 482 installation, 5 removal | Outside the service. |
+| **Review: `DO_APPROVE`** | Decision, then snapshot | One transaction. |
+| **Police: `DO_START`** | Investigation, then optional report | One transaction. |
+| **Records: `DO_SAVE`** | Holds and retention | Commit. |
+| **Records: `DO_DISCARD`** | Holds and retention | Rollback. |
+| **Access Admin: `DO_SAVE`** | Roles, grants, memberships | Commit. |
+| **Access Admin: `DO_DISCARD`** | Roles, grants, memberships | Rollback. |
+| **Package: `LOG_BUSINESS_AUDIT`** | Business events | Autonomous. |
+| **Package: `LOG_ACCESS_AUDIT`** | Refusals and downloads | Autonomous. |
+| **Library: `SIGN_OUT`, `CLEAR_FORM`** | After `END_SESSION` | Open question. |
+| **Library: `SIGN_OUT`, `EXIT_FORM`** | After `CLEAR_FORM` | Open question. |
+| **Library: `ROUTE_NAV_CODE`, `NEW_FORM`** | After the prompt | Open question. |
+| **Assessment: `FORM:KEY-COMMIT`** | Same on every form | Open question. |
+| **Assessment: `COMMIT_NOW`** | 12 points | Commit or rollback. |
+| **Police: `COMMIT_NOW`** | 8 points | Commit or rollback. |
+| **Review: `COMMIT_NOW`** | 6 points | Commit or rollback. |
+| **Intake: `COMMIT_NOW`** | 4 points | Commit or rollback. |
+| **Calendar: `COMMIT_NOW`** | 1 point | Adds explicit rollback. |
+| **Documents: `DO_SAVE`** | 1 point | Adds explicit rollback. |
+| **Hearing: `COMMIT_NOW`** | 1 point | Adds explicit rollback. |
+| **Registry: `COMMIT_NOW`** | 1 point | Adds explicit rollback. |
 
-**Menu and prompt.** The menu runs the handler directly; the user stays. The prompt appears only with unsaved work, before navigation or sign-out.
-
-**Failures of an Assessment command.**
-
-| Failure | Detected by | Today | .NET handling |
-| --- | --- | --- | --- |
-| **Command error** | The command's exception handler | Shows the error, rolls back and skips the next step. | The same. |
-| **Reported commit failure** | `COMMIT_NOW`, when `FORM_SUCCESS` is false | No exception or rollback. Sets the change flag, shows `Not saved` and asks for a refresh and check. The next step still runs. | Log it, close the transaction, never repeat the write. Keep the screen behavior. |
-| **Reload failure** | The loader's own handler | Shows the error; the commit stands. | Repeat only the reload. |
-
-**Reloads.** Eight of the 11 commands reload the case list; success clears the mark but not the flag. Other forms that commit each command share the transaction outcome; their rows give the screen steps.
-
-Target design, High-level design defines the mechanism and boundary record.
+**Failures.** Target design, High-level design defines command errors, failed commits and reloads.
 
 ## Security and vulnerability assessment
 
@@ -247,7 +242,7 @@ Findings identify weaknesses the measured implementation supports. Each names th
 
 **Oracle roles.** The installation scripts create 13 Oracle roles, which carry `EXECUTE` rights on packages. Each of the 22 named accounts receives one of 12 roles. The report service holds the other, `JFR_REPORT_WORKER`.
 
-The [findings inventory](data/2-security-findings.csv) has 20 rows. Domain subtotals precede the individual findings, ordered by severity with reach described in the scope column.
+The [security findings inventory](data/2-security-findings.csv) has 20 rows. Findings rank by severity, then by reach, which the column What it touches describes. Domain waves 1 to 3 are phases after the sample: casework, court operations, then records and reporting. Cross-cutting work covers the shared platform.
 
 | ID or domain | Finding | Severity | CWE | What it touches | Phase that decides it |
 | --- | --- | --- | --- | --- | --- |
@@ -276,7 +271,7 @@ The [findings inventory](data/2-security-findings.csv) has 20 rows. Domain subto
 | **SF-19** | An unexpired job's metadata remains accessible to an active requester after qualifying membership ends. | Medium | CWE-863 | The report package can return status, row count and output hash, not the file. | Sample, remainder |
 | **SF-20** | Forms tracing can write up to 30 characters of the current field to a server file. | Low | CWE-532 | An off-by-default diagnostic setting exposes field text during the unsaved-work check. | Sample, remainder |
 
-**Hard constructs.** A hard construct has no direct target counterpart or needs an explicit behavior match. The [complete inventory](data/2-hard-constructs.csv) distinguishes client behavior from database constructs that stay in Oracle.
+**Hard constructs.** A hard construct has no direct target counterpart or needs an explicit behavior match. The [hard constructs inventory](data/2-hard-constructs.csv) distinguishes client behavior from database constructs that stay in Oracle.
 
 ![Forms triggers of the whole system by kind][chart-2-hard-constructs-events]
 
@@ -285,18 +280,18 @@ The [findings inventory](data/2-security-findings.csv) has 20 rows. Domain subto
 | Trigger kind | Count | In the sample | Target handling |
 | --- | ---: | ---: | --- |
 | **`WHEN-BUTTON-PRESSED`** | 142 | 36 | React button actions keep command and navigation guards. |
-| **`WHEN-VALIDATE-ITEM`** | 40 | 13 | Track completed edits and detect qualifying unvalidated text. |
-| **`WHEN-CUSTOM-ITEM-EVENT`** | 20 | 6 | Dispatch typed callbacks with existing event and field names. |
-| **`WHEN-LIST-CHANGED`** | 19 | 5 | Track pending edits or reload the Calendar docket, according to the list. |
-| **`WHEN-NEW-RECORD-INSTANCE`** | 18 | 3 | Load the selected row or refresh command availability. |
-| **`APP_DISCARD`** | 15 | 3 | Keep direct Discard separate from the unsaved-work prompt. |
-| **`APP_REFRESH`** | 15 | 3 | Reload the selected list or screen without prompting. |
-| **`APP_SAVE`** | 15 | 3 | Commit held work only on Records and Access Admin. |
-| **`ON-ERROR`** | 15 | 3 | Show safe client errors; native Forms codes do not transfer. |
-| **`ON-MESSAGE`** | 15 | 3 | Show client messages without Forms-only message dispatch. |
-| **`WHEN-NEW-FORM-INSTANCE`** | 15 | 3 | Initialize session display, allowed navigation and screen state. |
-| **`WHEN-MOUSE-DOUBLECLICK`** | 3 | 1 | Keep the selected-record action. |
-| **`WHEN-TIMER-EXPIRED`** | 1 | 0 | Load document versions after selection; ignore stale results. |
+| **`WHEN-VALIDATE-ITEM`** | 40 | 13 | The shell tracks completed edits and detects qualifying unvalidated text. |
+| **`WHEN-CUSTOM-ITEM-EVENT`** | 20 | 6 | React components dispatch typed callbacks with existing event and field names. |
+| **`WHEN-LIST-CHANGED`** | 19 | 5 | Each list tracks pending edits or reloads the Calendar docket. |
+| **`WHEN-NEW-RECORD-INSTANCE`** | 18 | 3 | Row selection loads the row, refreshes command availability or does both. |
+| **`APP_DISCARD`** | 15 | 3 | Direct Discard stays separate from the unsaved-work prompt. |
+| **`APP_REFRESH`** | 15 | 3 | Refresh reloads the selected list or screen without prompting. |
+| **`APP_SAVE`** | 15 | 3 | `JusticeFlow.Data` commits held work only on Records and Access Admin. |
+| **`ON-ERROR`** | 15 | 3 | The shell shows safe client errors; native Forms codes do not transfer. |
+| **`ON-MESSAGE`** | 15 | 3 | Client messages appear in the shell without Forms-only message dispatch. |
+| **`WHEN-NEW-FORM-INSTANCE`** | 15 | 3 | The shell initializes session display and allowed navigation; features initialize screen state. |
+| **`WHEN-MOUSE-DOUBLECLICK`** | 3 | 1 | A double-click still runs the selected-record action. |
+| **`WHEN-TIMER-EXPIRED`** | 1 | 0 | The Documents feature loads versions after selection and ignores stale results. |
 
 ![Forms built-ins that need a replacement][chart-2-hard-constructs-builtins]
 
@@ -304,18 +299,18 @@ The [findings inventory](data/2-security-findings.csv) has 20 rows. Domain subto
 
 | Built-in | Count | In the sample | Target handling |
 | --- | ---: | ---: | --- |
-| **`WHEN OTHERS`** | 189 | 81 | Keep silent, fallback and displayed outcomes distinct. |
-| **`COPY`** | 91 | 25 | Use typed screen state and return safe loader messages. |
-| **`SET_CUSTOM_PROPERTY`** | 43 | 26 | Use typed component properties under the hosting feature. |
-| **`FORMS_DDL`** | 39 | 20 | Use the explicit command and held boundaries in Future-state business rules. |
-| **`NAME_IN`** | 23 | 13 | Read typed screen state or the message returned by a loader. |
-| **`DEFAULT_VALUE`** | 22 | 10 | Initialize state without overwriting an existing value. |
-| **`EXECUTE_TRIGGER`** | 5 | 2 | Dispatch typed actions to the open screen. |
-| **`TEXT_IO`** | 4 | 4 | Keep diagnostics off by default; confirm the destination before changing it. |
-| **`ERASE`** | 3 | 3 | Clear remembered session and route state on sign-out. |
-| **Form exits** | 3 | 3 | Gate navigation and sign-out; confirm pending-work effects separately. |
-| **`CREATE_TIMER`** | 1 | 0 | Use a cancellable delayed load for document versions. |
-| **`SHOW_ALERT`** | 1 | 1 | Keep the Save, Discard and Cancel choices and their effects. |
+| **`WHEN OTHERS`** | 189 | 81 | Features and endpoints keep silent, fallback and displayed outcomes distinct. |
+| **`COPY`** | 91 | 25 | Features and the shell use typed screen state; loaders return safe messages. |
+| **`SET_CUSTOM_PROPERTY`** | 43 | 26 | The hosting feature or shell sets typed component properties. |
+| **`FORMS_DDL`** | 39 | 20 | `JusticeFlow.Data` uses the explicit command and held boundaries in Future-state business rules. |
+| **`NAME_IN`** | 23 | 13 | Features and the shell read typed screen state or a loader's returned message. |
+| **`DEFAULT_VALUE`** | 22 | 10 | The shell and `JusticeFlow.Api` initialize state without overwriting existing values. |
+| **`EXECUTE_TRIGGER`** | 5 | 2 | The shell dispatches typed actions to the open screen. |
+| **`TEXT_IO`** | 4 | 4 | `JusticeFlow.Api` keeps diagnostics off by default; the customer confirms any new destination first. |
+| **`ERASE`** | 3 | 3 | The shell clears remembered session and route state on sign-out. |
+| **Form exits** | 3 | 3 | The shell gates navigation and sign-out; pending-work effects await separate confirmation. |
+| **`CREATE_TIMER`** | 1 | 0 | The Documents feature uses a cancellable delayed load for versions. |
+| **`SHOW_ALERT`** | 1 | 1 | The shell prompt keeps the Save, Discard and Cancel choices and their effects. |
 
 ![Database constructs the target must respect][chart-2-hard-constructs-database]
 
@@ -323,17 +318,17 @@ The [findings inventory](data/2-security-findings.csv) has 20 rows. Domain subto
 
 | Construct | Count in force | Target handling |
 | --- | ---: | --- |
-| **`ROLLBACK TO`** | 73 | Keep partial rollback inside an explicit transaction. |
-| **`WHEN OTHERS`** | 73 | Keep PL/SQL exception handling; map Oracle errors in `JusticeFlow.Data`. |
-| **Savepoints** | 69 | Keep the package savepoints. |
-| **Row locks** | 58 | Preserve lock scope and transaction lifetime. |
-| **`SET_CONTEXT`** | 13 | Keep trusted context setters and cleanup in Oracle. |
-| **Policies** | 7 | Check the Oracle named user; let VPD apply the predicates. |
-| **Units with restricted callers** | 4 | Call public packages only. Oracle retains the restrictions. |
-| **Application contexts** | 2 | Keep the report and handoff contexts under trusted packages. |
-| **Autonomous transactions** | 2 | Preserve independent audit commit behavior. |
-| **Shared array types** | 2 | Map Oracle associative arrays with ODP.NET. |
-| **Pipelined functions** | 1 | Read the report dataset through the retained job interface. |
+| **`ROLLBACK TO`** | 73 | `JusticeFlow.Data` keeps partial rollback inside an explicit transaction. |
+| **`WHEN OTHERS`** | 73 | Packages keep PL/SQL exception handling; `JusticeFlow.Data` maps Oracle errors. |
+| **Savepoints** | 69 | Packages keep their savepoints. |
+| **Row locks** | 58 | Packages preserve lock scope; `JusticeFlow.Data` preserves transaction lifetime. |
+| **`SET_CONTEXT`** | 13 | Trusted context setters and cleanup stay in Oracle. |
+| **Policies** | 7 | `JusticeFlow.Data` checks the Oracle named user; VPD applies the predicates. |
+| **Units with restricted callers** | 4 | .NET calls public packages only. Oracle retains the restrictions. |
+| **Application contexts** | 2 | Trusted packages keep the report and handoff contexts. |
+| **Autonomous transactions** | 2 | Audit routines preserve their independent commit behavior. |
+| **Shared array types** | 2 | ODP.NET maps Oracle associative arrays in `JusticeFlow.Data`. |
+| **Pipelined functions** | 1 | The report worker reads the report dataset through the retained job interface. |
 
 **Sample exposure.** The findings inventory marks 15 of its findings as touching the sample. Five phases decide them.
 
@@ -345,7 +340,7 @@ The [findings inventory](data/2-security-findings.csv) has 20 rows. Domain subto
 | **Domain wave 1** | 2 | SF-07, SF-18 |
 | **Domain wave 2** | 2 | SF-04, SF-05 |
 
-The first pass examines police reads and Crown report rows under named identities. The remainder addresses the case decision, police write and report boundaries. WP-06 compares retained handoff partners; their own acceptance stays with their domain waves. Decisions on scope and remediation follow Implementation plan, Implementation sequencing.
+The first pass examines police reads and Crown report rows under named identities. The remainder addresses the case decision, police write and report boundaries. WP-06 compares retained handoff partners; their own acceptance stays with their domain waves. The phase that decides a finding also decides its scope and remediation. Who decides is not stated in the plan; see Assumptions and open questions.
 
 **Read-only inquiry.** WP-01 compares assignment dates, case visibility and denied-session behavior under named accounts. BL-01 verifies connection identity before the inquiry reads. SF-01, SF-03, SF-14 and SF-15 inform its review. For SF-05, inquiry can show a document count; content and version changes are for the court wave. Requirements and acceptance, Functional parity matrix defines the comparisons that close M-02 (Implementation plan, Blitzy transformation roadmap).
 
@@ -365,6 +360,12 @@ The first pass examines police reads and Crown report rows under named identitie
 
 **FSAL, PJC and ODP.NET.** FSAL is the Forms Standalone Launcher, which runs the Forms client on a workstation. A PJC is a Pluggable Java Component, a Java class that a Forms item hosts. ODP.NET is the Oracle Data Provider for .NET.
 
+**Sensitivity tier, sealed record and case grant.** A sensitivity tier marks how closely a record is protected. Tier P1 is released milestone and routing data. Tier P2 is working case data. Tier P3 is privileged Crown work, restricted contact details and document content. Tier P4 is sealed and is meant to open only with a case grant. A case grant gives one person access to one case at tier P3 or tier P4 until an end time. The recorded approver is another person. The findings name the places where the code does not apply these limits.
+
+**Proof slice.** The proof slice is the first part of the sample to be built. It covers the read-only case overview and charge assessment inquiry and is compared with Oracle Forms.
+
+**Domain wave.** A domain wave is a delivery phase after the sample. Wave 1 completes casework, wave 2 moves court operations, and wave 3 moves records and reporting. Cross-cutting work on the shared platform starts after the proof slice, runs beside the other phases and closes after wave 3. Implementation plan, Implementation sequencing gives the gates.
+
 **Savepoint and autonomous audit.** A savepoint lets part of a transaction roll back. An autonomous audit write uses a separate transaction.
 
 **Handoff and parity.** A handoff transfers a record between agency contexts. Parity matches observable behavior, except for differences the customer approves.
@@ -373,10 +374,11 @@ The first pass examines police reads and Crown report rows under named identitie
 
 The numbered installation scripts apply in order from 01 to 22. Specifications and bodies are selected independently; the latest definition of each governs. The uninstall script defines no package. Replaced package code enters the transaction census, not current rule behavior.
 
-| Claim or package | Evidence | Tag |
+| Claim group | Source | Tag |
 | --- | --- | --- |
 | **System and module census** | The 15 forms: `forms/xml/jf_access_admin_fmb.xml:3-266`; `forms/xml/jf_assessment_fmb.xml:3-196`; `forms/xml/jf_audit_fmb.xml:3-95`; `forms/xml/jf_calendar_fmb.xml:3-179`; `forms/xml/jf_case_fmb.xml:3-129`; `forms/xml/jf_documents_fmb.xml:3-183`; `forms/xml/jf_hearing_fmb.xml:3-204`; `forms/xml/jf_home_fmb.xml:3-79`; `forms/xml/jf_intake_fmb.xml:3-123`; `forms/xml/jf_police_report_fmb.xml:3-218`; `forms/xml/jf_queue_fmb.xml:3-87`; `forms/xml/jf_records_fmb.xml:3-186`; `forms/xml/jf_registry_fmb.xml:3-187`; `forms/xml/jf_reports_fmb.xml:3-112`; `forms/xml/jf_review_fmb.xml:3-136`. The menu and library: `forms/xml/jf_menu_mmb.xml:3-39`; `forms/jf_common.pld:1-656`. The six reports: `reports/xml/jf_rpt_case_audit_history.xml:1-140`; `reports/xml/jf_rpt_crown_pipeline.xml:1-140`; `reports/xml/jf_rpt_daily_docket.xml:1-140`; `reports/xml/jf_rpt_queue_aging.xml:1-140`; `reports/xml/jf_rpt_records_retention.xml:1-140`; `reports/xml/jf_rpt_room_utilization.xml:1-140`. | VERIFIED |
-| **System census: scripts and Java files** | The 23 scripts: `sql/00_uninstall.sql:1-140`; `sql/01_accounts_and_roles.sql:1-101`; `sql/02_sec_tables.sql:1-297`; `sql/03_data_tables.sql:1-823`; `sql/04_sec_pkg_and_vpd.sql:1-754`; `sql/05_smoke_seed.sql:1-399`; `sql/06_enable_vpd.sql:1-66`; `sql/07_api_types_and_core.sql:1-3477`; `sql/08_api_court_and_ops.sql:1-2521`; `sql/09_api_grants.sql:1-107`; `sql/10_api_workspace.sql:1-1766`; `sql/11_api_casework.sql:1-1272`; `sql/12_api_handoff.sql:1-1553`; `sql/13_trusted_handoff_security.sql:1-275`; `sql/14_api_handoff_trusted.sql:1-2434`; `sql/15_verify_schema.sql:1-313`; `sql/16_api_gaps.sql:1-1758`; `sql/17_nav_targets.sql:1-75`; `sql/18_end_session.sql:1-107`; `sql/19_fix_document_digest_chunk.sql:1-235`; `sql/20_report_datasets.sql:1-650`; `sql/21_demo_reference_data.sql:1-40`; `sql/22_process_bar_api.sql:1-240`. All lines of the 23 `.java` files, by folder: `components/activity_timeline` (4 files, 793 lines); `components/app_header` (3, 325); `components/metric_cards` (4, 511); `components/process_bar` (3, 429); `components/scheduler_calendar` (6, 1,752); `components/side_nav` (3, 726). | VERIFIED |
+| **System census: scripts** | The 23 scripts: `sql/00_uninstall.sql:1-140`; `sql/01_accounts_and_roles.sql:1-101`; `sql/02_sec_tables.sql:1-297`; `sql/03_data_tables.sql:1-823`; `sql/04_sec_pkg_and_vpd.sql:1-754`; `sql/05_smoke_seed.sql:1-399`; `sql/06_enable_vpd.sql:1-66`; `sql/07_api_types_and_core.sql:1-3477`; `sql/08_api_court_and_ops.sql:1-2521`; `sql/09_api_grants.sql:1-107`; `sql/10_api_workspace.sql:1-1766`; `sql/11_api_casework.sql:1-1272`; `sql/12_api_handoff.sql:1-1553`; `sql/13_trusted_handoff_security.sql:1-275`; `sql/14_api_handoff_trusted.sql:1-2434`; `sql/15_verify_schema.sql:1-313`; `sql/16_api_gaps.sql:1-1758`; `sql/17_nav_targets.sql:1-75`; `sql/18_end_session.sql:1-107`; `sql/19_fix_document_digest_chunk.sql:1-235`; `sql/20_report_datasets.sql:1-650`; `sql/21_demo_reference_data.sql:1-40`; `sql/22_process_bar_api.sql:1-240`. | VERIFIED |
+| **System census: Java files** | The 23 `.java` files: `components/activity_timeline/src/jf/components/JfActivityTimeline.java:1-149`; `components/activity_timeline/src/jf/components/JfActivityTimelinePainter.java:1-430`; `components/activity_timeline/src/jf/components/JfActivityTimelinePreview.java:1-58`; `components/activity_timeline/test/jf/components/JfActivityTimelineCheck.java:1-156`; `components/app_header/src/jf/components/JfAppHeader.java:1-96`; `components/app_header/src/jf/components/JfAppHeaderPainter.java:1-179`; `components/app_header/src/jf/components/JfAppHeaderPreview.java:1-50`; `components/metric_cards/src/jf/components/JfMetricCards.java:1-117`; `components/metric_cards/src/jf/components/JfMetricCardsPainter.java:1-242`; `components/metric_cards/src/jf/components/JfMetricCardsPreview.java:1-48`; `components/metric_cards/test/jf/components/JfMetricCardsCheck.java:1-104`; `components/process_bar/src/jf/components/JfProcessBar.java:1-136`; `components/process_bar/src/jf/components/JfProcessBarPainter.java:1-238`; `components/process_bar/src/jf/components/JfProcessBarPreview.java:1-55`; `components/scheduler_calendar/src/jf/components/JfSchedulerCalendar.java:1-293`; `components/scheduler_calendar/src/jf/components/JfSchedulerCalendarLayout.java:1-314`; `components/scheduler_calendar/src/jf/components/JfSchedulerCalendarModel.java:1-435`; `components/scheduler_calendar/src/jf/components/JfSchedulerCalendarPainter.java:1-387`; `components/scheduler_calendar/src/jf/components/JfSchedulerCalendarPreview.java:1-99`; `components/scheduler_calendar/test/jf/components/JfSchedulerCalendarCheck.java:1-224`; `components/side_nav/src/jf/components/JfSideNav.java:1-223`; `components/side_nav/src/jf/components/JfSideNavPainter.java:1-438`; `components/side_nav/src/jf/components/JfSideNavPreview.java:1-65`. | VERIFIED |
 | **Schema objects and constraints** | The Technical Specification, Database Design; `sql/02_sec_tables.sql:5-178,187-295`; `sql/03_data_tables.sql:9-780,803-822`; `sql/15_verify_schema.sql:64-285`. | VERIFIED |
 | **Login, roles and refusals** | The Technical Specification, Security Architecture and Cross-Cutting Concerns; `sql/01_accounts_and_roles.sql:18-24,27-39,42-75,81-92,98-101`; `sql/09_api_grants.sql:14-90`; `sql/04_sec_pkg_and_vpd.sql:116-261,406-461`; `sql/18_end_session.sql:33-90`. | VERIFIED |
 | **Spec and body: `JF_SEC_PKG`** | `sql/04_sec_pkg_and_vpd.sql:24` and `sql/04_sec_pkg_and_vpd.sql:116-486`. | VERIFIED |
@@ -402,22 +404,23 @@ The numbered installation scripts apply in order from 01 to 22. Specifications a
 | **Spec and body: `JF_HANDOFF_PKG`** | `sql/13_trusted_handoff_security.sql:48` and `sql/13_trusted_handoff_security.sql:61-151`. | VERIFIED |
 | **Spec and body: `JF_VPD_HANDOFF`** | `sql/13_trusted_handoff_security.sql:156` and `sql/13_trusted_handoff_security.sql:175-231`. | VERIFIED |
 | **Spec and body: `JF_PROCESS_API`** | `sql/22_process_bar_api.sql:10` and `sql/22_process_bar_api.sql:31-236`. | VERIFIED |
-| **Package callers by domain** | [Call edges](data/2-call-edges.csv), kinds `package call` and `report dataset`: `caller_unit` names the calling unit, `source_file` and `source_lines` its place. No such row has `JF_TASK_API`, `JF_AUDIT_QUERY_API` or a handoff or security package as target, or `JF_MENU` as caller. The session starts at `forms/jf_common.pld:410` (`START_SHELL`), which all 15 forms call. | VERIFIED |
+| **Sensitivity tiers and case grants** | `docs/SECURITY_MATRIX.md:9-13`; `sql/02_sec_tables.sql:88-108`; `sql/03_data_tables.sql:120,135,172,224,248,310,481`. | VERIFIED |
+| **Package callers by domain** | [Call edges](data/2-call-edges.csv), kinds `package call` and `report dataset`: calling units with their file and lines. No such row has `JF_TASK_API`, `JF_AUDIT_QUERY_API` or a handoff or security package as target, or `JF_MENU` as caller. The session starts at `forms/jf_common.pld:410` (`START_SHELL`), which all 15 forms call. | VERIFIED |
 | **Domain of each module and package** | Implementation plan, Defined scope of delivery. The assignment follows the work of each module or the main callers in [call edges](data/2-call-edges.csv). | INFERRED |
 | **Policies, trusted callers and database constructs outside the bodies** | Policies: `sql/06_enable_vpd.sql:6-64`; `sql/13_trusted_handoff_security.sql:239-273`. Filters: `sql/04_sec_pkg_and_vpd.sql:557-643`; `sql/13_trusted_handoff_security.sql:175-231`. Restricted callers: `sql/04_sec_pkg_and_vpd.sql:106-112`; `sql/13_trusted_handoff_security.sql:49`; `sql/14_api_handoff_trusted.sql:11-19`. Contexts: `sql/04_sec_pkg_and_vpd.sql:18`; `sql/13_trusted_handoff_security.sql:56`. Shared array types: `sql/07_api_types_and_core.sql:103-104`. Pipelined function: `sql/08_api_court_and_ops.sql:2205`; `sql/20_report_datasets.sql:521`. | VERIFIED |
-| **Case workspace, case list and actions** | `forms/xml/jf_case_fmb.xml:19,22,47` (`WHEN-CUSTOM-ITEM-EVENT` for `BAR`, `KPI`, `TIMELINE`); `forms/xml/jf_case_fmb.xml:84-87` (`LOAD_WORKSPACE`, `LOAD_MY_CASES`, `REFRESH_CASE`, `WHEN-NEW-FORM-INSTANCE`); `sql/07_api_types_and_core.sql:733-785,838-1003`; `sql/22_process_bar_api.sql:210-235`. | VERIFIED |
-| **Assessment reads and tier checks** | `forms/xml/jf_assessment_fmb.xml:136-140` (`LOAD_ALLEG`, `LOAD_REQS`, `SHOW_CASE_DETAIL`, `LOAD_CASES`, `LOAD_REASONS`); `sql/11_api_casework.sql:326-370,838,944,1072,1232`; `sql/07_api_types_and_core.sql:2841-2890`; `sql/04_sec_pkg_and_vpd.sql:239-261,288-334,601-643`; `sql/14_api_handoff_trusted.sql:1606-1611,1650-1655`. | VERIFIED |
+| **Case workspace, case list and actions** | `forms/xml/jf_case_fmb.xml:19,22,47,84-87` (19 `WHEN-CUSTOM-ITEM-EVENT` on `BAR`, 22 `WHEN-CUSTOM-ITEM-EVENT` on `KPI`, 47 `WHEN-CUSTOM-ITEM-EVENT` on `TIMELINE`, 84 `LOAD_WORKSPACE`, 85 `LOAD_MY_CASES`, 86 `REFRESH_CASE`, 87 `WHEN-NEW-FORM-INSTANCE`); `sql/07_api_types_and_core.sql:733-785,838-1003`; `sql/22_process_bar_api.sql:210-235`. | VERIFIED |
+| **Assessment reads and tier checks** | `forms/xml/jf_assessment_fmb.xml:136-140` (136 `LOAD_ALLEG`, 137 `LOAD_REQS`, 138 `SHOW_CASE_DETAIL`, 139 `LOAD_CASES`, 140 `LOAD_REASONS`); `sql/11_api_casework.sql:326-370,838,944,1072,1232`; `sql/07_api_types_and_core.sql:2841-2890`; `sql/04_sec_pkg_and_vpd.sql:239-261,288-334,601-643`; `sql/14_api_handoff_trusted.sql:1606-1611,1650-1655`. | VERIFIED |
 | **Request keys and delivery** | `forms/xml/jf_police_report_fmb.xml:147` (`NEW_KEY`); `forms/xml/jf_intake_fmb.xml:87` (`NEW_KEY`); `forms/xml/jf_review_fmb.xml:98` (`NEW_KEY`); `forms/xml/jf_registry_fmb.xml:133` (`DO_REGISTER`); `sql/14_api_handoff_trusted.sql:561-601,686,987-1025`. | VERIFIED |
 | **Filter branches, report editing and messages** | `sql/04_sec_pkg_and_vpd.sql:521-725` (the five filters); `sql/13_trusted_handoff_security.sql:210-229` (case inserts); `sql/14_api_handoff_trusted.sql:1030-1088` (`REVISE_RCC_DRAFT`); `sql/07_api_types_and_core.sql:981-1001` (`HANDLE_UI_ACTION`); `forms/jf_common.pld:88-99` (`SAFE_ERROR_MESSAGE`). | VERIFIED |
 | **Delivered events, notices and repeats** | Delivery: `sql/14_api_handoff_trusted.sql:480-625,628-697`. Notices: `sql/14_api_handoff_trusted.sql:282,309,345,2305`; `sql/08_api_court_and_ops.sql:974`. Repeats: `sql/14_api_handoff_trusted.sql:392-422,1295-1301,1466-1490,1789-1793,1907-1918,2227-2248,2326-2401`; `sql/07_api_types_and_core.sql:2210-2212`; `forms/xml/jf_police_report_fmb.xml:164` (`DO_RESPOND`). | VERIFIED |
-| **Transaction and audit sites** | [Commit inventory](data/2-commit-inventory.csv); `forms/xml/jf_assessment_fmb.xml:3,134` (default commit key, `COMMIT_NOW`); `sql/04_sec_pkg_and_vpd.sql:379-432`. The 11 Assessment rollback units, one per line in this order: `forms/xml/jf_assessment_fmb.xml:141-151` (`DO_START`, `DO_SAVE_NOTES`, `DO_SUBMIT`, `DO_FINALIZE`, `DO_DECIDE`, `DO_CLOSE_REQ`, `DO_PROSECUTION`, `DO_PROS_WORK`, `DO_REASSESS`, `DO_CLOSE_PROS`, `DO_ALT`). The row Assessment reads and tier checks names the loaders that a reload calls. The `FORMS_DDL` row of [hard constructs](data/2-hard-constructs.csv) gives each form's steps after a failed commit. Two calls in one command: `forms/xml/jf_police_report_fmb.xml:166` (`DO_START`); `forms/xml/jf_review_fmb.xml:105,100` (`DO_APPROVE`, `COMMIT_NOW`), decision before snapshot; `forms/xml/jf_documents_fmb.xml:151,143` (`CHECK_CONTENT`, `DO_SAVE`), content before metadata. | VERIFIED |
-| **Held work and unsaved navigation** | `forms/xml/jf_records_fmb.xml:142-146,156` (`DO_SAVE`, `DO_DISCARD`, `APP_REFRESH`, `APP_SAVE`, `APP_DISCARD`, `PLACE_HOLD`); `forms/xml/jf_access_admin_fmb.xml:219-223` (`DO_SAVE`, `DO_DISCARD`, `APP_REFRESH`, `APP_SAVE`, `APP_DISCARD`); `forms/jf_common.pld:468-528,567-595`. | VERIFIED |
-| **Boundary units and removal statements** | `forms/xml/jf_menu_mmb.xml:30,31` (`ACT_SAVE`, `ACT_DISCARD`); `forms/xml/jf_assessment_fmb.xml:155,156` (`APP_SAVE`, `APP_DISCARD`); `forms/xml/jf_review_fmb.xml:100,103,105-109` (`COMMIT_NOW`, `LOAD_QUEUE`, `DO_APPROVE` through `DO_REOPEN`); `forms/xml/jf_police_report_fmb.xml:149,151,155,157,159-164` (`COMMIT_NOW`, `LOAD_ALLEG`, `LOAD_INV`, `LOAD_IRQ`, `DO_SAVE_DRAFT` through `DO_RESPOND`); `forms/xml/jf_intake_fmb.xml:89,92,94-96` (`COMMIT_NOW`, `LOAD_INTAKE`, `DO_TRIAGE`, `DO_RETURN`, `DO_ROUTE`); `forms/xml/jf_records_fmb.xml:156-161` (`PLACE_HOLD` through `APPROVE_DRY_RUN`); `forms/xml/jf_access_admin_fmb.xml:237-241` (`REQUEST_ROLE` through `REVOKE_MEMBER`); `forms/xml/jf_calendar_fmb.xml:130,144,145,149-151` (`COMMIT_NOW`, `LOAD_DOCKET`, `LOAD_UNSCH`, `DO_BOOK`, `DO_MOVE`, `DO_CANCEL`); `forms/xml/jf_hearing_fmb.xml:148,155,158-160` (`COMMIT_NOW`, `LOAD_LIST`, `DO_OUTCOME`, `DO_ADJOURN`, `DO_DISPOSITION`); `forms/xml/jf_registry_fmb.xml:127,130-133,137,139` (`COMMIT_NOW`, `LOAD_INBOX`, `DO_ACK`, `DO_CLARIFY`, `DO_REGISTER`, `LOAD_FILES`, `DO_REQUEST_HEARING`); `forms/xml/jf_documents_fmb.xml:143,151,152,154` (`DO_SAVE`, `CHECK_CONTENT`, `RELEASE_VERSION`, `ADD_DOCUMENT`); `forms/xml/jf_reports_fmb.xml:77,83` (`DO_SAVE`, `RUN_REPORT`); `sql/04_sec_pkg_and_vpd.sql:435-458`; `sql/19_fix_document_digest_chunk.sql:158`; `sql/00_uninstall.sql:13,24,36,54,64` (removal). | VERIFIED |
+| **Transaction and audit sites** | [Commit inventory](data/2-commit-inventory.csv); `forms/xml/jf_assessment_fmb.xml:3,134` (3 `JF_ASSESSMENT` for the default commit key, 134 `COMMIT_NOW`); `sql/04_sec_pkg_and_vpd.sql:379-432`. The 11 Assessment rollback units: `forms/xml/jf_assessment_fmb.xml:141-151` (141 `DO_START`, 142 `DO_SAVE_NOTES`, 143 `DO_SUBMIT`, 144 `DO_FINALIZE`, 145 `DO_DECIDE`, 146 `DO_CLOSE_REQ`, 147 `DO_PROSECUTION`, 148 `DO_PROS_WORK`, 149 `DO_REASSESS`, 150 `DO_CLOSE_PROS`, 151 `DO_ALT`). Loaders a reload calls: Assessment reads and tier checks. Steps after a failed commit: the units of this row, Boundary units and removal statements, and Held work and unsaved navigation. Summary by form: [hard constructs](data/2-hard-constructs.csv), `FORMS_DDL`. Two calls in one command: `forms/xml/jf_police_report_fmb.xml:166` (`DO_START`); `forms/xml/jf_review_fmb.xml:100,105` (100 `COMMIT_NOW`, 105 `DO_APPROVE`), decision before snapshot; `forms/xml/jf_documents_fmb.xml:143,151` (143 `DO_SAVE`, 151 `CHECK_CONTENT`), content before metadata. | VERIFIED |
+| **Held work and unsaved navigation** | `forms/xml/jf_records_fmb.xml:142-146,156` (142 `DO_SAVE`, 143 `DO_DISCARD`, 144 `APP_REFRESH`, 145 `APP_SAVE`, 146 `APP_DISCARD`, 156 `PLACE_HOLD`); `forms/xml/jf_access_admin_fmb.xml:219-223` (219 `DO_SAVE`, 220 `DO_DISCARD`, 221 `APP_REFRESH`, 222 `APP_SAVE`, 223 `APP_DISCARD`); `forms/jf_common.pld:468-528,567-595`. | VERIFIED |
+| **Boundary units and removal statements** | `forms/xml/jf_menu_mmb.xml:30,31` (30 `ACT_SAVE`, 31 `ACT_DISCARD`); `forms/xml/jf_assessment_fmb.xml:155,156` (155 `APP_SAVE`, 156 `APP_DISCARD`); `forms/xml/jf_review_fmb.xml:100,103,105-109` (100 `COMMIT_NOW`, 103 `LOAD_QUEUE`, 105 `DO_APPROVE`, 106 `DO_RETURN`, 107 `DO_RELEASE`, 108 `DO_REASSIGN`, 109 `DO_REOPEN`); `forms/xml/jf_police_report_fmb.xml:149,151,155,157,159-164` (149 `COMMIT_NOW`, 151 `LOAD_ALLEG`, 155 `LOAD_INV`, 157 `LOAD_IRQ`, 159 `DO_SAVE_DRAFT`, 160 `DO_UNIT_REVIEW`, 161 `DO_CERTIFY`, 162 `DO_RETURN`, 163 `DO_ADD_ALLEG`, 164 `DO_RESPOND`); `forms/xml/jf_intake_fmb.xml:89,92,94-96` (89 `COMMIT_NOW`, 92 `LOAD_INTAKE`, 94 `DO_TRIAGE`, 95 `DO_RETURN`, 96 `DO_ROUTE`); `forms/xml/jf_records_fmb.xml:156-161` (156 `PLACE_HOLD`, 157 `REQUEST_RELEASE`, 158 `APPROVE_RELEASE`, 159 `REJECT_RELEASE`, 160 `START_REVIEW`, 161 `APPROVE_DRY_RUN`); `forms/xml/jf_access_admin_fmb.xml:237-241` (237 `REQUEST_ROLE`, 238 `APPROVE_REQUEST`, 239 `GRANT_ACCESS`, 240 `REVOKE_GRANT`, 241 `REVOKE_MEMBER`); `forms/xml/jf_calendar_fmb.xml:130,144,145,149-151` (130 `COMMIT_NOW`, 144 `LOAD_DOCKET`, 145 `LOAD_UNSCH`, 149 `DO_BOOK`, 150 `DO_MOVE`, 151 `DO_CANCEL`); `forms/xml/jf_hearing_fmb.xml:148,155,158-160` (148 `COMMIT_NOW`, 155 `LOAD_LIST`, 158 `DO_OUTCOME`, 159 `DO_ADJOURN`, 160 `DO_DISPOSITION`); `forms/xml/jf_registry_fmb.xml:127,130-133,137,139` (127 `COMMIT_NOW`, 130 `LOAD_INBOX`, 131 `DO_ACK`, 132 `DO_CLARIFY`, 133 `DO_REGISTER`, 137 `LOAD_FILES`, 139 `DO_REQUEST_HEARING`); `forms/xml/jf_documents_fmb.xml:143,151,152,154` (143 `DO_SAVE`, 151 `CHECK_CONTENT`, 152 `RELEASE_VERSION`, 154 `ADD_DOCUMENT`); `forms/xml/jf_reports_fmb.xml:77,83` (77 `DO_SAVE`, 83 `RUN_REPORT`); `sql/04_sec_pkg_and_vpd.sql:435-458`; `sql/19_fix_document_digest_chunk.sql:158`; `sql/00_uninstall.sql:13,24,36,54,64` (removal). | VERIFIED |
 | **Pipeline and report worker** | `reports/xml/jf_rpt_crown_pipeline.xml:7-19`; `sql/20_report_datasets.sql:59-107,142-207,503-545,567-648`. | VERIFIED |
 | **Rule points, reach and findings** | [Business rules with unit and line references](data/2-business-rules.csv); [source lines for SF-01 to SF-20](data/2-security-findings.csv); [call edges](data/2-call-edges.csv). | VERIFIED |
 | **Decision point sources** | Counted points: `source_refs` in the [business rules](data/2-business-rules.csv). Routines: the bodies in the Spec and body rows, except `sql/04_sec_pkg_and_vpd.sql:503-726` for `JF_VPD` and `sql/07_api_types_and_core.sql:621-624,733-785,838-1003` for `JF_QUEUE_API`. Library: `forms/jf_common.pld:244-656` for branches; `forms/jf_common.pld:40-243` for other conditions. Report query: `reports/xml/jf_rpt_crown_pipeline.xml:7-19`. Table rules: `sql/02_sec_tables.sql:39,40,59,60,123,137,155,193,200,207,214,258,270,288`; `sql/03_data_tables.sql:119-121,147,148,220,221,223,224,243,244,247,248,264,266,305,306,310-312,328,331,332,344,357,359,372,375,376,408,413,455,456,459,619,620,634,663,674,676,748,777,786,808,819`. | VERIFIED |
-| **Excluded decision points: SQL, forms and library** | 36 points, one per line cited except where a count follows. Formatting, 22: `sql/11_api_casework.sql:230` (`FMT_DB`); `forms/xml/jf_assessment_fmb.xml:130,131` (`LBL`, `TIER_WORD`); `forms/xml/jf_assessment_fmb.xml:135` (`TAB_COLORS`, three points); `forms/xml/jf_police_report_fmb.xml:145,146,154` (`LBL`, `TIER_WORD`, `STATUS_VA`); `forms/xml/jf_police_report_fmb.xml:150` (`TAB_COLORS`, three points); `forms/jf_common.pld:121,124,127,130,279,378,380,382,392,394`. Error pass-through, 14, each `WHEN OTHERS THEN NULL`: `forms/jf_common.pld:309,328,334,442,451,505,518,545,551,557,563,569,642,653`. | VERIFIED |
-| **Excluded decision points: components** | 43 points, one per line cited. Formatting, 13: `components/activity_timeline/src/jf/components/JfActivityTimeline.java:144`; `components/activity_timeline/src/jf/components/JfActivityTimelinePainter.java:390,393,398`; `components/app_header/src/jf/components/JfAppHeaderPainter.java:130,134`; `components/metric_cards/src/jf/components/JfMetricCardsPainter.java:105,233`; `components/process_bar/src/jf/components/JfProcessBar.java:85`; `components/process_bar/src/jf/components/JfProcessBarPainter.java:213,217`; `components/side_nav/src/jf/components/JfSideNavPainter.java:320,324`. Null handling, 28: `components/activity_timeline/src/jf/components/JfActivityTimeline.java:76,139`; `components/activity_timeline/src/jf/components/JfActivityTimelinePainter.java:111-115,144,386,425`; `components/app_header/src/jf/components/JfAppHeader.java:69`; `components/app_header/src/jf/components/JfAppHeaderPainter.java:40,45,127`; `components/metric_cards/src/jf/components/JfMetricCards.java:65`; `components/metric_cards/src/jf/components/JfMetricCardsPainter.java:100,230`; `components/process_bar/src/jf/components/JfProcessBar.java:77,98`; `components/process_bar/src/jf/components/JfProcessBarPainter.java:210,229`; `components/side_nav/src/jf/components/JfSideNav.java:121,151`; `components/side_nav/src/jf/components/JfSideNavPainter.java:56,61,154,317,429`. Display only, 2: `components/activity_timeline/src/jf/components/JfActivityTimelinePainter.java:281`; `components/metric_cards/src/jf/components/JfMetricCardsPainter.java:172`. | VERIFIED |
+| **Excluded decision points: SQL, forms and library** | 36 points: three in each `TAB_COLORS`, one at each remaining line. Formatting, 22: `sql/11_api_casework.sql:230` (`FMT_DB`); `forms/xml/jf_assessment_fmb.xml:130,131,135` (130 `LBL`, 131 `TIER_WORD`, 135 `TAB_COLORS`); `forms/xml/jf_police_report_fmb.xml:145,146,150,154` (145 `LBL`, 146 `TIER_WORD`, 150 `TAB_COLORS`, 154 `STATUS_VA`); `forms/jf_common.pld:121,124,127,130,279,378,380,382,392,394`. Error pass-through, 14, each `WHEN OTHERS THEN NULL`: `forms/jf_common.pld:309,328,334,442,451,505,518,545,551,557,563,569,642,653`. | VERIFIED |
+| **Excluded decision points: components** | 43 points. Formatting, 13: `components/activity_timeline/src/jf/components/JfActivityTimeline.java:144`; `components/activity_timeline/src/jf/components/JfActivityTimelinePainter.java:390,393,398`; `components/app_header/src/jf/components/JfAppHeaderPainter.java:130,134`; `components/metric_cards/src/jf/components/JfMetricCardsPainter.java:105,233`; `components/process_bar/src/jf/components/JfProcessBar.java:85`; `components/process_bar/src/jf/components/JfProcessBarPainter.java:213,217`; `components/side_nav/src/jf/components/JfSideNavPainter.java:320,324`. Null handling, 28: `components/activity_timeline/src/jf/components/JfActivityTimeline.java:76,139`; `components/activity_timeline/src/jf/components/JfActivityTimelinePainter.java:111-115,144,386,425`; `components/app_header/src/jf/components/JfAppHeader.java:69`; `components/app_header/src/jf/components/JfAppHeaderPainter.java:40,45,127`; `components/metric_cards/src/jf/components/JfMetricCards.java:65`; `components/metric_cards/src/jf/components/JfMetricCardsPainter.java:100,230`; `components/process_bar/src/jf/components/JfProcessBar.java:77,98`; `components/process_bar/src/jf/components/JfProcessBarPainter.java:210,229`; `components/side_nav/src/jf/components/JfSideNav.java:121,151`; `components/side_nav/src/jf/components/JfSideNavPainter.java:56,61,154,317,429`. Display only, 2: `components/activity_timeline/src/jf/components/JfActivityTimelinePainter.java:281`; `components/metric_cards/src/jf/components/JfMetricCardsPainter.java:172`. | VERIFIED |
 | **Target rule placement and decisions** | Target design, High-level design and Target integration architecture; Requirements and acceptance, Functional parity matrix; Implementation plan, Defined scope of delivery and Implementation sequencing. | INFERRED |
 | **Default key and failed commit** | `forms/jf_common.pld:468-528,567-595`; `forms/xml/jf_assessment_fmb.xml:134` (`COMMIT_NOW`). Neither establishes the runtime state of pending work. | NOT VERIFIED |
 | **Deployment controls** | `sql/01_accounts_and_roles.sql:18-24,42-75,98-101`; the Technical Specification, Security Architecture. These describe script behavior, not deployed settings. | NOT VERIFIED |
@@ -425,31 +428,31 @@ The numbered installation scripts apply in order from 01 to 22. Specifications a
 
 ### How each figure was measured
 
-| Figure or inventory | Counting rule |
+| Figure or count | Counting rule |
 | --- | --- |
 | **System census** | The 69 files total 27,854 lines: Forms2XML 2,419; library 656; reports 840; SQL 19,403; Java 4,536. Line counts include tests under the Java component folders. |
-| **Modules and domains** | Count one module per form, menu, library, report, SQL script or component folder. The total is 52. The domain rules are design intent; counts and line sums are measured. |
-| **Forms and library** | Count XML elements by name in the 15 `FormModule` files: `Block` 38, `Canvas` 41, `Item` 707, `Trigger` 333 and `ProgramUnit` 243. The library has 25 public and 4 private routines. |
-| **Sample census** | The three forms contribute 543 lines, the library 656, the report 140 and seven whole SQL files 9,831. The 12 sample canvases count names once per form; the same forms have 15 canvas elements. The whole-system count of 41 uses elements. |
-| **Database census** | Count 11 `JF_SEC` and 51 `JF_DATA` tables, 22 verification views, 23 distinct packages and seven policies on six tables. Count the final specification and body independently. |
-| **Rule codes** | Count distinct `JF-` rule codes within each package body in force, over the body lines in the Spec and body rows of Citations. Exclude `JF-DEMO-` seed references. A code can appear in several packages or catalog rules. |
-| **Business rules of the sample by family, preserved and not preserved** | Group each `BR-` row by its primary family and preservation flag: 336 preserved and 2 Forms-runtime-only. Reach counts distinct modules through source, dependencies and shared enforcement; it is not a count of calls. |
-| **Decision point denominator** | Count 864 points in 117 routines, three sample forms, the library, five components, 27 tables and one report query. The ordered selectors below define a point. |
-| **Decision point reconciliation** | Merge equivalent points under one rule. The `decision_points` column of the [business rules](data/2-business-rules.csv) sums to 785 across the 338 rules, and `source_refs` gives their lines. The other 79 carry one exclusion reason each: 35 formatting, 28 null handling, 14 error pass-through and 2 display only. Citations gives the lines of each reason. |
-| **Future-state rules by class** | Count the eight distinct FBR IDs. Six are built in the program, one governs rollout and one governs parity and confirmation. |
-| **Commit inventory** | Count each explicit statement or dispatch site once. Mark the three textual exit sites as having potential effects. Add one default-key path per form. Count active and replaced package sites separately. |
-| **Security findings by severity** | Count one row per accepted finding in each severity band and its primary domain. Exclude questions with no supported impact, band or CWE. |
-| **Forms triggers of the whole system by kind** | Group the 333 `Trigger` elements of the 15 `FormModule` files by their `Name` attribute, which gives 13 kinds. Citations, System and module census, lists the files. Count the three sample forms separately. |
-| **Forms built-ins that need a replacement** | Count 424 occurrences in the decoded code of the 15 forms, the menu and the library. Exclude comments and quoted text. The `match_rule` column of [hard constructs](data/2-hard-constructs.csv) holds the selector of each kind; most select a call. `TEXT_IO` counts member references, `FILE_TYPE` included. Form exits are calls to `CLEAR_FORM`, `EXIT_FORM` and `NEW_FORM`. `WHEN OTHERS` counts handlers. |
-| **Database constructs the target must respect** | Count 304 constructs in the definitions, contexts and policies in force, comments and quoted text excluded. `match_rule` holds each selector. Citations lists the bodies in its Spec and body rows and the other sites under Policies. Row locks are `FOR UPDATE` clauses, with or without `OF` or a wait option. Policies are those left after every `ADD_POLICY` and `DROP_POLICY` in script order. Restricted units are distinct names with `ACCESSIBLE BY`. Shared array types are `INDEX BY` tables in a specification. A clause repeated in a specification and body counts once. |
-| **Call-edge reach** | Preserve separate edge kinds and count distinct modules for rule reach. A call count sums the recorded sites for one edge kind; a literal reference is not a call. |
-| **Discrepancies and missing objects** | Count one row for each distinct claim contradicted by executable code. Resolve database references against installed definitions and built-ins. Target design, Current-to-future-state gap analysis summarizes the object inventory. |
+| **Modules and domains** | Each form, menu, library, report, SQL script or component folder is one module. The total is 52. The domain rules are design intent; counts and line sums are measured. |
+| **Forms and library** | The count takes XML elements by name in the 15 `FormModule` files: `Block` 38, `Canvas` 41, `Item` 707, `Trigger` 333 and `ProgramUnit` 243. The library has 25 public and 4 private routines. |
+| **Sample census** | The 12 files total 11,170 lines. The three forms contribute 543 lines, the library 656, the report 140 and seven whole SQL files 9,831. The 12 sample canvases count names once per form; the same forms have 15 canvas elements. The whole-system count of 41 uses elements. |
+| **Database census** | The census holds 11 `JF_SEC` and 51 `JF_DATA` tables, 22 verification views, 23 distinct packages and seven policies on six tables. The final specification and the final body count independently. |
+| **Rule codes** | The count takes distinct `JF-` rule codes within each package body in force. Body lines: Citations, Spec and body rows. `JF-DEMO-` seed references do not count. A code can appear in several packages or catalog rules. |
+| **Business rules of the sample by family, preserved and not preserved** | Each `BR-` row counts under its primary family and preservation flag: 336 preserved and 2 Forms-runtime-only. Reach counts distinct modules through source, dependencies and shared enforcement; it is not a count of calls. |
+| **Decision point denominator** | The denominator is 864 points in 117 routines, three sample forms, the library, five components, 27 tables and one report query. A point is what Decision point selectors defines. |
+| **Decision point reconciliation** | Equivalent points merge under one rule. The `decision_points` column of the [business rules](data/2-business-rules.csv) sums to 785 across the 338 rules. Lines of these points: `source_refs` in the same file. The other 79 carry one exclusion reason each: 35 formatting, 28 null handling, 14 error pass-through and 2 display only. Lines of each reason: Citations, Excluded decision points. |
+| **Future-state rules by class** | The count covers the eight distinct FBR IDs. Six are built in the program, one governs rollout and one governs parity and confirmation. |
+| **Commit inventory** | Each explicit statement or dispatch site counts once. The three textual exit sites are marked as having potential effects. Each form adds one default-key path. Active and replaced package sites count separately. |
+| **Security findings by severity** | Each accepted finding counts as one row in its severity band and primary domain. Questions with no supported impact, band or CWE do not count. |
+| **Forms triggers of the whole system by kind** | The 333 `Trigger` elements of the 15 `FormModule` files fall into 13 kinds by their `Name` attribute. Files: Citations, System and module census. The three sample forms count separately. |
+| **Forms built-ins that need a replacement** | The count is 424 occurrences in the decoded code of the 15 forms, the menu and the library. Comments and quoted text do not count. Selector of each kind: `match_rule` in [hard constructs](data/2-hard-constructs.csv). Most selectors match a call. `TEXT_IO` counts member references, `FILE_TYPE` included. Form exits are calls to `CLEAR_FORM`, `EXIT_FORM` and `NEW_FORM`. `WHEN OTHERS` counts handlers. |
+| **Database constructs the target must respect** | The count is 304 constructs in the definitions, contexts and policies in force, comments and quoted text excluded. Selectors: `match_rule` in [hard constructs](data/2-hard-constructs.csv). Bodies: Citations, Spec and body rows. Other sites: Citations, Policies row. Row locks are `FOR UPDATE` clauses, with or without `OF` or a wait option. Policies are those left after every `ADD_POLICY` and `DROP_POLICY` in script order. Restricted units are distinct names with `ACCESSIBLE BY`. Shared array types are `INDEX BY` tables in a specification. A clause repeated in a specification and body counts once. |
+| **Call-edge reach** | Edge kinds stay separate, and rule reach counts distinct modules. A call count sums the recorded sites for one edge kind; a literal reference is not a call. |
+| **Discrepancies and missing objects** | Each distinct claim contradicted by executable code counts as one row. Database references resolve against installed definitions and built-ins. The object file holds only its header row, because every name was resolved. Target design, Current-to-future-state gap analysis summarizes the object inventory. |
 
 **Decision point scope.** The five sample packages hold 71 of the 117 routines: `JF_CASEWORK_API` 22, `JF_CROWN_API` 19, `JF_POLICE_API` 15, `JF_HANDOFF_INTERNAL` 13 and `JF_VPD_HANDOFF` 2. All 71 count, whether or not a sample form reaches them. A routine declared inside another is part of it. The other 46 are supporting routines: `JF_SEC_PKG` 15, `JF_REPORT_API` 11, `JF_VPD` 7, `JF_QUEUE_API` 4, `JF_PROCESS_API` 4, `JF_HANDOFF_PKG` 3 and `JF_SESSION_API` 2. Three steps find them:
 
-1. Follow every call from the sample forms and library through the bodies in force.
-2. Follow every call from `CREATE_JOB`, `CLAIM_JOB`, `GET_CLAIMED_ROWS`, `COMPLETE_JOB` and `GET_OUTPUT_META`, the entry points of a report job.
-3. Add the filter function of each protected table that those routines read, and the routines it calls.
+1. The count follows every call from the sample forms and library through the bodies in force.
+2. It then follows every call from `CREATE_JOB`, `CLAIM_JOB`, `GET_CLAIMED_ROWS`, `COMPLETE_JOB` and `GET_OUTPUT_META`, the entry points of a report job.
+3. It adds the filter function of each protected table that those routines read, and the routines that function calls.
 
 **Decision point selectors.** A point counts once, under the first row that takes it. A test that guards a point of an earlier row belongs to that point. It guards the point when its branch always ends there or holds nothing else. Any other `IF` or `ELSIF` in a routine or sample form counts under Other conditions.
 
@@ -467,7 +470,21 @@ The numbered installation scripts apply in order from 01 to 22. Specifications a
 
 ### Assumptions and open questions
 
-Executable code governs where prose and code disagree. The [discrepancy inventory](data/2-discrepancies.csv) contains 219 rows. The first table counts them by topic. The second table ranks individual claims by modules affected, highest first. Modules affected are those that hold the governing code or depend on it through calls or shared behavior. Equal counts keep the inventory order. Each ranked row matches one inventory row.
+The answers to these questions are not stated in the plan.
+
+| Topic | Open question |
+| --- | --- |
+| **Credentials and deployment** | Are the installation credentials replaced for every account? Is data encrypted at rest? Is network traffic encrypted in transit? Does sign-in require a second factor? What backup controls and log forwarding operate in the deployed system? |
+| **Idle sessions** | What database idle or concurrent-session limits and what Forms or WebLogic time-outs apply in service? |
+| **Report worker policy** | Does any deployed job path expose rows outside requester scope? Wider internal worker visibility alone does not establish unscoped output. |
+| **Action code length** | Does the installed `JF_QUEUE_API` count its action code field in bytes or in characters, and does the access audit table use the same unit? The web service has to count as the package does. |
+| **Grant approval and term** | Is an independent approval required for case grants, and is there a maximum grant term? A role change uses separate approval rules. |
+| **Default key and exits** | Does the default commit key commit pending package work? What do `CLEAR_FORM`, `EXIT_FORM` and `NEW_FORM` do to that work? |
+| **Failed commit** | Do changes remain pending in the Forms session after a failed `FORMS_DDL` commit? |
+| **Target controls** | What storage and retention apply to boundary logs? What idle interval ends a held transaction, and what watermark text is accepted? |
+| **Sign-off** | Who decides the remedy for SF-01 to SF-20, and by which gate? Who approves the query and transaction records, and which security or compliance decisions are conditions for cut-over? |
+
+**Discrepancies.** Executable code governs where prose and code disagree. The [discrepancy inventory](data/2-discrepancies.csv) contains 219 rows in nine topics. Discrepancies rank by modules affected, highest first; equal counts keep the inventory order. Modules affected are those that hold the governing code or depend on it through calls or shared behavior.
 
 | Topic | Disagreements |
 | --- | ---: |
@@ -530,25 +547,15 @@ Eight claims rank lower but still decide a handoff, control or interface in the 
 - **Pending handoff events are delivered later, at least once**, `docs/ARCHITECTURE.md:95-104`. `CERTIFY_SUBMIT` creates the Crown case and intake inside the sender's command, `sql/14_api_handoff_trusted.sql:559-602,1357-1361`. `CONFIRM_INSTRUMENT_AND_RELEASE` creates the registry receipt the same way, `sql/14_api_handoff_trusted.sql:679-696,1829-1832`.
 - **An early amendment waits for its predecessor**, `docs/ARCHITECTURE.md:99-100`. `APPLY_AMENDED_REFERRAL` refuses a mismatched predecessor version with `ORA-20151`, `sql/14_api_handoff_trusted.sql:2345-2357`. It does not hold the amendment.
 - **The workspace derives context-specific chevrons and never leaks hidden domain statuses**, `sql/07_api_types_and_core.sql:837`. The chevrons follow the caller's own context, `sql/07_api_types_and_core.sql:877-884,903-911,930-937`. The activity list is a separate output. It reads workflow statuses by case reference without a context filter, `sql/07_api_types_and_core.sql:950-977`. See SF-15.
-- **Tier P3 needs case-team purpose, and tier P4 an explicit grant**, `docs/SECURITY_MATRIX.md:12-13,22-24,36-42`. The case filter admits regional tier P3 cases to supervisors and Intake, `sql/04_sec_pkg_and_vpd.sql:624-634`. The work queue lists them without a further tier test, `sql/07_api_types_and_core.sql:673-690`. `JF_CASEWORK_API.LOAD_CASE` adds tests to four reads: case overview, allegations, decision history and information requests, `sql/11_api_casework.sql:355-369,862,974,1051,1096`. Counsel needs an active assignment for every tier below P4. An assignment is active when its flag is set, its start time is reached and any end time is still ahead, `sql/04_sec_pkg_and_vpd.sql:239-261`. A supervisor needs a case of the same region and, for tier P3, one of two conditions. One is status `REVIEW_REQUIRED` with a pending review that someone else proposed, `sql/04_sec_pkg_and_vpd.sql:316-330`. The other is a tier P3 grant for that case, approved by someone else, not revoked and not expired, `sql/04_sec_pkg_and_vpd.sql:263-286,331-333`. Current-state business rules, Tier P3 review, gives the limit of the review condition. Intake can call only the first two reads and needs just the region for tier P3, `sql/11_api_casework.sql:216-217,861,973,1041,1095`. Tier P4 needs a tier P4 grant on the same terms, whatever the role, `sql/04_sec_pkg_and_vpd.sql:338-350`.
+- **Tier P3 needs case-team purpose, and tier P4 an explicit grant**, `docs/SECURITY_MATRIX.md:12-13,22-24,36-42`. The case filter admits regional tier P3 cases to supervisors and Intake, `sql/04_sec_pkg_and_vpd.sql:624-634`. The work queue lists them without a further tier test, `sql/07_api_types_and_core.sql:673-690`. `JF_CASEWORK_API.LOAD_CASE` adds tests to four reads: case overview, allegations, decision history and information requests, `sql/11_api_casework.sql:355-369,862,974,1051,1096`. Counsel needs an active assignment for every tier below tier P4. An assignment is active when its flag is set, its start time is reached and any end time is still ahead, `sql/04_sec_pkg_and_vpd.sql:239-261`. A supervisor needs a case of the same region and, for tier P3, one of two conditions. One is status `REVIEW_REQUIRED` with a pending review that someone else proposed, `sql/04_sec_pkg_and_vpd.sql:316-330`. The other is a tier P3 grant for that case, approved by someone else, not revoked and not expired, `sql/04_sec_pkg_and_vpd.sql:263-286,331-333`. Current-state business rules, Tier P3 review, gives the limit of the review condition. Intake can call only the first two reads and needs just the region for tier P3, `sql/11_api_casework.sql:216-217,861,973,1041,1095`. Tier P4 needs a tier P4 grant on the same terms, whatever the role, `sql/04_sec_pkg_and_vpd.sql:338-350`.
 - **`GET_OUTPUT` returns the output to the requester or an authorized recipient**, `docs/ARCHITECTURE.md:112,133`; `docs/SECURITY_MATRIX.md:60,67`. No routine has that name. `GET_OUTPUT_META` returns only status, row count and hash, to the active requester of an unexpired job, `sql/20_report_datasets.sql:614-647`.
 - **Output retrieval rechecks the requester's current scope**, `docs/ARCHITECTURE.md:112`; `docs/SECURITY_MATRIX.md:67`. `GET_OUTPUT_META` tests an active user record, the requester's identity and the expiry, `sql/20_report_datasets.sql:626-643`. It does not test current membership.
 - **The components send `PHASE_SELECTED`, `TIMELINE_EVENT_SELECTED`, `CALENDAR_SLOT_SELECTED` and `CALENDAR_BOOKING_SELECTED`**, `docs/UI_WIREFRAMES.md:114-117`. In the same order, the names in the code are `STAGE_CLICKED`, `TIMELINE_SELECTED`, `SLOT_SELECTED` and `BOOKING_SELECTED`. `forms/xml/jf_case_fmb.xml:19,47` (`WHEN-CUSTOM-ITEM-EVENT` of `BAR` and `TIMELINE`) handles the first two. `forms/xml/jf_calendar_fmb.xml:59` (the same trigger of `CAL`) handles the other two.
 - **Forms confirm success only after the commit succeeds**, `docs/ARCHITECTURE.md:75`. `forms/xml/jf_documents_fmb.xml:143,152` (`DO_SAVE`, `RELEASE_VERSION`) can display confirmation after the helper reports a failed commit.
 
-| Open question | What is not stated in the plan |
-| --- | --- |
-| **Credentials and deployment** | Are the installation credentials replaced for every account? Is data encrypted at rest? Is network traffic encrypted in transit? Does sign-in require a second factor? What backup controls and log forwarding operate in the deployed system? |
-| **Idle sessions** | What database idle or concurrent-session limits and what Forms or WebLogic time-outs apply in service? |
-| **Report worker policy** | Does any deployed job path expose rows outside requester scope? Wider internal worker visibility alone does not establish unscoped output. |
-| **Action code length** | Does the installed `JF_QUEUE_API` count its action code field in bytes or in characters, and does the access audit table use the same unit? The web service has to count as the package does. |
-| **Grant approval and term** | Is an independent approval required for case grants, and is there a maximum grant term? A role change uses separate approval rules. |
-| **Default key and exits** | Does the default commit key commit pending package work? What do `CLEAR_FORM`, `EXIT_FORM` and `NEW_FORM` do to that work? |
-| **Failed commit** | Do changes remain pending in the Forms session after a failed `FORMS_DDL` commit? |
-| **Target controls** | What storage and retention apply to boundary logs? What idle interval ends a held transaction, and what watermark text is accepted? |
-| **Sign-off** | Who approves the query and transaction records, and which security or compliance decisions are conditions for cut-over? |
-
 ### Data files
+
+One row of the module census is one form, menu, library, report, SQL script or component folder. A blank there means that the figure does not apply to that kind of module. No database object is missing, so that file has no rows (How each figure was measured).
 
 | File | Columns |
 | --- | --- |

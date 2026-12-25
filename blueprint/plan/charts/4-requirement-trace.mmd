@@ -5,7 +5,7 @@ config:
     wrappingWidth: 700
     padding: 10
     nodeSpacing: 25
-    rankSpacing: 32
+    rankSpacing: 24
 ---
 flowchart TB
   F["`Future-state rule FBR-02
@@ -15,8 +15,8 @@ Record a decision with a reason code and text per selected allegation`"]:::targe
   L["`Backlog item BL-16
 Assessment and decision commands`"]:::target
   T["`Test TC-38
-Same step in both clients, rows and audit compared`"]:::target
+Run one step in both clients; compare rows and audit`"]:::target
   C["`Criterion AC-38
-Both clients store the same decision for the same allegation and assessment version, with equal reason code, reason text and review flag. A missing required input creates no decision.`"]:::target
+Both clients store one decision with equal reasons, review flag and latest status for one authorized case. Missing input, or an assessment version from another case, stores nothing. No outcome adds a handoff row.`"]:::target
   F --> R --> L --> T --> C
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000

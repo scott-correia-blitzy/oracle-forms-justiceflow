@@ -63,6 +63,25 @@
             "domain": ["In parity scope", "Deferred"],
             "range": ["#0072B2", "#BFBFBF"]
           }
+        },
+        "strokeDash": {
+          "field": "parity_scope",
+          "type": "nominal",
+          "title": "Parity scope",
+          "scale": {
+            "domain": ["In parity scope", "Deferred"],
+            "range": [[], [4, 2]]
+          }
+        },
+        "strokeWidth": {
+          "field": "parity_scope",
+          "type": "nominal",
+          "sort": ["In parity scope", "Deferred"],
+          "title": "Parity scope",
+          "scale": {
+            "domain": ["In parity scope", "Deferred"],
+            "range": [1, 2]
+          }
         }
       }
     },
@@ -115,6 +134,7 @@
       "labelColor": "#000000",
       "titleColor": "#000000",
       "orient": "top",
+      "symbolSize": 200,
       "labelLimit": 400
     },
     "text": {"fontSize": 14, "color": "#000000"},

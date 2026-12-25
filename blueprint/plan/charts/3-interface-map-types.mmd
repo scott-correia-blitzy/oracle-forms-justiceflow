@@ -6,7 +6,7 @@ config:
     nodePlacementStrategy: NETWORK_SIMPLEX
   flowchart:
     wrappingWidth: 340
-    padding: 13
+    padding: 10
     nodeSpacing: 18
     rankSpacing: 120
 ---
@@ -18,12 +18,13 @@ flowchart LR
   P["Review, registry and hearing packages"]:::rest
   T["Tables with a row filter"]:::rest
   G["Report and handoff routines"]:::rest
-  L["jf_common"]:::sample
+  L["jf_common, sample module"]:::sample
   U["Program units of the same form"]:::target
-  A["JF_API packages"]:::rest
+  A["JF_API packages, 2 in the sample"]:::rest
   J["5 Java components"]:::target
   Q["JF_REPORT_API"]:::rest
-  H["JF_HANDOFF_INTERNAL"]:::rest
+  H["`JF_HANDOFF_INTERNAL,
+sample package`"]:::sample
   V["Predicate functions of JF_VPD"]:::rest
   S["JF_SEC_PKG"]:::rest
   K["JF_HANDOFF_PKG"]:::rest

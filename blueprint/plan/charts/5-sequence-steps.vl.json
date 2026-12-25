@@ -77,15 +77,16 @@
   "layer": [
     {
       "transform": [{"filter": "datum.first_step !== null && datum.series == 'Phase span'"}],
-      "mark": {"type": "bar", "height": 26, "color": "#0072B2", "xOffset": -102.5, "x2Offset": 102.5},
+      "mark": {"type": "bar", "height": 26, "xOffset": -102.5, "x2Offset": 102.5},
       "encoding": {
         "x": {
           "field": "first_step", "type": "quantitative",
           "scale": {"domain": [0.5, 2.5], "nice": false},
           "axis": {"values": [1, 2], "format": "d", "grid": false, "orient": "top", "labelFontSize": 14},
-          "title": "Sequence step (position in the order)"
+          "title": "Sequence step (order only; a diamond marks the step)"
         },
-        "x2": {"field": "last_step"}
+        "x2": {"field": "last_step"},
+        "fill": {"datum": "Phase span"}
       }
     },
     {
@@ -107,9 +108,10 @@
     },
     {
       "transform": [{"filter": "datum.milestone_step !== null"}],
-      "mark": {"type": "point", "shape": "diamond", "size": 260, "filled": true, "color": "#E69F00", "stroke": "#000000", "opacity": 1, "xOffset": -41},
+      "mark": {"type": "point", "size": 260, "filled": true, "color": "#E69F00", "stroke": "#000000", "opacity": 1, "xOffset": -41},
       "encoding": {
-        "x": {"field": "milestone_step", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}}
+        "x": {"field": "milestone_step", "type": "quantitative", "scale": {"domain": [0.5, 2.5], "nice": false}},
+        "shape": {"datum": "Program milestone"}
       }
     },
     {
@@ -133,8 +135,10 @@
     "font": "Liberation Sans, Arial, sans-serif",
     "axis": {
       "labelFontSize": 14, "titleFontSize": 14, "labelColor": "#000000", "titleColor": "#000000",
-      "labelLimit": 370, "gridColor": "#BFBFBF", "domainColor": "#000000", "tickColor": "#000000"
+      "labelLimit": 370, "domainColor": "#000000", "tickColor": "#000000"
     },
+    "legend": {"labelFontSize": 14, "orient": "top", "layout": {"expr": "{top: {anchor: 'middle', offset: 18}}"}},
+    "range": {"category": ["#0072B2"], "symbol": ["diamond"]},
     "text": {"fontSize": 14, "color": "#000000"},
     "view": {"stroke": null}
   }

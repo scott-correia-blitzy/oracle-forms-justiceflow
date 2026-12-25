@@ -8,24 +8,24 @@ config:
     curve: monotoneX
 ---
 flowchart LR
-  P(["Planned"]):::rest -->|"`phase gate
+  P(["Planned"]):::target -->|"`phase gate
 opens`"| C(["`Under
 comparison`"]):::target
-  C -->|"`match, or only
-confirmed differences,
+  C -->|"`matches or meets
+the agreed terms,
 with no required
-difference missing`"| M(["Met"]):::target
+change missing and
+no defect open`"| M(["Met"]):::target
   C -->|"`defect
-found`"| O(["Open"]):::sample
+found`"| O(["Open"]):::target
   O -->|"`defect fixed,
 then
 compared again`"| C
-  C -->|"`difference needs
-the customer`"| H(["On hold"]):::rest
-  H -->|"`decision
-given`"| C
+  C -->|"`required
+difference lacks
+agreed terms`"| H(["On hold"]):::target
+  H -->|"`customer
+decision given`"| C
   M -->|"`reviewers
 approve`"| S(["Signed off"]):::target
-  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
-  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

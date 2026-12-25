@@ -29,14 +29,14 @@ flowchart LR
   JF_RPT_CASE_AUDIT_HISTORY["JF_RPT_CASE_AUDIT_HISTORY"]:::target
   JF_RPT_RECORDS_RETENTION["JF_RPT_RECORDS_RETENTION"]:::target
   JF_HOME --> jf_common["jf_common"]:::sample
-  JF_HOME -->|"2"| sql07["sql/07"]:::rest
+  JF_HOME -->|"2"| sql07["sql/07"]:::sample
   JF_QUEUE --> jf_common
   JF_QUEUE -->|"2"| sql07
   JF_MENU --> jf_common
   JF_RECORDS -->|"6"| sql08["sql/08"]:::rest
   JF_RECORDS -->|"4"| sql16["sql/16"]:::rest
   JF_RECORDS --> jf_common
-  JF_ACCESS_ADMIN -->|"5"| sql12["sql/12"]:::rest
+  JF_ACCESS_ADMIN -->|"5"| sql12["sql/12"]:::sample
   JF_ACCESS_ADMIN -->|"7"| sql16
   JF_ACCESS_ADMIN --> jf_common
   JF_AUDIT -->|"2"| sql16
