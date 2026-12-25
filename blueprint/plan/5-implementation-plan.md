@@ -46,26 +46,26 @@ JusticeFlow serves three agencies through one database. All four domains are in 
 
 | Domain and module | Lines at scale | Lines |
 | --- | --- | ---: |
-| **1. Casework & Charge Assessment, sql/07_api_types_and_core.sql** | 🟧🟧🟧🟧🟧🟧🟧 | **3,477** |
-| **2. Casework & Charge Assessment, sql/14_api_handoff_trusted.sql** | 🟧🟧🟧🟧🟧 | **2,434** |
-| **3. Casework & Charge Assessment, sql/12_api_handoff.sql** | 🟧🟧🟧🟧 | **1,553** |
-| **4. Casework & Charge Assessment, sql/11_api_casework.sql** | 🟧🟧🟧 | **1,272** |
-| **5. Casework & Charge Assessment, JfActivityTimeline** | 🟦🟦 | **793** |
-| **6. Casework & Charge Assessment, sql/04_sec_pkg_and_vpd.sql** | 🟧🟧 | **754** |
-| **7. Casework & Charge Assessment, jf_common** | 🟧🟧 | **656** |
+| **1. Casework & Charge Assessment, `sql/07_api_types_and_core.sql`** | 🟧🟧🟧🟧🟧🟧🟧 | **3,477** |
+| **2. Casework & Charge Assessment, `sql/14_api_handoff_trusted.sql`** | 🟧🟧🟧🟧🟧 | **2,434** |
+| **3. Casework & Charge Assessment, `sql/12_api_handoff.sql`** | 🟧🟧🟧🟧 | **1,553** |
+| **4. Casework & Charge Assessment, `sql/11_api_casework.sql`** | 🟧🟧🟧 | **1,272** |
+| **5. Casework & Charge Assessment, `JfActivityTimeline`** | 🟦🟦 | **793** |
+| **6. Casework & Charge Assessment, `sql/04_sec_pkg_and_vpd.sql`** | 🟧🟧 | **754** |
+| **7. Casework & Charge Assessment, `jf_common`** | 🟧🟧 | **656** |
 | **8. Casework & Charge Assessment, Rest of the sample** | 🟧🟧🟧 | **1,024** |
 | **9. Casework & Charge Assessment, Other code replaced** | 🟦 | **399** |
-| **10. Court Operations & Scheduling, sql/08_api_court_and_ops.sql** | ⬜⬜⬜⬜⬜⬜ | **2,521** |
-| **11. Court Operations & Scheduling, sql/10_api_workspace.sql** | ⬜⬜⬜⬜ | **1,766** |
-| **12. Court Operations & Scheduling, sql/16_api_gaps.sql** | ⬜⬜⬜⬜ | **1,758** |
-| **13. Court Operations & Scheduling, JfSchedulerCalendar** | 🟦🟦🟦🟦 | **1,752** |
+| **10. Court Operations & Scheduling, `sql/08_api_court_and_ops.sql`** | ⬜⬜⬜⬜⬜⬜ | **2,521** |
+| **11. Court Operations & Scheduling, `sql/10_api_workspace.sql`** | ⬜⬜⬜⬜ | **1,766** |
+| **12. Court Operations & Scheduling, `sql/16_api_gaps.sql`** | ⬜⬜⬜⬜ | **1,758** |
+| **13. Court Operations & Scheduling, `JfSchedulerCalendar`** | 🟦🟦🟦🟦 | **1,752** |
 | **14. Court Operations & Scheduling, Other code replaced** | 🟦🟦🟦 | **1,033** |
 | **15. Court Operations & Scheduling, SQL retained** | ⬜ | **235** |
-| **16. Records, Audit & Reporting, sql/20_report_datasets.sql** | ⬜⬜ | **650** |
+| **16. Records, Audit & Reporting, `sql/20_report_datasets.sql`** | ⬜⬜ | **650** |
 | **17. Records, Audit & Reporting, Other code replaced** | 🟦🟦 | **673** |
-| **18. Shared Platform, Navigation & Access Administration, sql/03_data_tables.sql** | ⬜⬜ | **823** |
-| **19. Shared Platform, Navigation & Access Administration, JfSideNav** | 🟦🟦 | **726** |
-| **20. Shared Platform, Navigation & Access Administration, JfMetricCards** | 🟦🟦 | **511** |
+| **18. Shared Platform, Navigation & Access Administration, `sql/03_data_tables.sql`** | ⬜⬜ | **823** |
+| **19. Shared Platform, Navigation & Access Administration, `JfSideNav`** | 🟦🟦 | **726** |
+| **20. Shared Platform, Navigation & Access Administration, `JfMetricCards`** | 🟦🟦 | **511** |
 | **21. Shared Platform, Navigation & Access Administration, Other code replaced** | 🟦🟦🟦 | **1,225** |
 | **22. Shared Platform, Navigation & Access Administration, SQL retained** | ⬜⬜⬜⬜ | **1,819** |
 

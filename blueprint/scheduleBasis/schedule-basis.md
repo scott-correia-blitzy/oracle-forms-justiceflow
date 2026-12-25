@@ -4,7 +4,7 @@ This record shows the arithmetic behind the Implementation plan and the question
 
 ## Benchmark inputs
 
-The [benchmark input ledger](data/benchmark.csv) holds all 68 inputs, shown here in ledger order. Each cell of the four ledgers appears in this record. Shown cells differ from the files only by thousands separators and the \~ on rounded or approximate person-hours.
+The [benchmark input ledger](data/benchmark.csv) holds all 68 inputs, shown here in ledger order. Each cell of the four ledgers appears in this record. Shown cells differ from the files only by thousands separators, code format and the \~ on rounded or approximate person-hours.
 
 ### Codebase and data estate
 
@@ -18,11 +18,11 @@ The [benchmark input ledger](data/benchmark.csv) holds all 68 inputs, shown here
 | Oracle Reports XML definitions | 6 | reports | Schedule inputs of the request |
 | SQL files | 23 | files | Schedule inputs of the request |
 | PL/SQL packages | 23 | packages | Schedule inputs of the request |
-| PL/SQL package schemas | JF_API, JF_SEC | | Schedule inputs of the request |
+| PL/SQL package schemas | `JF_API`, `JF_SEC` | | Schedule inputs of the request |
 | Oracle tables | 62 | tables | Schedule inputs of the request |
-| Oracle table schemas | JF_DATA, JF_SEC | | Schedule inputs of the request |
+| Oracle table schemas | `JF_DATA`, `JF_SEC` | | Schedule inputs of the request |
 | Verification views | 22 | views | Schedule inputs of the request |
-| Verification view schema | JF_VERIFY_V | | Schedule inputs of the request |
+| Verification view schema | `JF_VERIFY_V` | | Schedule inputs of the request |
 | VPD policies | 7 | policies | Schedule inputs of the request |
 | Objects retained in Oracle Database | all tables, verification views, PL/SQL packages and VPD policies | | Schedule inputs of the request |
 | Java components | 6 | components | Schedule inputs of the request |
@@ -52,14 +52,14 @@ The benchmark records a migration from MUMPS to Rust and PostgreSQL. The schedul
 | First project lines | 11,170 | lines | Schedule inputs of the request |
 | First project code files | 12 | files | Schedule inputs of the request |
 | First project FormModules | 3 | modules | Schedule inputs of the request |
-| First project FormModule files | forms/xml/jf_case_fmb.xml, forms/xml/jf_assessment_fmb.xml, forms/xml/jf_police_report_fmb.xml | | Schedule inputs of the request |
+| First project FormModule files | `forms/xml/jf_case_fmb.xml`, `forms/xml/jf_assessment_fmb.xml`, `forms/xml/jf_police_report_fmb.xml` | | Schedule inputs of the request |
 | First project Forms2XML lines | 543 | lines | Schedule inputs of the request |
-| First project shared library file | forms/jf_common.pld | | Schedule inputs of the request |
+| First project shared library file | `forms/jf_common.pld` | | Schedule inputs of the request |
 | First project shared library lines | 656 | lines | Schedule inputs of the request |
-| First project report | JF_RPT_CROWN_PIPELINE | | Schedule inputs of the request |
-| First project report file | reports/xml/jf_rpt_crown_pipeline.xml | | Schedule inputs of the request |
+| First project report | `JF_RPT_CROWN_PIPELINE` | | Schedule inputs of the request |
+| First project report file | `reports/xml/jf_rpt_crown_pipeline.xml` | | Schedule inputs of the request |
 | First project report lines | 140 | lines | Schedule inputs of the request |
-| First project SQL files | sql/04_sec_pkg_and_vpd.sql, sql/06_enable_vpd.sql, sql/07_api_types_and_core.sql, sql/11_api_casework.sql, sql/12_api_handoff.sql, sql/13_trusted_handoff_security.sql, sql/14_api_handoff_trusted.sql | | Schedule inputs of the request |
+| First project SQL files | `sql/04_sec_pkg_and_vpd.sql`, `sql/06_enable_vpd.sql`, `sql/07_api_types_and_core.sql`, `sql/11_api_casework.sql`, `sql/12_api_handoff.sql`, `sql/13_trusted_handoff_security.sql`, `sql/14_api_handoff_trusted.sql` | | Schedule inputs of the request |
 | First project SQL counting rule | each file counted whole although some also hold objects outside the sample | | Schedule inputs of the request |
 | First project SQL lines | 9,831 | lines | Schedule inputs of the request |
 | First project closing milestone | M-05 | | Schedule inputs of the request |
@@ -153,8 +153,8 @@ The ledger rows for this approach follow. `start`, `finish` and `months` are ela
 | `phase` | `approach` | `start` | `finish` | `months` | `fixed_hours` | `slice_equivalents` | `hours_per_slice` | `translation_hours` | `person_hours` | `fte` | `milestones` |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Phase 1 | Without Blitzy | 0.0 | 2.0 | 2.0 | \~800 | | | | \~800 | | M-01 |
-| Phase 2 | Without Blitzy | 2.0 | 6.0 | 4.0 | \~1,200 | 0.127 | \~8,916 | \~1,131.7 | \~2,350 | | M-02 to M-05 |
-| Phase 3 | Without Blitzy | 5.0 | 10.0 | 5.0 | \~400 | 0.190 | \~8,916 | \~1,690.4 | \~2,100 | | M-06 to M-09 |
+| Phase 2 | Without Blitzy | 2.0 | 6.0 | 4.0 | \~1,200 | 0.127 | \~8,916 | 1,131.7 | \~2,350 | | M-02 to M-05 |
+| Phase 3 | Without Blitzy | 5.0 | 10.0 | 5.0 | \~400 | 0.190 | \~8,916 | 1,690.4 | \~2,100 | | M-06 to M-09 |
 | Phase 4 | Without Blitzy | 9.0 | 12.0 | 3.0 | \~1,200 | | | | \~1,200 | | M-10 |
 
 ## With Blitzy phase sizing and cycle arithmetic
@@ -192,8 +192,8 @@ The ledger rows for this approach follow, with the same empty cells.
 | `phase` | `approach` | `start` | `finish` | `months` | `fixed_hours` | `slice_equivalents` | `hours_per_slice` | `translation_hours` | `person_hours` | `fte` | `milestones` |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Phase 1 | With Blitzy | 0.0 | 0.1 | 0.1 | \~20 | | | | \~20 | | M-01 |
-| Phase 2 | With Blitzy | 0.1 | 0.4 | 0.4 | \~40 | 0.127 | \~190 | \~24.1 | \~60 | | M-02 to M-05 |
-| Phase 3 | With Blitzy | 0.4 | 0.9 | 0.4 | \~20 | 0.190 | \~190 | \~36.0 | \~60 | | M-06 to M-09 |
+| Phase 2 | With Blitzy | 0.1 | 0.4 | 0.4 | \~40 | 0.127 | \~190 | 24.1 | \~60 | | M-02 to M-05 |
+| Phase 3 | With Blitzy | 0.4 | 0.9 | 0.4 | \~20 | 0.190 | \~190 | 36.0 | \~60 | | M-06 to M-09 |
 | Phase 4 | With Blitzy | 0.9 | 1.1 | 0.2 | \~40 | | | | \~40 | | M-10 |
 
 ### Savings
@@ -227,10 +227,10 @@ Implementation plan, Implementation sequencing sets milestone order and gates. T
 | M-03 | Sample, first pass | 2 | 11 | 1 | Week 1.6 (Month 0.4) | Month 4.0 | Police reads and the Crown pipeline dataset match; record per routine |
 | M-04 | Shared runtime and sample write paths | 2 | 12 | 1 | Week 1.7 (Month 0.4) | Month 5.0 | Library services and five components in use; every sample command matches in table and audit evidence |
 | M-05 | Sample, remainder | 2 | 13 | 1 | Week 1.9 (Month 0.4) | Month 6.0 | First project complete: handoffs across clients, report output and all 223 sample units that a sample module uses match; before-and-after comparison |
-| M-06 | Casework wave | 3 | 23 | 2 | Week 3.3 (Month 0.8) | Month 7.0 | JF_REVIEW, JF_INTAKE and the queue aging report match; module acceptance record |
+| M-06 | Casework wave | 3 | 23 | 2 | Week 3.3 (Month 0.8) | Month 7.0 | `JF_REVIEW`, `JF_INTAKE` and the queue aging report match; module acceptance record |
 | M-07 | Court wave | 3 | 24 | 2 | Week 3.4 (Month 0.8) | Month 8.0 | Four forms, two reports and the scheduler component match; module acceptance record |
 | M-08 | Records wave | 3 | 25 | 2 | Week 3.6 (Month 0.8) | Month 9.0 | Three forms and two reports match; module acceptance record |
-| M-09 | Cross-cutting | 3 | 26 | 2 | Week 3.7 (Month 0.9) | Month 10.0 | JF_MENU, JF_HOME, JF_QUEUE and JF_ACCESS_ADMIN match; every interface class has a .NET or React provider for all 29 replaced modules; interface closure record |
+| M-09 | Cross-cutting | 3 | 26 | 2 | Week 3.7 (Month 0.9) | Month 10.0 | `JF_MENU`, `JF_HOME`, `JF_QUEUE` and `JF_ACCESS_ADMIN` match; every interface class has a .NET or React provider for all 29 replaced modules; interface closure record |
 | M-10 | Parity harness and cut-over tooling | 4 | 33 | 2 | Week 4.7 (Month 1.1) | Month 12 (Quarter 4) | Whole-estate comparison harness and cut-over verification tooling pass; no replacement needs Oracle Forms or Oracle Reports; verification record |
 
 The unrounded finish days establish order where rounded months tie. A milestone's step is the 17.5-day window that contains its With Blitzy finish day.
@@ -275,7 +275,7 @@ Technical governance combines the fixed hours of Phases 1 and 3: 800 + 400 witho
 
 Translation pools use the rounded phase total less fixed hours. Phase 2 uses 2,350 − 1,200 = 1,150 and 60 − 40 = 20. Phase 3 uses 2,100 − 400 = 1,700 and 60 − 20 = 40.
 
-The phase sizing ledger's `translation_hours` column shows the values before phase rounding, to one decimal. These are \~1,131.7 and \~1,690.4 without Blitzy, and \~24.1 and \~36.0 with Blitzy.
+The phase sizing ledger's `translation_hours` column shows the values before phase rounding, to one decimal. These are 1,131.7 and 1,690.4 without Blitzy, and 24.1 and 36.0 with Blitzy.
 
 Each fixed pool goes whole to one workstream. Divide each translation pool into units of 10 person-hours. Allocate whole units first, then assign remaining units in descending order of the fractional remainders. A sized row with zero units takes one from the largest allocation.
 
@@ -299,7 +299,7 @@ The first project uses 0.127 slices and one full pass. Reverse engineering runs 
 
 Phases 1 and 2 total 800 + 2,350 = \~3,150 person-hours without Blitzy and 20 + 60 = \~80 with Blitzy.
 
-The first project's own packages save (11,170 ÷ 88,000) × (8,916 − 190) = 1,107.6 person-hours, or \~1,100 after rounding. This uses unrounded translation inputs, not the difference between the rounded Phase 2 pools (1,150 − 20). The checks do not require those figures to match.
+The first project's own packages save (11,170 ÷ 88,000) × (8,916 − 190) = 1,107.6 person-hours, or \~1,100 after rounding. This uses unrounded translation inputs, not the difference between the rounded Phase 2 pools (1,150 − 20).
 
 | Engineering role | Pool | Person-hours |
 | --- | --- | ---: |
