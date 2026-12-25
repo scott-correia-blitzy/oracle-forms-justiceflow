@@ -1151,7 +1151,7 @@ inside a form,JF_REPORTS,FILL_CAT,JF_REPORTS,REPORT_TITLE,1,1,Y,forms/xml/jf_rep
 inside a form,JF_REPORTS,FILL_JOBS,JF_REPORTS,NICE,4,4,Y,forms/xml/jf_reports_fmb.xml,80
 inside a form,JF_REPORTS,FORM:APP_REFRESH,JF_REPORTS,REFRESH_ALL,1,1,Y,forms/xml/jf_reports_fmb.xml,87
 inside a form,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_REPORTS,LOAD_CAT,1,1,Y,forms/xml/jf_reports_fmb.xml,86
-inside a form,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_REPORTS,LOAD_JOBS,1,1,Y,forms/xml/jf_reports_fmb.xml,86
+inside a form,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_REPORTS,LOAD_JOBS,1,1,N,forms/xml/jf_reports_fmb.xml,86
 inside a form,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_REPORTS,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_reports_fmb.xml,86
 inside a form,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_REPORTS,STYLE_UI,1,1,Y,forms/xml/jf_reports_fmb.xml,86
 inside a form,JF_REPORTS,ITEM:CTL.BTN_CHECK.WHEN-BUTTON-PRESSED,JF_REPORTS,CHECK_OUTPUT,1,1,Y,forms/xml/jf_reports_fmb.xml,32
