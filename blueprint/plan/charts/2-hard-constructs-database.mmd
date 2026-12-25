@@ -1,0 +1,20 @@
+---
+title: "Database constructs the target must respect"
+config:
+  xyChart:
+    width: 700
+    height: 454
+    titleFontSize: 18
+    xAxis:
+      labelFontSize: 14
+    yAxis:
+      labelFontSize: 14
+      titleFontSize: 14
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#0072B2"
+---
+xychart horizontal
+  x-axis ["ROLLBACK TO (73)", "WHEN OTHERS (73)", "Savepoints (69)", "Row locks (58)", "SET_CONTEXT (13)", "Policies (7)", "Units with restricted callers (4)", "Application contexts (2)", "Autonomous transactions (2)", "Shared array types (2)", "Pipelined functions (1)"]
+  y-axis "Constructs in force" 0 --> 80
+  bar [73, 73, 69, 58, 13, 7, 4, 2, 2, 2, 1]
