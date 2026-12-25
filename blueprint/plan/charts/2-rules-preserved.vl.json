@@ -27,7 +27,7 @@
       {"rule_family": "Row visibility", "status": "Preserved", "rules": 41, "order": 1},
       {"rule_family": "Tiers and grants", "status": "Preserved", "rules": 13, "order": 1},
       {"rule_family": "Police reporting", "status": "Preserved", "rules": 28, "order": 1},
-      {"rule_family": "Agency handoff", "status": "Preserved", "rules": 45, "order": 1},
+      {"rule_family": "Agency handoff", "status": "Preserved", "rules": 41, "order": 1},
       {"rule_family": "Assessment and decision", "status": "Preserved", "rules": 30, "order": 1},
       {"rule_family": "Prosecution and closure", "status": "Preserved", "rules": 8, "order": 1},
       {"rule_family": "Versions and transactions", "status": "Preserved", "rules": 13, "order": 1},
