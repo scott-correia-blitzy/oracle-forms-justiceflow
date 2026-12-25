@@ -1,0 +1,31 @@
+---
+title: "Call interfaces of the sample"
+config:
+  layout: elk
+  flowchart:
+    curve: linear
+    wrappingWidth: 340
+    padding: 8
+    nodeSpacing: 32
+    rankSpacing: 70
+---
+flowchart LR
+  T1["Triggers of<br/>JF_CASE"]:::sample -->|"16<br/>pairs"| F1["JF_CASE"]:::sample
+  T2["Triggers of<br/>JF_ASSESSMENT"]:::sample -->|"25<br/>pairs"| F2["JF_ASSESSMENT"]:::sample
+  T3["Triggers of<br/>JF_POLICE_REPORT"]:::sample -->|"23<br/>pairs"| F3["JF_POLICE_REPORT"]:::sample
+  R["JF_RPT_CROWN_<br/>PIPELINE"]:::sample
+  F1 -->|"48"| L["jf_common"]:::sample
+  F1 -->|"1"| P["JF_PROCESS_API"]:::rest
+  F1 -->|"4"| Q["JF_QUEUE_API"]:::rest
+  F2 -->|"104"| L
+  F2 -->|"2"| Q
+  F2 -->|"12"| K["JF_CROWN_API"]:::rest
+  F2 -->|"4"| C["JF_CASEWORK_API"]:::rest
+  F3 -->|"94"| L
+  F3 -->|"1"| P
+  F3 -->|"7"| C
+  F3 -->|"9"| O["JF_POLICE_API"]:::rest
+  R --->|"1"| E["JF_REPORT_API"]:::rest
+  L -->|"2"| S["JF_SESSION_API"]:::rest
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

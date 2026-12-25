@@ -1,0 +1,32 @@
+---
+title: "Interfaces outside the sample by class"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 18
+    rankSpacing: 120
+---
+flowchart LR
+  M["Menu"]:::target
+  F["12 other forms"]:::target
+  R["5 other reports"]:::target
+  P["Review, registry and<br/>hearing packages"]:::rest
+  T["Tables with a<br/>row filter"]:::rest
+  L["jf_common"]:::sample
+  U["Program units of<br/>the same form"]:::target
+  A["JF_API packages"]:::rest
+  J["5 Java components"]:::target
+  Q["JF_REPORT_API"]:::rest
+  H["JF_HANDOFF_INTERNAL"]:::rest
+  V["Predicate functions<br/>of JF_VPD"]:::rest
+  M -->|"17 library calls"| L
+  F -->|"748 library calls"| L
+  F -->|"251 triggers,<br/>186 program units"| U
+  F -->|"89 package calls"| A
+  F -->|"28 hosted instances,<br/>14 event triggers"| J
+  R -->|"5 dataset calls"| Q
+  P -->|"8 handoff calls"| H
+  T -->|"4 policies"| V
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

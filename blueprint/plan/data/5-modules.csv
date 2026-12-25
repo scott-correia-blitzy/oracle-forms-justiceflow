@@ -1,0 +1,53 @@
+module,kind,domain,assigned_phase,phase_order,depends_on,disposition,files,lines,size_measure,size_class,in_sample
+sql/04_sec_pkg_and_vpd.sql,script,Casework & Charge Assessment,"Sample, remainder",1,,retained,1,754,764,M,Y
+sql/06_enable_vpd.sql,script,Casework & Charge Assessment,"Sample, remainder",2,sql/04_sec_pkg_and_vpd.sql,retained,1,66,66,S,Y
+sql/13_trusted_handoff_security.sql,script,Casework & Charge Assessment,"Sample, remainder",3,sql/04_sec_pkg_and_vpd.sql,retained,1,275,285,S,Y
+sql/14_api_handoff_trusted.sql,script,Casework & Charge Assessment,"Sample, remainder",4,sql/04_sec_pkg_and_vpd.sql; sql/13_trusted_handoff_security.sql,retained,1,2434,2464,XL,Y
+sql/07_api_types_and_core.sql,script,Casework & Charge Assessment,"Sample, remainder",5,sql/04_sec_pkg_and_vpd.sql; sql/14_api_handoff_trusted.sql,retained,1,3477,3497,XL,Y
+sql/12_api_handoff.sql,script,Casework & Charge Assessment,"Sample, remainder",6,sql/04_sec_pkg_and_vpd.sql,retained,1,1553,1563,L,Y
+sql/11_api_casework.sql,script,Casework & Charge Assessment,"Sample, remainder",7,sql/04_sec_pkg_and_vpd.sql,retained,1,1272,1282,L,Y
+JfActivityTimeline,component,Casework & Charge Assessment,"Sample, remainder",8,,replaced,4,793,793,M,N
+JfSideNav,component,"Shared Platform, Navigation & Access Administration","Sample, remainder",9,,replaced,3,726,726,M,N
+jf_common,library,Casework & Charge Assessment,"Sample, remainder",10,sql/18_end_session.sql,replaced,1,656,956,L,Y
+JfMetricCards,component,"Shared Platform, Navigation & Access Administration","Sample, remainder",11,,replaced,4,511,511,M,N
+JfProcessBar,component,"Shared Platform, Navigation & Access Administration","Sample, remainder",12,,replaced,3,429,429,M,N
+JfAppHeader,component,"Shared Platform, Navigation & Access Administration","Sample, remainder",13,,replaced,3,325,325,M,N
+JF_POLICE_REPORT,form,Casework & Charge Assessment,"Sample, remainder",14,JF_MENU; JfAppHeader; JfProcessBar; JfSideNav; jf_common; sql/11_api_casework.sql; sql/14_api_handoff_trusted.sql; sql/22_process_bar_api.sql,replaced,1,218,898,L,Y
+JF_ASSESSMENT,form,Casework & Charge Assessment,"Sample, remainder",15,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/07_api_types_and_core.sql; sql/11_api_casework.sql,replaced,1,196,826,L,Y
+JF_RPT_CROWN_PIPELINE,report,Casework & Charge Assessment,"Sample, remainder",16,sql/20_report_datasets.sql,replaced,1,140,150,S,Y
+JF_CASE,form,Casework & Charge Assessment,"Sample, remainder",17,JF_MENU; JfActivityTimeline; JfAppHeader; JfMetricCards; JfProcessBar; JfSideNav; jf_common; sql/07_api_types_and_core.sql; sql/22_process_bar_api.sql,replaced,1,129,459,M,Y
+JF_RPT_QUEUE_AGING,report,Casework & Charge Assessment,Domain wave 1,1,sql/20_report_datasets.sql,replaced,1,140,150,S,N
+JF_REVIEW,form,Casework & Charge Assessment,Domain wave 1,2,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/11_api_casework.sql; sql/14_api_handoff_trusted.sql,replaced,1,136,546,M,N
+JF_INTAKE,form,Casework & Charge Assessment,Domain wave 1,3,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/07_api_types_and_core.sql; sql/11_api_casework.sql,replaced,1,123,483,M,N
+sql/08_api_court_and_ops.sql,script,Court Operations & Scheduling,Domain wave 2,1,sql/04_sec_pkg_and_vpd.sql; sql/14_api_handoff_trusted.sql,retained,1,2521,2541,XL,N
+sql/10_api_workspace.sql,script,Court Operations & Scheduling,Domain wave 2,2,,retained,1,1766,1766,L,N
+sql/19_fix_document_digest_chunk.sql,script,Court Operations & Scheduling,Domain wave 2,3,sql/04_sec_pkg_and_vpd.sql,retained,1,235,245,S,N
+sql/16_api_gaps.sql,script,Court Operations & Scheduling,Domain wave 2,4,sql/04_sec_pkg_and_vpd.sql; sql/19_fix_document_digest_chunk.sql,retained,1,1758,1778,L,N
+JfSchedulerCalendar,component,Court Operations & Scheduling,Domain wave 2,5,,replaced,6,1752,1752,L,N
+JF_HEARING,form,Court Operations & Scheduling,Domain wave 2,6,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/08_api_court_and_ops.sql; sql/16_api_gaps.sql,replaced,1,204,754,M,N
+JF_REGISTRY,form,Court Operations & Scheduling,Domain wave 2,7,JF_MENU; JfAppHeader; JfProcessBar; JfSideNav; jf_common; sql/14_api_handoff_trusted.sql; sql/16_api_gaps.sql; sql/22_process_bar_api.sql,replaced,1,187,727,M,N
+JF_DOCUMENTS,form,Court Operations & Scheduling,Domain wave 2,8,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/16_api_gaps.sql; sql/19_fix_document_digest_chunk.sql,replaced,1,183,683,M,N
+JF_CALENDAR,form,Court Operations & Scheduling,Domain wave 2,9,JF_MENU; JfAppHeader; JfSchedulerCalendar; JfSideNav; jf_common; sql/08_api_court_and_ops.sql; sql/16_api_gaps.sql,replaced,1,179,759,M,N
+JF_RPT_DAILY_DOCKET,report,Court Operations & Scheduling,Domain wave 2,10,sql/20_report_datasets.sql,replaced,1,140,150,S,N
+JF_RPT_ROOM_UTILIZATION,report,Court Operations & Scheduling,Domain wave 2,11,sql/20_report_datasets.sql,replaced,1,140,150,S,N
+sql/20_report_datasets.sql,script,"Records, Audit & Reporting",Domain wave 3,1,sql/04_sec_pkg_and_vpd.sql,retained,1,650,660,M,N
+JF_RECORDS,form,"Records, Audit & Reporting",Domain wave 3,2,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/08_api_court_and_ops.sql; sql/16_api_gaps.sql,replaced,1,186,746,M,N
+JF_RPT_CASE_AUDIT_HISTORY,report,"Records, Audit & Reporting",Domain wave 3,3,sql/20_report_datasets.sql,replaced,1,140,150,S,N
+JF_RPT_RECORDS_RETENTION,report,"Records, Audit & Reporting",Domain wave 3,4,sql/20_report_datasets.sql,replaced,1,140,150,S,N
+JF_REPORTS,form,"Records, Audit & Reporting",Domain wave 3,5,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/16_api_gaps.sql; sql/20_report_datasets.sql,replaced,1,112,442,M,N
+JF_AUDIT,form,"Records, Audit & Reporting",Domain wave 3,6,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/16_api_gaps.sql,replaced,1,95,335,M,N
+sql/03_data_tables.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,1,,retained,1,823,823,L,N
+sql/05_smoke_seed.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,2,,retained,1,399,399,M,N
+sql/15_verify_schema.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,3,,retained,1,313,313,M,N
+sql/02_sec_tables.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,4,,retained,1,297,297,S,N
+sql/22_process_bar_api.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,5,sql/04_sec_pkg_and_vpd.sql,retained,1,240,250,S,N
+sql/00_uninstall.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,6,,retained,1,140,140,S,N
+sql/09_api_grants.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,7,,retained,1,107,107,S,N
+sql/18_end_session.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,8,sql/04_sec_pkg_and_vpd.sql,retained,1,107,117,S,N
+sql/01_accounts_and_roles.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,9,,retained,1,101,101,S,N
+sql/17_nav_targets.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,10,,retained,1,75,75,S,N
+sql/21_demo_reference_data.sql,script,"Shared Platform, Navigation & Access Administration",Cross-cutting,11,,retained,1,40,40,S,N
+JF_MENU,menu,"Shared Platform, Navigation & Access Administration",Cross-cutting,12,jf_common,replaced,1,39,39,S,N
+JF_ACCESS_ADMIN,form,"Shared Platform, Navigation & Access Administration",Cross-cutting,13,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/12_api_handoff.sql; sql/16_api_gaps.sql,replaced,1,266,976,L,N
+JF_QUEUE,form,"Shared Platform, Navigation & Access Administration",Cross-cutting,14,JF_MENU; JfAppHeader; JfSideNav; jf_common; sql/07_api_types_and_core.sql,replaced,1,87,287,S,N
+JF_HOME,form,"Shared Platform, Navigation & Access Administration",Cross-cutting,15,JF_MENU; JfAppHeader; JfMetricCards; JfSideNav; jf_common; sql/07_api_types_and_core.sql,replaced,1,79,279,S,N

@@ -1,0 +1,153 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Modules by domain and assigned phase",
+    "fontSize": 18,
+    "fontWeight": "normal",
+    "color": "#000000",
+    "anchor": "middle",
+    "frame": "bounds",
+    "offset": 12
+  },
+  "description": "Modules by domain and assigned phase",
+  "background": "white",
+  "usermeta": {
+    "category": "domain",
+    "series": "series",
+    "value": "modules",
+    "role": {
+      "Sample, remainder": "sample",
+      "Domain wave": "target",
+      "Cross-cutting": "rest"
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "domain": "Casework & Charge Assessment",
+        "phase": "Sample, remainder",
+        "series": "Sample, remainder",
+        "modules": 13,
+        "order": 1
+      },
+      {
+        "domain": "Casework & Charge Assessment",
+        "phase": "Domain wave 1",
+        "series": "Domain wave",
+        "modules": 3,
+        "order": 2
+      },
+      {
+        "domain": "Court Operations & Scheduling",
+        "phase": "Domain wave 2",
+        "series": "Domain wave",
+        "modules": 11,
+        "order": 2
+      },
+      {
+        "domain": "Records, Audit & Reporting",
+        "phase": "Domain wave 3",
+        "series": "Domain wave",
+        "modules": 6,
+        "order": 2
+      },
+      {
+        "domain": "Shared Platform, Navigation & Access Administration",
+        "phase": "Sample, remainder",
+        "series": "Sample, remainder",
+        "modules": 4,
+        "order": 1
+      },
+      {
+        "domain": "Shared Platform, Navigation & Access Administration",
+        "phase": "Cross-cutting",
+        "series": "Cross-cutting",
+        "modules": 15,
+        "order": 3
+      }
+    ]
+  },
+  "width": 390,
+  "height": { "step": 40 },
+  "layer": [
+    {
+      "mark": { "type": "bar", "stroke": "#000000", "strokeWidth": 1 },
+      "encoding": {
+        "y": {
+          "field": "domain",
+          "type": "nominal",
+          "sort": [
+            "Casework & Charge Assessment",
+            "Court Operations & Scheduling",
+            "Records, Audit & Reporting",
+            "Shared Platform, Navigation & Access Administration"
+          ],
+          "title": null
+        },
+        "x": {
+          "field": "modules",
+          "type": "quantitative",
+          "title": "Modules",
+          "stack": "zero"
+        },
+        "order": { "field": "order", "type": "ordinal" },
+        "color": {
+          "field": "series",
+          "type": "nominal",
+          "title": "Assigned phase",
+          "scale": {
+            "domain": ["Sample, remainder", "Domain wave", "Cross-cutting"],
+            "range": ["#E69F00", "#0072B2", "#BFBFBF"]
+          }
+        }
+      }
+    },
+    {
+      "mark": { "type": "text", "fontWeight": "bold", "fontSize": 14 },
+      "encoding": {
+        "y": {
+          "field": "domain",
+          "type": "nominal",
+          "sort": [
+            "Casework & Charge Assessment",
+            "Court Operations & Scheduling",
+            "Records, Audit & Reporting",
+            "Shared Platform, Navigation & Access Administration"
+          ],
+          "title": null
+        },
+        "x": {
+          "field": "modules",
+          "type": "quantitative",
+          "title": "Modules",
+          "stack": "zero",
+          "bandPosition": 0.5
+        },
+        "order": { "field": "order", "type": "ordinal" },
+        "detail": { "field": "series" },
+        "text": { "field": "modules" }
+      }
+    }
+  ],
+  "config": {
+    "font": "Liberation Sans, Arial, sans-serif",
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 14,
+      "labelColor": "#000000",
+      "titleColor": "#000000",
+      "labelLimit": 370,
+      "gridColor": "#E5E5E5"
+    },
+    "legend": {
+      "labelFontSize": 14,
+      "titleFontSize": 14,
+      "labelColor": "#000000",
+      "titleColor": "#000000",
+      "orient": "top",
+      "labelLimit": 400
+    },
+    "text": { "fontSize": 14, "color": "#000000" },
+    "view": { "stroke": null }
+  }
+}
