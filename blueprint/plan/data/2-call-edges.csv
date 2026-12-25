@@ -1,0 +1,1574 @@
+edge_kind,caller_module,caller_unit,callee_module,callee_unit,call_sites,reference_sites,usable,source_file,source_lines
+package call,JF_ACCESS_ADMIN,APPROVE_REQUEST,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.APPROVE_ROLE_CHANGE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,238
+package call,JF_ACCESS_ADMIN,FILL_GRANTS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_CASE_GRANTS_PAGE,2,2,Y,forms/xml/jf_access_admin_fmb.xml,233
+package call,JF_ACCESS_ADMIN,FILL_MEMS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_MEMBERSHIPS_PAGE,2,2,Y,forms/xml/jf_access_admin_fmb.xml,235
+package call,JF_ACCESS_ADMIN,FILL_REQS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_ACCESS_REQUESTS_PAGE,2,2,Y,forms/xml/jf_access_admin_fmb.xml,231
+package call,JF_ACCESS_ADMIN,GRANT_ACCESS,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.GRANT_CASE_ACCESS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,239
+package call,JF_ACCESS_ADMIN,LOAD_PEOPLE,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_PRINCIPALS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,230
+package call,JF_ACCESS_ADMIN,REQUEST_ROLE,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.REQUEST_ROLE_CHANGE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,237
+package call,JF_ACCESS_ADMIN,REVOKE_GRANT,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.REVOKE_CASE_ACCESS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,240
+package call,JF_ACCESS_ADMIN,REVOKE_MEMBER,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.REVOKE_MEMBERSHIP,1,1,Y,forms/xml/jf_access_admin_fmb.xml,241
+package call,JF_ASSESSMENT,DO_ALT,sql/07_api_types_and_core.sql,JF_CROWN_API.RECORD_ALTERNATIVE_TASK,1,1,Y,forms/xml/jf_assessment_fmb.xml,151
+package call,JF_ASSESSMENT,DO_CLOSE_PROS,sql/07_api_types_and_core.sql,JF_CROWN_API.CLOSE_PROSECUTION,1,1,Y,forms/xml/jf_assessment_fmb.xml,150
+package call,JF_ASSESSMENT,DO_CLOSE_REQ,sql/07_api_types_and_core.sql,JF_CROWN_API.REVIEW_AND_CLOSE_INFO_REQUEST,1,1,Y,forms/xml/jf_assessment_fmb.xml,146
+package call,JF_ASSESSMENT,DO_DECIDE,sql/07_api_types_and_core.sql,JF_CROWN_API.PROPOSE_ALLEGATION_DECISION,1,1,Y,forms/xml/jf_assessment_fmb.xml,145
+package call,JF_ASSESSMENT,DO_FINALIZE,sql/07_api_types_and_core.sql,JF_CROWN_API.FINALIZE_IF_NO_REVIEW_REQUIRED,1,1,Y,forms/xml/jf_assessment_fmb.xml,144
+package call,JF_ASSESSMENT,DO_PROSECUTION,sql/07_api_types_and_core.sql,JF_CROWN_API.BEGIN_PROSECUTION,1,1,Y,forms/xml/jf_assessment_fmb.xml,147
+package call,JF_ASSESSMENT,DO_PROS_WORK,sql/07_api_types_and_core.sql,JF_CROWN_API.START_PROSECUTION_WORK,1,1,Y,forms/xml/jf_assessment_fmb.xml,148
+package call,JF_ASSESSMENT,DO_REASSESS,sql/07_api_types_and_core.sql,JF_CROWN_API.INITIATE_REASSESSMENT,1,1,Y,forms/xml/jf_assessment_fmb.xml,149
+package call,JF_ASSESSMENT,DO_SAVE_NOTES,sql/07_api_types_and_core.sql,JF_CROWN_API.SAVE_ASSESSMENT_VERSION,1,1,Y,forms/xml/jf_assessment_fmb.xml,142
+package call,JF_ASSESSMENT,DO_START,sql/07_api_types_and_core.sql,JF_CROWN_API.START_ASSESSMENT,1,1,Y,forms/xml/jf_assessment_fmb.xml,141
+package call,JF_ASSESSMENT,DO_SUBMIT,sql/07_api_types_and_core.sql,JF_CROWN_API.SUBMIT_FOR_REVIEW,1,1,Y,forms/xml/jf_assessment_fmb.xml,143
+package call,JF_ASSESSMENT,LOAD_ALLEG,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_CASE_ALLEGATIONS,1,1,Y,forms/xml/jf_assessment_fmb.xml,136
+package call,JF_ASSESSMENT,LOAD_CASES,sql/07_api_types_and_core.sql,JF_QUEUE_API.LIST_MY_CASES_PAGE,2,2,Y,forms/xml/jf_assessment_fmb.xml,139
+package call,JF_ASSESSMENT,LOAD_REASONS,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_REASON_CODES,1,1,Y,forms/xml/jf_assessment_fmb.xml,140
+package call,JF_ASSESSMENT,LOAD_REQS,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_CASE_INFO_REQUESTS,1,1,Y,forms/xml/jf_assessment_fmb.xml,137
+package call,JF_ASSESSMENT,SHOW_CASE_DETAIL,sql/07_api_types_and_core.sql,JF_CROWN_API.GET_ASSESSMENT_VIEW,1,1,Y,forms/xml/jf_assessment_fmb.xml,138
+package call,JF_ASSESSMENT,SHOW_CASE_DETAIL,sql/11_api_casework.sql,JF_CASEWORK_API.GET_CASE_OVERVIEW,1,1,Y,forms/xml/jf_assessment_fmb.xml,138
+package call,JF_AUDIT,FILL_EVENTS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_AUDIT_EVENTS_PAGE,2,2,Y,forms/xml/jf_audit_fmb.xml,67
+package call,JF_CALENDAR,DO_BOOK,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.RESERVE_SLOT,1,1,Y,forms/xml/jf_calendar_fmb.xml,149
+package call,JF_CALENDAR,DO_CANCEL,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.CANCEL_BOOKING,1,1,Y,forms/xml/jf_calendar_fmb.xml,151
+package call,JF_CALENDAR,DO_MOVE,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.RESCHEDULE_SLOT,1,1,Y,forms/xml/jf_calendar_fmb.xml,150
+package call,JF_CALENDAR,LOAD_DOCKET,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_HEARING_DOCKET,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+package call,JF_CALENDAR,LOAD_OPEN,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_OPEN_SLOTS,1,1,Y,forms/xml/jf_calendar_fmb.xml,138
+package call,JF_CALENDAR,LOAD_ROOMS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_LOCATION_ROOMS,1,1,Y,forms/xml/jf_calendar_fmb.xml,143
+package call,JF_CALENDAR,LOAD_UNSCH,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_UNSCHEDULED_HEARINGS,2,2,Y,forms/xml/jf_calendar_fmb.xml,145
+package call,JF_CASE,ITEM:CTL.BAR.WHEN-CUSTOM-ITEM-EVENT,sql/07_api_types_and_core.sql,JF_QUEUE_API.HANDLE_UI_ACTION,1,1,Y,forms/xml/jf_case_fmb.xml,19
+package call,JF_CASE,ITEM:CTL.TIMELINE.WHEN-CUSTOM-ITEM-EVENT,sql/07_api_types_and_core.sql,JF_QUEUE_API.HANDLE_UI_ACTION,1,1,Y,forms/xml/jf_case_fmb.xml,47
+package call,JF_CASE,LOAD_MY_CASES,sql/07_api_types_and_core.sql,JF_QUEUE_API.LIST_MY_CASES_PAGE,1,1,Y,forms/xml/jf_case_fmb.xml,85
+package call,JF_CASE,LOAD_WORKSPACE,sql/07_api_types_and_core.sql,JF_QUEUE_API.GET_CASE_WORKSPACE,1,1,Y,forms/xml/jf_case_fmb.xml,84
+package call,JF_CASE,LOAD_WORKSPACE,sql/22_process_bar_api.sql,JF_PROCESS_API.GET_PROCESS_BAR_BY_CORR,1,1,Y,forms/xml/jf_case_fmb.xml,84
+package call,JF_DOCUMENTS,ADD_DOCUMENT,sql/16_api_gaps.sql,JF_WORKSPACE_API.CREATE_DOCUMENT,1,1,Y,forms/xml/jf_documents_fmb.xml,154
+package call,JF_DOCUMENTS,CHECK_CONTENT,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.DOWNLOAD_DOCUMENT,1,1,Y,forms/xml/jf_documents_fmb.xml,151
+package call,JF_DOCUMENTS,CHECK_CONTENT,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.GET_DOCUMENT_META,1,1,Y,forms/xml/jf_documents_fmb.xml,151
+package call,JF_DOCUMENTS,FILL_DOCS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_DOCUMENTS_PAGE,2,2,Y,forms/xml/jf_documents_fmb.xml,147
+package call,JF_DOCUMENTS,FILL_VERS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_DOCUMENT_VERSIONS,1,1,Y,forms/xml/jf_documents_fmb.xml,149
+package call,JF_DOCUMENTS,RELEASE_VERSION,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.RELEASE_DOCUMENT_VERSION,1,1,Y,forms/xml/jf_documents_fmb.xml,152
+package call,JF_HEARING,DO_ADJOURN,sql/08_api_court_and_ops.sql,JF_HEARING_API.ADJOURN_HEARING,1,1,Y,forms/xml/jf_hearing_fmb.xml,159
+package call,JF_HEARING,DO_CLOSE,sql/08_api_court_and_ops.sql,JF_HEARING_API.CLOSE_COURT_FILE,1,1,Y,forms/xml/jf_hearing_fmb.xml,161
+package call,JF_HEARING,DO_DISPOSITION,sql/08_api_court_and_ops.sql,JF_HEARING_API.RECORD_CHARGE_DISPOSITION,1,1,Y,forms/xml/jf_hearing_fmb.xml,160
+package call,JF_HEARING,DO_OUTCOME,sql/08_api_court_and_ops.sql,JF_HEARING_API.RECORD_HEARING_OUTCOME,1,1,Y,forms/xml/jf_hearing_fmb.xml,158
+package call,JF_HEARING,FIND_FILE,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_COURT_FILES_PAGE,1,1,Y,forms/xml/jf_hearing_fmb.xml,152
+package call,JF_HEARING,LOAD_CHARGES,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_COURT_FILE_CHARGES,1,1,Y,forms/xml/jf_hearing_fmb.xml,151
+package call,JF_HEARING,LOAD_HISTORY,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_HEARING_HISTORY,1,1,Y,forms/xml/jf_hearing_fmb.xml,150
+package call,JF_HEARING,LOAD_LIST,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_HEARING_DOCKET,1,1,Y,forms/xml/jf_hearing_fmb.xml,155
+package call,JF_HEARING,LOAD_LIST,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_UNSCHEDULED_HEARINGS,1,1,Y,forms/xml/jf_hearing_fmb.xml,155
+package call,JF_HEARING,SHOW_HEARING,sql/16_api_gaps.sql,JF_WORKSPACE_API.GET_HEARING_DETAIL,1,1,Y,forms/xml/jf_hearing_fmb.xml,153
+package call,JF_HOME,LOAD_DASHBOARD,sql/07_api_types_and_core.sql,JF_QUEUE_API.GET_DASHBOARD_METRICS,1,1,Y,forms/xml/jf_home_fmb.xml,52
+package call,JF_HOME,LOAD_DASHBOARD,sql/07_api_types_and_core.sql,JF_QUEUE_API.LIST_WORK_QUEUE_PAGE,1,1,Y,forms/xml/jf_home_fmb.xml,52
+package call,JF_INTAKE,DO_RETURN,sql/07_api_types_and_core.sql,JF_CROWN_API.RETURN_FOR_CORRECTION,1,1,Y,forms/xml/jf_intake_fmb.xml,95
+package call,JF_INTAKE,DO_ROUTE,sql/07_api_types_and_core.sql,JF_CROWN_API.ACCEPT_AND_ROUTE,1,1,Y,forms/xml/jf_intake_fmb.xml,96
+package call,JF_INTAKE,DO_TRIAGE,sql/07_api_types_and_core.sql,JF_CROWN_API.BEGIN_TRIAGE,1,1,Y,forms/xml/jf_intake_fmb.xml,94
+package call,JF_INTAKE,LOAD_ALLEG,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_CASE_ALLEGATIONS,1,1,Y,forms/xml/jf_intake_fmb.xml,90
+package call,JF_INTAKE,LOAD_COUNSEL,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_COUNSEL_CHOICES,1,1,Y,forms/xml/jf_intake_fmb.xml,93
+package call,JF_INTAKE,LOAD_INTAKE,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_INTAKE_PAGE,2,2,Y,forms/xml/jf_intake_fmb.xml,92
+package call,JF_INTAKE,SHOW_INT_DETAIL,sql/11_api_casework.sql,JF_CASEWORK_API.GET_CASE_OVERVIEW,1,1,Y,forms/xml/jf_intake_fmb.xml,91
+package call,JF_POLICE_REPORT,DO_ADD_ALLEG,sql/14_api_handoff_trusted.sql,JF_POLICE_API.ADD_REPORT_ALLEGATION,1,1,Y,forms/xml/jf_police_report_fmb.xml,163
+package call,JF_POLICE_REPORT,DO_CERTIFY,sql/14_api_handoff_trusted.sql,JF_POLICE_API.CERTIFY_SUBMIT,1,1,Y,forms/xml/jf_police_report_fmb.xml,161
+package call,JF_POLICE_REPORT,DO_RESPOND,sql/14_api_handoff_trusted.sql,JF_POLICE_API.RESPOND_INFO_REQUEST,1,1,Y,forms/xml/jf_police_report_fmb.xml,164
+package call,JF_POLICE_REPORT,DO_RETURN,sql/14_api_handoff_trusted.sql,JF_POLICE_API.RETURN_DRAFT,1,1,Y,forms/xml/jf_police_report_fmb.xml,162
+package call,JF_POLICE_REPORT,DO_SAVE_DRAFT,sql/14_api_handoff_trusted.sql,JF_POLICE_API.CREATE_RCC_DRAFT,1,1,Y,forms/xml/jf_police_report_fmb.xml,159
+package call,JF_POLICE_REPORT,DO_SAVE_DRAFT,sql/14_api_handoff_trusted.sql,JF_POLICE_API.REVISE_RCC_DRAFT,1,1,Y,forms/xml/jf_police_report_fmb.xml,159
+package call,JF_POLICE_REPORT,DO_START,sql/14_api_handoff_trusted.sql,JF_POLICE_API.CREATE_RCC_DRAFT,1,1,Y,forms/xml/jf_police_report_fmb.xml,166
+package call,JF_POLICE_REPORT,DO_START,sql/14_api_handoff_trusted.sql,JF_POLICE_API.START_INVESTIGATION,1,1,Y,forms/xml/jf_police_report_fmb.xml,166
+package call,JF_POLICE_REPORT,DO_UNIT_REVIEW,sql/14_api_handoff_trusted.sql,JF_POLICE_API.SUBMIT_UNIT_REVIEW,1,1,Y,forms/xml/jf_police_report_fmb.xml,160
+package call,JF_POLICE_REPORT,LOAD_ALLEG,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_REPORT_ALLEGATIONS,1,1,Y,forms/xml/jf_police_report_fmb.xml,151
+package call,JF_POLICE_REPORT,LOAD_INV,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_MY_INVESTIGATIONS_PAGE,2,2,Y,forms/xml/jf_police_report_fmb.xml,155
+package call,JF_POLICE_REPORT,LOAD_IRQ,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_OPEN_INFO_REQUESTS,1,1,Y,forms/xml/jf_police_report_fmb.xml,157
+package call,JF_POLICE_REPORT,LOAD_PARTIES,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_PARTY_CHOICES,1,1,Y,forms/xml/jf_police_report_fmb.xml,158
+package call,JF_POLICE_REPORT,SET_BAR,sql/22_process_bar_api.sql,JF_PROCESS_API.GET_PROCESS_BAR,1,1,Y,forms/xml/jf_police_report_fmb.xml,152
+package call,JF_POLICE_REPORT,SHOW_INV_DETAIL,sql/11_api_casework.sql,JF_CASEWORK_API.GET_RCC_OVERVIEW,1,1,Y,forms/xml/jf_police_report_fmb.xml,153
+package call,JF_POLICE_REPORT,SHOW_IRQ_DETAIL,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_RELEASED_NOTICES,1,1,Y,forms/xml/jf_police_report_fmb.xml,156
+package call,JF_QUEUE,LOAD_PAGE,sql/07_api_types_and_core.sql,JF_QUEUE_API.LIST_WORK_QUEUE_PAGE,2,2,Y,forms/xml/jf_queue_fmb.xml,60
+package call,JF_RECORDS,APPROVE_DRY_RUN,sql/08_api_court_and_ops.sql,JF_RECORDS_API.APPROVE_RETENTION_DRY_RUN,1,1,Y,forms/xml/jf_records_fmb.xml,161
+package call,JF_RECORDS,APPROVE_RELEASE,sql/08_api_court_and_ops.sql,JF_RECORDS_API.APPROVE_HOLD_RELEASE,1,1,Y,forms/xml/jf_records_fmb.xml,158
+package call,JF_RECORDS,FILL_HOLDS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_HOLDS_PAGE,2,2,Y,forms/xml/jf_records_fmb.xml,152
+package call,JF_RECORDS,FILL_RETS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_RETENTION_REVIEWS_PAGE,2,2,Y,forms/xml/jf_records_fmb.xml,154
+package call,JF_RECORDS,PLACE_HOLD,sql/08_api_court_and_ops.sql,JF_RECORDS_API.PLACE_HOLD,1,1,Y,forms/xml/jf_records_fmb.xml,156
+package call,JF_RECORDS,REJECT_RELEASE,sql/08_api_court_and_ops.sql,JF_RECORDS_API.REJECT_HOLD_RELEASE,1,1,Y,forms/xml/jf_records_fmb.xml,159
+package call,JF_RECORDS,REQUEST_RELEASE,sql/08_api_court_and_ops.sql,JF_RECORDS_API.REQUEST_HOLD_RELEASE,1,1,Y,forms/xml/jf_records_fmb.xml,157
+package call,JF_RECORDS,START_REVIEW,sql/08_api_court_and_ops.sql,JF_RECORDS_API.INITIATE_RETENTION_REVIEW,1,1,Y,forms/xml/jf_records_fmb.xml,160
+package call,JF_REGISTRY,DO_ACK,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.ACKNOWLEDGE_REFERRAL,1,1,Y,forms/xml/jf_registry_fmb.xml,131
+package call,JF_REGISTRY,DO_CLARIFY,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.REQUEST_CLARIFICATION,1,1,Y,forms/xml/jf_registry_fmb.xml,132
+package call,JF_REGISTRY,DO_REGISTER,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.REGISTER_COURT_FILE,1,1,Y,forms/xml/jf_registry_fmb.xml,133
+package call,JF_REGISTRY,DO_REQUEST_HEARING,sql/16_api_gaps.sql,JF_WORKSPACE_API.REQUEST_HEARING,1,1,Y,forms/xml/jf_registry_fmb.xml,139
+package call,JF_REGISTRY,LOAD_COUNTS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_COURT_FILE_CHARGES,1,1,Y,forms/xml/jf_registry_fmb.xml,134
+package call,JF_REGISTRY,LOAD_FILES,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_COURT_FILES_PAGE,2,2,Y,forms/xml/jf_registry_fmb.xml,137
+package call,JF_REGISTRY,LOAD_INBOX,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_REFERRAL_INBOX,2,2,Y,forms/xml/jf_registry_fmb.xml,130
+package call,JF_REGISTRY,SHOW_FILE_DETAIL,sql/22_process_bar_api.sql,JF_PROCESS_API.GET_PROCESS_BAR,1,1,Y,forms/xml/jf_registry_fmb.xml,135
+package call,JF_REGISTRY,SHOW_INBOX_DETAIL,sql/22_process_bar_api.sql,JF_PROCESS_API.GET_PROCESS_BAR,1,1,Y,forms/xml/jf_registry_fmb.xml,129
+package call,JF_REPORTS,FILL_CAT,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_REPORT_CATALOGUE,1,1,Y,forms/xml/jf_reports_fmb.xml,78
+package call,JF_REPORTS,FILL_JOBS,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_MY_REPORT_JOBS,2,2,Y,forms/xml/jf_reports_fmb.xml,80
+package call,JF_REPORTS,RUN_REPORT,sql/20_report_datasets.sql,JF_REPORT_API.CREATE_JOB,1,1,Y,forms/xml/jf_reports_fmb.xml,83
+package call,JF_REPORTS,SHOW_META,sql/20_report_datasets.sql,JF_REPORT_API.GET_OUTPUT_META,1,1,Y,forms/xml/jf_reports_fmb.xml,82
+package call,JF_REVIEW,DO_APPROVE,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.APPROVE_DECISION_VERSION,1,1,Y,forms/xml/jf_review_fmb.xml,105
+package call,JF_REVIEW,DO_APPROVE,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.APPROVE_EXACT_SNAPSHOT,1,1,Y,forms/xml/jf_review_fmb.xml,105
+package call,JF_REVIEW,DO_REASSIGN,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_COUNSEL_CHOICES,1,1,Y,forms/xml/jf_review_fmb.xml,108
+package call,JF_REVIEW,DO_REASSIGN,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.REASSIGN_CASE,1,1,Y,forms/xml/jf_review_fmb.xml,108
+package call,JF_REVIEW,DO_RELEASE,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.CONFIRM_INSTRUMENT_AND_RELEASE,1,1,Y,forms/xml/jf_review_fmb.xml,107
+package call,JF_REVIEW,DO_REOPEN,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.APPROVE_REOPEN,1,1,Y,forms/xml/jf_review_fmb.xml,109
+package call,JF_REVIEW,DO_RETURN,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.RETURN_FOR_REVISION,1,1,Y,forms/xml/jf_review_fmb.xml,106
+package call,JF_REVIEW,LOAD_ALLEG,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_CASE_ALLEGATIONS,1,1,Y,forms/xml/jf_review_fmb.xml,101
+package call,JF_REVIEW,LOAD_COUNSEL,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_COUNSEL_CHOICES,1,1,Y,forms/xml/jf_review_fmb.xml,104
+package call,JF_REVIEW,LOAD_QUEUE,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_REVIEW_QUEUE,2,2,Y,forms/xml/jf_review_fmb.xml,103
+package call,JF_REVIEW,SHOW_REV_DETAIL,sql/11_api_casework.sql,JF_CASEWORK_API.GET_CASE_OVERVIEW,1,1,Y,forms/xml/jf_review_fmb.xml,102
+package call,jf_common,SIGN_OUT,sql/18_end_session.sql,JF_SESSION_API.END_SESSION,1,1,Y,forms/jf_common.pld,537
+package call,jf_common,START_SHELL,sql/18_end_session.sql,JF_SESSION_API.GET_SESSION_CONTEXT,1,1,Y,forms/jf_common.pld,410
+library call,JF_ACCESS_ADMIN,APPROVE_REQUEST,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,238
+library call,JF_ACCESS_ADMIN,APPROVE_REQUEST,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_access_admin_fmb.xml,238
+library call,JF_ACCESS_ADMIN,APPROVE_REQUEST,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,238
+library call,JF_ACCESS_ADMIN,DO_DISCARD,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,220
+library call,JF_ACCESS_ADMIN,DO_DISCARD,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,220
+library call,JF_ACCESS_ADMIN,DO_DISCARD,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_access_admin_fmb.xml,220
+library call,JF_ACCESS_ADMIN,DO_SAVE,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,219
+library call,JF_ACCESS_ADMIN,DO_SAVE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,219
+library call,JF_ACCESS_ADMIN,DO_SAVE,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_access_admin_fmb.xml,219
+library call,JF_ACCESS_ADMIN,FILL_GRANTS,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,233
+library call,JF_ACCESS_ADMIN,FILL_GRANTS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,233
+library call,JF_ACCESS_ADMIN,FILL_MEMS,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,235
+library call,JF_ACCESS_ADMIN,FILL_MEMS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,235
+library call,JF_ACCESS_ADMIN,FILL_REQS,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,231
+library call,JF_ACCESS_ADMIN,FILL_REQS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,231
+library call,JF_ACCESS_ADMIN,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_access_admin_fmb.xml,149
+library call,JF_ACCESS_ADMIN,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,150
+library call,JF_ACCESS_ADMIN,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,243
+library call,JF_ACCESS_ADMIN,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_access_admin_fmb.xml,243
+library call,JF_ACCESS_ADMIN,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_access_admin_fmb.xml,243
+library call,JF_ACCESS_ADMIN,GRANT_ACCESS,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,239
+library call,JF_ACCESS_ADMIN,GRANT_ACCESS,jf_common,SET_STATUS,7,7,Y,forms/xml/jf_access_admin_fmb.xml,239
+library call,JF_ACCESS_ADMIN,GRANT_ACCESS,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,239
+library call,JF_ACCESS_ADMIN,ITEM:CTL.AP_REASON.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,67
+library call,JF_ACCESS_ADMIN,ITEM:CTL.GR_CORR.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,88
+library call,JF_ACCESS_ADMIN,ITEM:CTL.GR_DAYS.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,103
+library call,JF_ACCESS_ADMIN,ITEM:CTL.GR_PERSON.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,85
+library call,JF_ACCESS_ADMIN,ITEM:CTL.GR_REASON.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,106
+library call,JF_ACCESS_ADMIN,ITEM:CTL.GR_SCOPE.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,95
+library call,JF_ACCESS_ADMIN,ITEM:CTL.GR_TIER.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,100
+library call,JF_ACCESS_ADMIN,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_access_admin_fmb.xml,10
+library call,JF_ACCESS_ADMIN,ITEM:CTL.RQ_PERSON.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,40
+library call,JF_ACCESS_ADMIN,ITEM:CTL.RQ_REASON.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,61
+library call,JF_ACCESS_ADMIN,ITEM:CTL.RQ_ROLE.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,55
+library call,JF_ACCESS_ADMIN,ITEM:CTL.RQ_SCOPE.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,58
+library call,JF_ACCESS_ADMIN,LOAD_GRANTS,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_access_admin_fmb.xml,234
+library call,JF_ACCESS_ADMIN,LOAD_MEMS,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_access_admin_fmb.xml,236
+library call,JF_ACCESS_ADMIN,LOAD_REQS,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_access_admin_fmb.xml,232
+library call,JF_ACCESS_ADMIN,PLAIN_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,225
+library call,JF_ACCESS_ADMIN,REFRESH_ACTIONS,jf_common,ENABLE_ITEM,5,5,Y,forms/xml/jf_access_admin_fmb.xml,264
+library call,JF_ACCESS_ADMIN,REFRESH_ACTIONS,jf_common,HAS_ROLE,5,5,Y,forms/xml/jf_access_admin_fmb.xml,264
+library call,JF_ACCESS_ADMIN,REQUEST_ROLE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,237
+library call,JF_ACCESS_ADMIN,REQUEST_ROLE,jf_common,SET_STATUS,6,6,Y,forms/xml/jf_access_admin_fmb.xml,237
+library call,JF_ACCESS_ADMIN,REQUEST_ROLE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,237
+library call,JF_ACCESS_ADMIN,REVOKE_GRANT,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,240
+library call,JF_ACCESS_ADMIN,REVOKE_GRANT,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_access_admin_fmb.xml,240
+library call,JF_ACCESS_ADMIN,REVOKE_GRANT,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,240
+library call,JF_ACCESS_ADMIN,REVOKE_MEMBER,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_access_admin_fmb.xml,241
+library call,JF_ACCESS_ADMIN,REVOKE_MEMBER,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_access_admin_fmb.xml,241
+library call,JF_ACCESS_ADMIN,REVOKE_MEMBER,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,241
+library call,JF_ACCESS_ADMIN,SCOPE_WORD,jf_common,PLAIN_WORD,1,1,Y,forms/xml/jf_access_admin_fmb.xml,227
+library call,JF_ACCESS_ADMIN,STYLE_UI,jf_common,PAINT_CANVAS,3,3,Y,forms/xml/jf_access_admin_fmb.xml,263
+library call,JF_ACCESS_ADMIN,STYLE_UI,jf_common,TRY_ITEM_COLORS,24,24,Y,forms/xml/jf_access_admin_fmb.xml,263
+library call,JF_ASSESSMENT,COMMIT_NOW,jf_common,SET_DIRTY,2,2,Y,forms/xml/jf_assessment_fmb.xml,134
+library call,JF_ASSESSMENT,COMMIT_NOW,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_assessment_fmb.xml,134
+library call,JF_ASSESSMENT,DO_ALT,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_assessment_fmb.xml,151
+library call,JF_ASSESSMENT,DO_ALT,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,151
+library call,JF_ASSESSMENT,DO_CLOSE_PROS,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_assessment_fmb.xml,150
+library call,JF_ASSESSMENT,DO_CLOSE_PROS,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,150
+library call,JF_ASSESSMENT,DO_CLOSE_REQ,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_assessment_fmb.xml,146
+library call,JF_ASSESSMENT,DO_CLOSE_REQ,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,146
+library call,JF_ASSESSMENT,DO_DECIDE,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_assessment_fmb.xml,145
+library call,JF_ASSESSMENT,DO_DECIDE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,145
+library call,JF_ASSESSMENT,DO_FINALIZE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_assessment_fmb.xml,144
+library call,JF_ASSESSMENT,DO_FINALIZE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,144
+library call,JF_ASSESSMENT,DO_PROSECUTION,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_assessment_fmb.xml,147
+library call,JF_ASSESSMENT,DO_PROSECUTION,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,147
+library call,JF_ASSESSMENT,DO_PROS_WORK,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_assessment_fmb.xml,148
+library call,JF_ASSESSMENT,DO_PROS_WORK,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,148
+library call,JF_ASSESSMENT,DO_REASSESS,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_assessment_fmb.xml,149
+library call,JF_ASSESSMENT,DO_REASSESS,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,149
+library call,JF_ASSESSMENT,DO_SAVE_NOTES,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_assessment_fmb.xml,142
+library call,JF_ASSESSMENT,DO_SAVE_NOTES,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,142
+library call,JF_ASSESSMENT,DO_START,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_assessment_fmb.xml,141
+library call,JF_ASSESSMENT,DO_START,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,141
+library call,JF_ASSESSMENT,DO_SUBMIT,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_assessment_fmb.xml,143
+library call,JF_ASSESSMENT,DO_SUBMIT,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,143
+library call,JF_ASSESSMENT,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_assessment_fmb.xml,156
+library call,JF_ASSESSMENT,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_assessment_fmb.xml,155
+library call,JF_ASSESSMENT,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_assessment_fmb.xml,117
+library call,JF_ASSESSMENT,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_assessment_fmb.xml,118
+library call,JF_ASSESSMENT,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_assessment_fmb.xml,153
+library call,JF_ASSESSMENT,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_assessment_fmb.xml,153
+library call,JF_ASSESSMENT,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_assessment_fmb.xml,153
+library call,JF_ASSESSMENT,ITEM:CTL.DEC_NOTE.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_assessment_fmb.xml,80
+library call,JF_ASSESSMENT,ITEM:CTL.DEC_STATUS.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_assessment_fmb.xml,68
+library call,JF_ASSESSMENT,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_assessment_fmb.xml,10
+library call,JF_ASSESSMENT,ITEM:CTL.NOTES.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_assessment_fmb.xml,46
+library call,JF_ASSESSMENT,ITEM:CTL.REASON_CODE.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_assessment_fmb.xml,72
+library call,JF_ASSESSMENT,ITEM:CTL.REASON_TEXT.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_assessment_fmb.xml,92
+library call,JF_ASSESSMENT,ITEM:CTL.REV_REQ.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_assessment_fmb.xml,77
+library call,JF_ASSESSMENT,REFRESH_ACTIONS,jf_common,ENABLE_ITEM,11,11,Y,forms/xml/jf_assessment_fmb.xml,194
+library call,JF_ASSESSMENT,REFRESH_ACTIONS,jf_common,HAS_ROLE,11,11,Y,forms/xml/jf_assessment_fmb.xml,194
+library call,JF_ASSESSMENT,SHOW_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_assessment_fmb.xml,133
+library call,JF_ASSESSMENT,SHOW_ERR,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_assessment_fmb.xml,133
+library call,JF_ASSESSMENT,SHOW_SECTION,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_assessment_fmb.xml,152
+library call,JF_ASSESSMENT,STYLE_UI,jf_common,PAINT_CANVAS,3,3,Y,forms/xml/jf_assessment_fmb.xml,193
+library call,JF_ASSESSMENT,STYLE_UI,jf_common,TRY_ITEM_COLORS,21,21,Y,forms/xml/jf_assessment_fmb.xml,193
+library call,JF_ASSESSMENT,TAB_COLORS,jf_common,TRY_ITEM_COLORS,6,6,Y,forms/xml/jf_assessment_fmb.xml,135
+library call,JF_AUDIT,FILL_EVENTS,jf_common,PLAIN_USER,2,2,Y,forms/xml/jf_audit_fmb.xml,67
+library call,JF_AUDIT,FILL_EVENTS,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_audit_fmb.xml,67
+library call,JF_AUDIT,FILL_EVENTS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_audit_fmb.xml,67
+library call,JF_AUDIT,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_audit_fmb.xml,72
+library call,JF_AUDIT,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_audit_fmb.xml,71
+library call,JF_AUDIT,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_audit_fmb.xml,38
+library call,JF_AUDIT,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_audit_fmb.xml,39
+library call,JF_AUDIT,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_audit_fmb.xml,69
+library call,JF_AUDIT,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_audit_fmb.xml,69
+library call,JF_AUDIT,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_audit_fmb.xml,69
+library call,JF_AUDIT,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_audit_fmb.xml,10
+library call,JF_AUDIT,LOAD_EVENTS,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_audit_fmb.xml,68
+library call,JF_AUDIT,LOAD_EVENTS,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_audit_fmb.xml,68
+library call,JF_AUDIT,PLAIN_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_audit_fmb.xml,64
+library call,JF_AUDIT,STYLE_UI,jf_common,TRY_ITEM_COLORS,9,9,Y,forms/xml/jf_audit_fmb.xml,92
+library call,JF_CALENDAR,COMMIT_NOW,jf_common,SET_DIRTY,2,2,Y,forms/xml/jf_calendar_fmb.xml,130
+library call,JF_CALENDAR,COMMIT_NOW,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_calendar_fmb.xml,130
+library call,JF_CALENDAR,DO_BOOK,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_calendar_fmb.xml,149
+library call,JF_CALENDAR,DO_BOOK,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_calendar_fmb.xml,149
+library call,JF_CALENDAR,DO_CANCEL,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_calendar_fmb.xml,151
+library call,JF_CALENDAR,DO_CANCEL,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_calendar_fmb.xml,151
+library call,JF_CALENDAR,DO_MOVE,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_calendar_fmb.xml,150
+library call,JF_CALENDAR,DO_MOVE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_calendar_fmb.xml,150
+library call,JF_CALENDAR,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_calendar_fmb.xml,156
+library call,JF_CALENDAR,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_calendar_fmb.xml,155
+library call,JF_CALENDAR,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_calendar_fmb.xml,82
+library call,JF_CALENDAR,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_calendar_fmb.xml,83
+library call,JF_CALENDAR,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_calendar_fmb.xml,153
+library call,JF_CALENDAR,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_calendar_fmb.xml,153
+library call,JF_CALENDAR,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_calendar_fmb.xml,153
+library call,JF_CALENDAR,ITEM:CTL.CAL.WHEN-CUSTOM-ITEM-EVENT,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_calendar_fmb.xml,59
+library call,JF_CALENDAR,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_calendar_fmb.xml,10
+library call,JF_CALENDAR,ITEM:CTL.REASON.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_calendar_fmb.xml,64
+library call,JF_CALENDAR,LOAD_DOCKET,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+library call,JF_CALENDAR,LOAD_DOCKET,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+library call,JF_CALENDAR,LOAD_UNSCH,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_calendar_fmb.xml,145
+library call,JF_CALENDAR,PICK_BOOKING,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_calendar_fmb.xml,148
+library call,JF_CALENDAR,PICK_BOOKING,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_calendar_fmb.xml,148
+library call,JF_CALENDAR,PICK_TIME,jf_common,HAS_ROLE,1,1,Y,forms/xml/jf_calendar_fmb.xml,140
+library call,JF_CALENDAR,PICK_TIME,jf_common,SET_STATUS,5,5,Y,forms/xml/jf_calendar_fmb.xml,140
+library call,JF_CALENDAR,PICK_TIME,jf_common,TRACE_LINE,3,3,Y,forms/xml/jf_calendar_fmb.xml,140
+library call,JF_CALENDAR,REFRESH_ACTIONS,jf_common,ENABLE_ITEM,3,3,Y,forms/xml/jf_calendar_fmb.xml,177
+library call,JF_CALENDAR,REFRESH_ACTIONS,jf_common,HAS_ROLE,3,3,Y,forms/xml/jf_calendar_fmb.xml,177
+library call,JF_CALENDAR,SET_BEAN,jf_common,TRACE_LINE,2,2,Y,forms/xml/jf_calendar_fmb.xml,136
+library call,JF_CALENDAR,SHOW_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_calendar_fmb.xml,129
+library call,JF_CALENDAR,SHOW_ERR,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_calendar_fmb.xml,129
+library call,JF_CALENDAR,STYLE_UI,jf_common,TRY_ITEM_COLORS,15,15,Y,forms/xml/jf_calendar_fmb.xml,176
+library call,JF_CASE,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_case_fmb.xml,90
+library call,JF_CASE,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_case_fmb.xml,89
+library call,JF_CASE,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_case_fmb.xml,53
+library call,JF_CASE,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_case_fmb.xml,54
+library call,JF_CASE,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_case_fmb.xml,87
+library call,JF_CASE,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_case_fmb.xml,87
+library call,JF_CASE,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_case_fmb.xml,87
+library call,JF_CASE,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_case_fmb.xml,87
+library call,JF_CASE,ITEM:CTL.BAR.WHEN-CUSTOM-ITEM-EVENT,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_case_fmb.xml,19
+library call,JF_CASE,ITEM:CTL.BAR.WHEN-CUSTOM-ITEM-EVENT,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_case_fmb.xml,19
+library call,JF_CASE,ITEM:CTL.BAR.WHEN-CUSTOM-ITEM-EVENT,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_case_fmb.xml,19
+library call,JF_CASE,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,jf_common,ROUTE_NAV_LABEL,3,3,Y,forms/xml/jf_case_fmb.xml,39
+library call,JF_CASE,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_case_fmb.xml,11
+library call,JF_CASE,ITEM:CTL.TIMELINE.WHEN-CUSTOM-ITEM-EVENT,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_case_fmb.xml,47
+library call,JF_CASE,ITEM:CTL.TIMELINE.WHEN-CUSTOM-ITEM-EVENT,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_case_fmb.xml,47
+library call,JF_CASE,LOAD_MY_CASES,jf_common,PLAIN_WORD,2,2,Y,forms/xml/jf_case_fmb.xml,85
+library call,JF_CASE,LOAD_MY_CASES,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_case_fmb.xml,85
+library call,JF_CASE,LOAD_MY_CASES,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_case_fmb.xml,85
+library call,JF_CASE,LOAD_WORKSPACE,jf_common,ACTION_LABELS,1,1,Y,forms/xml/jf_case_fmb.xml,84
+library call,JF_CASE,LOAD_WORKSPACE,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_case_fmb.xml,84
+library call,JF_CASE,LOAD_WORKSPACE,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_case_fmb.xml,84
+library call,JF_CASE,LOAD_WORKSPACE,jf_common,TRACE_LINE,3,3,Y,forms/xml/jf_case_fmb.xml,84
+library call,JF_CASE,REFRESH_CASE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_case_fmb.xml,86
+library call,JF_CASE,SHOW_SECTION,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_case_fmb.xml,82
+library call,JF_CASE,STYLE_UI,jf_common,PAINT_CANVAS,3,3,Y,forms/xml/jf_case_fmb.xml,126
+library call,JF_CASE,STYLE_UI,jf_common,TRY_ITEM_COLORS,11,11,Y,forms/xml/jf_case_fmb.xml,126
+library call,JF_DOCUMENTS,ADD_DOCUMENT,jf_common,SET_STATUS,6,6,Y,forms/xml/jf_documents_fmb.xml,154
+library call,JF_DOCUMENTS,ADD_DOCUMENT,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_documents_fmb.xml,154
+library call,JF_DOCUMENTS,CHECK_CONTENT,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_documents_fmb.xml,151
+library call,JF_DOCUMENTS,CHECK_CONTENT,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_documents_fmb.xml,151
+library call,JF_DOCUMENTS,DO_SAVE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_documents_fmb.xml,143
+library call,JF_DOCUMENTS,DO_SAVE,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_documents_fmb.xml,143
+library call,JF_DOCUMENTS,FILL_DOCS,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_documents_fmb.xml,147
+library call,JF_DOCUMENTS,FILL_DOCS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_documents_fmb.xml,147
+library call,JF_DOCUMENTS,FILL_VERS,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_documents_fmb.xml,149
+library call,JF_DOCUMENTS,FILL_VERS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_documents_fmb.xml,149
+library call,JF_DOCUMENTS,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_documents_fmb.xml,160
+library call,JF_DOCUMENTS,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_documents_fmb.xml,159
+library call,JF_DOCUMENTS,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_documents_fmb.xml,90
+library call,JF_DOCUMENTS,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_documents_fmb.xml,91
+library call,JF_DOCUMENTS,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_documents_fmb.xml,157
+library call,JF_DOCUMENTS,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_documents_fmb.xml,157
+library call,JF_DOCUMENTS,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_documents_fmb.xml,157
+library call,JF_DOCUMENTS,ITEM:CTL.A_CAT.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_documents_fmb.xml,67
+library call,JF_DOCUMENTS,ITEM:CTL.A_CORR.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_documents_fmb.xml,63
+library call,JF_DOCUMENTS,ITEM:CTL.A_FILE.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_documents_fmb.xml,70
+library call,JF_DOCUMENTS,ITEM:CTL.A_TEXT.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_documents_fmb.xml,73
+library call,JF_DOCUMENTS,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_documents_fmb.xml,10
+library call,JF_DOCUMENTS,ITEM:CTL.REL_CLASS.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_documents_fmb.xml,57
+library call,JF_DOCUMENTS,ITEM:CTL.REL_TO.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_documents_fmb.xml,53
+library call,JF_DOCUMENTS,LOAD_DOCS,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_documents_fmb.xml,148
+library call,JF_DOCUMENTS,LOAD_VERSIONS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_documents_fmb.xml,150
+library call,JF_DOCUMENTS,PLAIN_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_documents_fmb.xml,142
+library call,JF_DOCUMENTS,REFRESH_ACTIONS,jf_common,ENABLE_ITEM,1,1,Y,forms/xml/jf_documents_fmb.xml,181
+library call,JF_DOCUMENTS,REFRESH_ACTIONS,jf_common,HAS_ROLE,1,1,Y,forms/xml/jf_documents_fmb.xml,181
+library call,JF_DOCUMENTS,RELEASE_VERSION,jf_common,SET_STATUS,5,5,Y,forms/xml/jf_documents_fmb.xml,152
+library call,JF_DOCUMENTS,RELEASE_VERSION,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_documents_fmb.xml,152
+library call,JF_DOCUMENTS,STYLE_UI,jf_common,PAINT_CANVAS,2,2,Y,forms/xml/jf_documents_fmb.xml,180
+library call,JF_DOCUMENTS,STYLE_UI,jf_common,TRY_ITEM_COLORS,16,16,Y,forms/xml/jf_documents_fmb.xml,180
+library call,JF_HEARING,COMMIT_NOW,jf_common,SET_DIRTY,2,2,Y,forms/xml/jf_hearing_fmb.xml,148
+library call,JF_HEARING,COMMIT_NOW,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_hearing_fmb.xml,148
+library call,JF_HEARING,DO_ADJOURN,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_hearing_fmb.xml,159
+library call,JF_HEARING,DO_ADJOURN,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_hearing_fmb.xml,159
+library call,JF_HEARING,DO_CLOSE,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_hearing_fmb.xml,161
+library call,JF_HEARING,DO_CLOSE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_hearing_fmb.xml,161
+library call,JF_HEARING,DO_DISPOSITION,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_hearing_fmb.xml,160
+library call,JF_HEARING,DO_DISPOSITION,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_hearing_fmb.xml,160
+library call,JF_HEARING,DO_OUTCOME,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_hearing_fmb.xml,158
+library call,JF_HEARING,DO_OUTCOME,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_hearing_fmb.xml,158
+library call,JF_HEARING,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_hearing_fmb.xml,166
+library call,JF_HEARING,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_hearing_fmb.xml,165
+library call,JF_HEARING,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_hearing_fmb.xml,119
+library call,JF_HEARING,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_hearing_fmb.xml,120
+library call,JF_HEARING,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_hearing_fmb.xml,163
+library call,JF_HEARING,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_hearing_fmb.xml,163
+library call,JF_HEARING,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_hearing_fmb.xml,163
+library call,JF_HEARING,ITEM:CTL.ADJ_DUR.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_hearing_fmb.xml,73
+library call,JF_HEARING,ITEM:CTL.ADJ_REASON.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_hearing_fmb.xml,76
+library call,JF_HEARING,ITEM:CTL.CLOSE_REASON.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_hearing_fmb.xml,101
+library call,JF_HEARING,ITEM:CTL.DISP_CODE.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_hearing_fmb.xml,90
+library call,JF_HEARING,ITEM:CTL.DISP_SOURCE.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_hearing_fmb.xml,93
+library call,JF_HEARING,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_hearing_fmb.xml,10
+library call,JF_HEARING,ITEM:CTL.OUT_CODE.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_hearing_fmb.xml,61
+library call,JF_HEARING,ITEM:CTL.OUT_REASON.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_hearing_fmb.xml,67
+library call,JF_HEARING,ITEM:CTL.OUT_SOURCE.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_hearing_fmb.xml,64
+library call,JF_HEARING,LOAD_LIST,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_hearing_fmb.xml,155
+library call,JF_HEARING,REFRESH_ACTIONS,jf_common,ENABLE_ITEM,4,4,Y,forms/xml/jf_hearing_fmb.xml,202
+library call,JF_HEARING,REFRESH_ACTIONS,jf_common,HAS_ROLE,4,4,Y,forms/xml/jf_hearing_fmb.xml,202
+library call,JF_HEARING,SHOW_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_hearing_fmb.xml,147
+library call,JF_HEARING,SHOW_ERR,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_hearing_fmb.xml,147
+library call,JF_HEARING,SHOW_SECTION,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_hearing_fmb.xml,157
+library call,JF_HEARING,STYLE_UI,jf_common,PAINT_CANVAS,5,5,Y,forms/xml/jf_hearing_fmb.xml,201
+library call,JF_HEARING,STYLE_UI,jf_common,TRY_ITEM_COLORS,31,31,Y,forms/xml/jf_hearing_fmb.xml,201
+library call,JF_HEARING,TAB_COLORS,jf_common,TRY_ITEM_COLORS,10,10,Y,forms/xml/jf_hearing_fmb.xml,149
+library call,JF_HOME,BLOCK:QUEUE.WHEN-MOUSE-DOUBLECLICK,jf_common,ROUTE_OPEN_ITEM,1,1,Y,forms/xml/jf_home_fmb.xml,50
+library call,JF_HOME,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_home_fmb.xml,56
+library call,JF_HOME,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_home_fmb.xml,55
+library call,JF_HOME,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_home_fmb.xml,29
+library call,JF_HOME,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_home_fmb.xml,30
+library call,JF_HOME,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_home_fmb.xml,53
+library call,JF_HOME,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_home_fmb.xml,53
+library call,JF_HOME,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_home_fmb.xml,53
+library call,JF_HOME,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,jf_common,ROUTE_OPEN_ITEM,1,1,Y,forms/xml/jf_home_fmb.xml,24
+library call,JF_HOME,ITEM:CTL.KPI.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,2,2,Y,forms/xml/jf_home_fmb.xml,18
+library call,JF_HOME,ITEM:CTL.KPI.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_OPEN_ITEM,1,1,Y,forms/xml/jf_home_fmb.xml,18
+library call,JF_HOME,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_home_fmb.xml,10
+library call,JF_HOME,LOAD_DASHBOARD,jf_common,PLAIN_WORD,1,1,Y,forms/xml/jf_home_fmb.xml,52
+library call,JF_HOME,LOAD_DASHBOARD,jf_common,SAFE_ERROR_MESSAGE,2,2,Y,forms/xml/jf_home_fmb.xml,52
+library call,JF_HOME,LOAD_DASHBOARD,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_home_fmb.xml,52
+library call,JF_HOME,LOAD_DASHBOARD,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_home_fmb.xml,52
+library call,JF_HOME,STYLE_UI,jf_common,TRY_ITEM_COLORS,8,8,Y,forms/xml/jf_home_fmb.xml,76
+library call,JF_INTAKE,COMMIT_NOW,jf_common,SET_DIRTY,2,2,Y,forms/xml/jf_intake_fmb.xml,89
+library call,JF_INTAKE,COMMIT_NOW,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_intake_fmb.xml,89
+library call,JF_INTAKE,DO_RETURN,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_intake_fmb.xml,95
+library call,JF_INTAKE,DO_RETURN,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_intake_fmb.xml,95
+library call,JF_INTAKE,DO_ROUTE,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_intake_fmb.xml,96
+library call,JF_INTAKE,DO_ROUTE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_intake_fmb.xml,96
+library call,JF_INTAKE,DO_TRIAGE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_intake_fmb.xml,94
+library call,JF_INTAKE,DO_TRIAGE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_intake_fmb.xml,94
+library call,JF_INTAKE,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_intake_fmb.xml,100
+library call,JF_INTAKE,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_intake_fmb.xml,99
+library call,JF_INTAKE,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_intake_fmb.xml,61
+library call,JF_INTAKE,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_intake_fmb.xml,62
+library call,JF_INTAKE,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_intake_fmb.xml,97
+library call,JF_INTAKE,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_intake_fmb.xml,97
+library call,JF_INTAKE,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_intake_fmb.xml,97
+library call,JF_INTAKE,ITEM:CTL.COUNSEL.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_intake_fmb.xml,48
+library call,JF_INTAKE,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_intake_fmb.xml,10
+library call,JF_INTAKE,ITEM:CTL.REASON_TEXT.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_intake_fmb.xml,44
+library call,JF_INTAKE,REFRESH_ACTIONS,jf_common,ENABLE_ITEM,3,3,Y,forms/xml/jf_intake_fmb.xml,121
+library call,JF_INTAKE,REFRESH_ACTIONS,jf_common,HAS_ROLE,3,3,Y,forms/xml/jf_intake_fmb.xml,121
+library call,JF_INTAKE,SHOW_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_intake_fmb.xml,88
+library call,JF_INTAKE,SHOW_ERR,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_intake_fmb.xml,88
+library call,JF_INTAKE,STYLE_UI,jf_common,TRY_ITEM_COLORS,17,17,Y,forms/xml/jf_intake_fmb.xml,120
+library call,JF_MENU,MENU:ACTIONS_MENU.ACT_SIGNOUT,jf_common,SIGN_OUT,1,1,Y,forms/xml/jf_menu_mmb.xml,33
+library call,JF_MENU,MENU:HELP_MENU.HLP_ABOUT,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_menu_mmb.xml,36
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_ACCESS_ADMIN,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,23
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_AUDIT_LOG,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,24
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_CROWN_ASSESS,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,16
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_CROWN_INTAKE,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,15
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_CROWN_REVIEW,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,17
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_DASHBOARD,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,11
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_DOCUMENTS,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,21
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_HEARING_OUTCOME,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,20
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_MY_CASES,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,13
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_POLICE_RCC,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,14
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_RECORDS_HOLDS,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,22
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_REGISTRY_FILE,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,18
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_REPORTS,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,25
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_SCHEDULER,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,19
+library call,JF_MENU,MENU:WORKSPACES_MENU.WS_WORK_QUEUE,jf_common,ROUTE_NAV_CODE,1,1,Y,forms/xml/jf_menu_mmb.xml,12
+library call,JF_POLICE_REPORT,COMMIT_NOW,jf_common,SET_DIRTY,2,2,Y,forms/xml/jf_police_report_fmb.xml,149
+library call,JF_POLICE_REPORT,COMMIT_NOW,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_police_report_fmb.xml,149
+library call,JF_POLICE_REPORT,DO_ADD_ALLEG,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_police_report_fmb.xml,163
+library call,JF_POLICE_REPORT,DO_ADD_ALLEG,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_police_report_fmb.xml,163
+library call,JF_POLICE_REPORT,DO_CERTIFY,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_police_report_fmb.xml,161
+library call,JF_POLICE_REPORT,DO_CERTIFY,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_police_report_fmb.xml,161
+library call,JF_POLICE_REPORT,DO_RESPOND,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_police_report_fmb.xml,164
+library call,JF_POLICE_REPORT,DO_RESPOND,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_police_report_fmb.xml,164
+library call,JF_POLICE_REPORT,DO_RETURN,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_police_report_fmb.xml,162
+library call,JF_POLICE_REPORT,DO_RETURN,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_police_report_fmb.xml,162
+library call,JF_POLICE_REPORT,DO_SAVE_DRAFT,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_police_report_fmb.xml,159
+library call,JF_POLICE_REPORT,DO_SAVE_DRAFT,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_police_report_fmb.xml,159
+library call,JF_POLICE_REPORT,DO_START,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_police_report_fmb.xml,166
+library call,JF_POLICE_REPORT,DO_START,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_police_report_fmb.xml,166
+library call,JF_POLICE_REPORT,DO_UNIT_REVIEW,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_police_report_fmb.xml,160
+library call,JF_POLICE_REPORT,DO_UNIT_REVIEW,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_police_report_fmb.xml,160
+library call,JF_POLICE_REPORT,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_police_report_fmb.xml,171
+library call,JF_POLICE_REPORT,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_police_report_fmb.xml,170
+library call,JF_POLICE_REPORT,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_police_report_fmb.xml,123
+library call,JF_POLICE_REPORT,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_police_report_fmb.xml,124
+library call,JF_POLICE_REPORT,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,168
+library call,JF_POLICE_REPORT,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_police_report_fmb.xml,168
+library call,JF_POLICE_REPORT,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_police_report_fmb.xml,168
+library call,JF_POLICE_REPORT,ITEM:CTL.AGENCY_REF.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,44
+library call,JF_POLICE_REPORT,ITEM:CTL.A_CODE.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,75
+library call,JF_POLICE_REPORT,ITEM:CTL.A_DESC.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,78
+library call,JF_POLICE_REPORT,ITEM:CTL.NARRATIVE.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,50
+library call,JF_POLICE_REPORT,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_police_report_fmb.xml,10
+library call,JF_POLICE_REPORT,ITEM:CTL.N_AGENCY.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,104
+library call,JF_POLICE_REPORT,ITEM:CTL.N_EXT.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,93
+library call,JF_POLICE_REPORT,ITEM:CTL.N_NARR.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,107
+library call,JF_POLICE_REPORT,ITEM:CTL.N_TIER.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,101
+library call,JF_POLICE_REPORT,ITEM:CTL.N_TITLE.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,96
+library call,JF_POLICE_REPORT,ITEM:CTL.PARTY.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,72
+library call,JF_POLICE_REPORT,ITEM:CTL.REASON_TEXT.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,53
+library call,JF_POLICE_REPORT,ITEM:CTL.RESP_TEXT.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_police_report_fmb.xml,84
+library call,JF_POLICE_REPORT,REFRESH_ACTIONS,jf_common,ENABLE_ITEM,7,7,Y,forms/xml/jf_police_report_fmb.xml,216
+library call,JF_POLICE_REPORT,REFRESH_ACTIONS,jf_common,HAS_ROLE,7,7,Y,forms/xml/jf_police_report_fmb.xml,216
+library call,JF_POLICE_REPORT,SET_BAR,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_police_report_fmb.xml,152
+library call,JF_POLICE_REPORT,SHOW_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_police_report_fmb.xml,148
+library call,JF_POLICE_REPORT,SHOW_ERR,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_police_report_fmb.xml,148
+library call,JF_POLICE_REPORT,SHOW_SECTION,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_police_report_fmb.xml,165
+library call,JF_POLICE_REPORT,STYLE_UI,jf_common,PAINT_CANVAS,3,3,Y,forms/xml/jf_police_report_fmb.xml,215
+library call,JF_POLICE_REPORT,STYLE_UI,jf_common,TRY_ITEM_COLORS,22,22,Y,forms/xml/jf_police_report_fmb.xml,215
+library call,JF_POLICE_REPORT,TAB_COLORS,jf_common,TRY_ITEM_COLORS,6,6,Y,forms/xml/jf_police_report_fmb.xml,150
+library call,JF_QUEUE,BLOCK:QUEUE.WHEN-MOUSE-DOUBLECLICK,jf_common,ROUTE_OPEN_ITEM,1,1,Y,forms/xml/jf_queue_fmb.xml,58
+library call,JF_QUEUE,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_queue_fmb.xml,64
+library call,JF_QUEUE,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_queue_fmb.xml,63
+library call,JF_QUEUE,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_queue_fmb.xml,34
+library call,JF_QUEUE,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_queue_fmb.xml,35
+library call,JF_QUEUE,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_queue_fmb.xml,61
+library call,JF_QUEUE,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_queue_fmb.xml,61
+library call,JF_QUEUE,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_queue_fmb.xml,61
+library call,JF_QUEUE,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,jf_common,ROUTE_OPEN_ITEM,1,1,Y,forms/xml/jf_queue_fmb.xml,29
+library call,JF_QUEUE,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_queue_fmb.xml,29
+library call,JF_QUEUE,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_queue_fmb.xml,10
+library call,JF_QUEUE,LOAD_PAGE,jf_common,PLAIN_WORD,1,1,Y,forms/xml/jf_queue_fmb.xml,60
+library call,JF_QUEUE,LOAD_PAGE,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_queue_fmb.xml,60
+library call,JF_QUEUE,LOAD_PAGE,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_queue_fmb.xml,60
+library call,JF_QUEUE,STYLE_UI,jf_common,TRY_ITEM_COLORS,9,9,Y,forms/xml/jf_queue_fmb.xml,84
+library call,JF_RECORDS,APPROVE_DRY_RUN,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,161
+library call,JF_RECORDS,APPROVE_DRY_RUN,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_records_fmb.xml,161
+library call,JF_RECORDS,APPROVE_DRY_RUN,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_records_fmb.xml,161
+library call,JF_RECORDS,APPROVE_RELEASE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,158
+library call,JF_RECORDS,APPROVE_RELEASE,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_records_fmb.xml,158
+library call,JF_RECORDS,APPROVE_RELEASE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_records_fmb.xml,158
+library call,JF_RECORDS,DO_DISCARD,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_records_fmb.xml,143
+library call,JF_RECORDS,DO_DISCARD,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,143
+library call,JF_RECORDS,DO_DISCARD,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_records_fmb.xml,143
+library call,JF_RECORDS,DO_SAVE,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_records_fmb.xml,142
+library call,JF_RECORDS,DO_SAVE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,142
+library call,JF_RECORDS,DO_SAVE,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_records_fmb.xml,142
+library call,JF_RECORDS,FILL_HOLDS,jf_common,PLAIN_WORD,2,2,Y,forms/xml/jf_records_fmb.xml,152
+library call,JF_RECORDS,FILL_HOLDS,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_records_fmb.xml,152
+library call,JF_RECORDS,FILL_HOLDS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_records_fmb.xml,152
+library call,JF_RECORDS,FILL_RETS,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_records_fmb.xml,154
+library call,JF_RECORDS,FILL_RETS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_records_fmb.xml,154
+library call,JF_RECORDS,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_records_fmb.xml,94
+library call,JF_RECORDS,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_records_fmb.xml,95
+library call,JF_RECORDS,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,163
+library call,JF_RECORDS,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_records_fmb.xml,163
+library call,JF_RECORDS,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_records_fmb.xml,163
+library call,JF_RECORDS,ITEM:CTL.H_CORR.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,36
+library call,JF_RECORDS,ITEM:CTL.H_NOTE.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,45
+library call,JF_RECORDS,ITEM:CTL.H_REASON.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,39
+library call,JF_RECORDS,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_records_fmb.xml,10
+library call,JF_RECORDS,ITEM:CTL.R_NEW_CORR.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,68
+library call,JF_RECORDS,LOAD_HOLDS,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_records_fmb.xml,153
+library call,JF_RECORDS,LOAD_RETS,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_records_fmb.xml,155
+library call,JF_RECORDS,PLACE_HOLD,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,156
+library call,JF_RECORDS,PLACE_HOLD,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_records_fmb.xml,156
+library call,JF_RECORDS,PLACE_HOLD,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_records_fmb.xml,156
+library call,JF_RECORDS,PLAIN_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_records_fmb.xml,148
+library call,JF_RECORDS,REFRESH_ACTIONS,jf_common,ENABLE_ITEM,6,6,Y,forms/xml/jf_records_fmb.xml,184
+library call,JF_RECORDS,REFRESH_ACTIONS,jf_common,HAS_ROLE,6,6,Y,forms/xml/jf_records_fmb.xml,184
+library call,JF_RECORDS,REJECT_RELEASE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,159
+library call,JF_RECORDS,REJECT_RELEASE,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_records_fmb.xml,159
+library call,JF_RECORDS,REJECT_RELEASE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_records_fmb.xml,159
+library call,JF_RECORDS,REQUEST_RELEASE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,157
+library call,JF_RECORDS,REQUEST_RELEASE,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_records_fmb.xml,157
+library call,JF_RECORDS,REQUEST_RELEASE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_records_fmb.xml,157
+library call,JF_RECORDS,START_REVIEW,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_records_fmb.xml,160
+library call,JF_RECORDS,START_REVIEW,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_records_fmb.xml,160
+library call,JF_RECORDS,START_REVIEW,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_records_fmb.xml,160
+library call,JF_RECORDS,STYLE_UI,jf_common,PAINT_CANVAS,2,2,Y,forms/xml/jf_records_fmb.xml,183
+library call,JF_RECORDS,STYLE_UI,jf_common,TRY_ITEM_COLORS,22,22,Y,forms/xml/jf_records_fmb.xml,183
+library call,JF_REGISTRY,COMMIT_NOW,jf_common,SET_DIRTY,2,2,Y,forms/xml/jf_registry_fmb.xml,127
+library call,JF_REGISTRY,COMMIT_NOW,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_registry_fmb.xml,127
+library call,JF_REGISTRY,DO_ACK,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_registry_fmb.xml,131
+library call,JF_REGISTRY,DO_ACK,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_registry_fmb.xml,131
+library call,JF_REGISTRY,DO_CLARIFY,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_registry_fmb.xml,132
+library call,JF_REGISTRY,DO_CLARIFY,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_registry_fmb.xml,132
+library call,JF_REGISTRY,DO_REGISTER,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_registry_fmb.xml,133
+library call,JF_REGISTRY,DO_REGISTER,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_registry_fmb.xml,133
+library call,JF_REGISTRY,DO_REQUEST_HEARING,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_registry_fmb.xml,139
+library call,JF_REGISTRY,DO_REQUEST_HEARING,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_registry_fmb.xml,139
+library call,JF_REGISTRY,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_registry_fmb.xml,144
+library call,JF_REGISTRY,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_registry_fmb.xml,143
+library call,JF_REGISTRY,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_registry_fmb.xml,100
+library call,JF_REGISTRY,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_registry_fmb.xml,101
+library call,JF_REGISTRY,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_registry_fmb.xml,141
+library call,JF_REGISTRY,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_registry_fmb.xml,141
+library call,JF_REGISTRY,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_registry_fmb.xml,141
+library call,JF_REGISTRY,ITEM:CTL.CLAR_NOTE.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_registry_fmb.xml,46
+library call,JF_REGISTRY,ITEM:CTL.COURT_REF.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_registry_fmb.xml,52
+library call,JF_REGISTRY,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_registry_fmb.xml,10
+library call,JF_REGISTRY,ITEM:CTL.REQ_DUR.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_registry_fmb.xml,79
+library call,JF_REGISTRY,ITEM:CTL.REQ_REASON.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_registry_fmb.xml,82
+library call,JF_REGISTRY,ITEM:CTL.REQ_TYPE.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_registry_fmb.xml,76
+library call,JF_REGISTRY,LOAD_COUNTS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_registry_fmb.xml,134
+library call,JF_REGISTRY,LOAD_FILES,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_registry_fmb.xml,137
+library call,JF_REGISTRY,LOAD_INBOX,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_registry_fmb.xml,130
+library call,JF_REGISTRY,REFRESH_ACTIONS,jf_common,ENABLE_ITEM,4,4,Y,forms/xml/jf_registry_fmb.xml,185
+library call,JF_REGISTRY,REFRESH_ACTIONS,jf_common,HAS_ROLE,4,4,Y,forms/xml/jf_registry_fmb.xml,185
+library call,JF_REGISTRY,SHOW_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_registry_fmb.xml,126
+library call,JF_REGISTRY,SHOW_ERR,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_registry_fmb.xml,126
+library call,JF_REGISTRY,SHOW_FILE_DETAIL,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_registry_fmb.xml,135
+library call,JF_REGISTRY,SHOW_INBOX_DETAIL,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_registry_fmb.xml,129
+library call,JF_REGISTRY,SHOW_SECTION,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_registry_fmb.xml,138
+library call,JF_REGISTRY,STYLE_UI,jf_common,PAINT_CANVAS,2,2,Y,forms/xml/jf_registry_fmb.xml,184
+library call,JF_REGISTRY,STYLE_UI,jf_common,TRY_ITEM_COLORS,27,27,Y,forms/xml/jf_registry_fmb.xml,184
+library call,JF_REGISTRY,TAB_COLORS,jf_common,TRY_ITEM_COLORS,4,4,Y,forms/xml/jf_registry_fmb.xml,128
+library call,JF_REPORTS,CHECK_OUTPUT,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_reports_fmb.xml,84
+library call,JF_REPORTS,CHECK_OUTPUT,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_reports_fmb.xml,84
+library call,JF_REPORTS,DO_SAVE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_reports_fmb.xml,77
+library call,JF_REPORTS,DO_SAVE,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_reports_fmb.xml,77
+library call,JF_REPORTS,FILL_CAT,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_reports_fmb.xml,78
+library call,JF_REPORTS,FILL_CAT,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_reports_fmb.xml,78
+library call,JF_REPORTS,FILL_JOBS,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_reports_fmb.xml,80
+library call,JF_REPORTS,FILL_JOBS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_reports_fmb.xml,80
+library call,JF_REPORTS,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_reports_fmb.xml,89
+library call,JF_REPORTS,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_reports_fmb.xml,88
+library call,JF_REPORTS,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_reports_fmb.xml,40
+library call,JF_REPORTS,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_reports_fmb.xml,41
+library call,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_reports_fmb.xml,86
+library call,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_reports_fmb.xml,86
+library call,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_reports_fmb.xml,86
+library call,JF_REPORTS,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_reports_fmb.xml,10
+library call,JF_REPORTS,LOAD_CAT,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_reports_fmb.xml,79
+library call,JF_REPORTS,LOAD_JOBS,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_reports_fmb.xml,81
+library call,JF_REPORTS,PLAIN_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_reports_fmb.xml,75
+library call,JF_REPORTS,RUN_REPORT,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_reports_fmb.xml,83
+library call,JF_REPORTS,RUN_REPORT,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_reports_fmb.xml,83
+library call,JF_REPORTS,STYLE_UI,jf_common,TRY_ITEM_COLORS,10,10,Y,forms/xml/jf_reports_fmb.xml,109
+library call,JF_REVIEW,COMMIT_NOW,jf_common,SET_DIRTY,2,2,Y,forms/xml/jf_review_fmb.xml,100
+library call,JF_REVIEW,COMMIT_NOW,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_review_fmb.xml,100
+library call,JF_REVIEW,DO_APPROVE,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_review_fmb.xml,105
+library call,JF_REVIEW,DO_APPROVE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_review_fmb.xml,105
+library call,JF_REVIEW,DO_REASSIGN,jf_common,SET_STATUS,4,4,Y,forms/xml/jf_review_fmb.xml,108
+library call,JF_REVIEW,DO_REASSIGN,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_review_fmb.xml,108
+library call,JF_REVIEW,DO_RELEASE,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_review_fmb.xml,107
+library call,JF_REVIEW,DO_RELEASE,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_review_fmb.xml,107
+library call,JF_REVIEW,DO_REOPEN,jf_common,SET_STATUS,2,2,Y,forms/xml/jf_review_fmb.xml,109
+library call,JF_REVIEW,DO_REOPEN,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_review_fmb.xml,109
+library call,JF_REVIEW,DO_RETURN,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_review_fmb.xml,106
+library call,JF_REVIEW,DO_RETURN,jf_common,TRACE_LINE,1,1,Y,forms/xml/jf_review_fmb.xml,106
+library call,JF_REVIEW,FORM:APP_DISCARD,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_review_fmb.xml,113
+library call,JF_REVIEW,FORM:APP_SAVE,jf_common,SET_STATUS,1,1,Y,forms/xml/jf_review_fmb.xml,112
+library call,JF_REVIEW,FORM:ON-ERROR,jf_common,HANDLE_ERROR,1,1,Y,forms/xml/jf_review_fmb.xml,74
+library call,JF_REVIEW,FORM:ON-MESSAGE,jf_common,HANDLE_MESSAGE,1,1,Y,forms/xml/jf_review_fmb.xml,75
+library call,JF_REVIEW,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_DIRTY,1,1,Y,forms/xml/jf_review_fmb.xml,110
+library call,JF_REVIEW,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,SET_HEADING,1,1,Y,forms/xml/jf_review_fmb.xml,110
+library call,JF_REVIEW,FORM:WHEN-NEW-FORM-INSTANCE,jf_common,START_SHELL,1,1,Y,forms/xml/jf_review_fmb.xml,110
+library call,JF_REVIEW,ITEM:CTL.COMMENT_TEXT.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_review_fmb.xml,44
+library call,JF_REVIEW,ITEM:CTL.COUNSEL.WHEN-LIST-CHANGED,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_review_fmb.xml,57
+library call,JF_REVIEW,ITEM:CTL.INSTRUMENT_REF.WHEN-VALIDATE-ITEM,jf_common,MARK_DIRTY,1,1,Y,forms/xml/jf_review_fmb.xml,63
+library call,JF_REVIEW,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,jf_common,ROUTE_NAV_LABEL,1,1,Y,forms/xml/jf_review_fmb.xml,10
+library call,JF_REVIEW,REFRESH_ACTIONS,jf_common,ENABLE_ITEM,5,5,Y,forms/xml/jf_review_fmb.xml,134
+library call,JF_REVIEW,REFRESH_ACTIONS,jf_common,HAS_ROLE,5,5,Y,forms/xml/jf_review_fmb.xml,134
+library call,JF_REVIEW,SHOW_ERR,jf_common,SAFE_ERROR_MESSAGE,1,1,Y,forms/xml/jf_review_fmb.xml,99
+library call,JF_REVIEW,SHOW_ERR,jf_common,SET_STATUS,3,3,Y,forms/xml/jf_review_fmb.xml,99
+library call,JF_REVIEW,STYLE_UI,jf_common,TRY_ITEM_COLORS,18,18,Y,forms/xml/jf_review_fmb.xml,133
+inside a form,JF_ACCESS_ADMIN,APPROVE_REQUEST,JF_ACCESS_ADMIN,LOAD_REQS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,238
+inside a form,JF_ACCESS_ADMIN,APPROVE_REQUEST,JF_ACCESS_ADMIN,PLAIN_ERR,1,1,Y,forms/xml/jf_access_admin_fmb.xml,238
+inside a form,JF_ACCESS_ADMIN,BLOCK:GRANTS.WHEN-NEW-RECORD-INSTANCE,JF_ACCESS_ADMIN,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,208
+inside a form,JF_ACCESS_ADMIN,BLOCK:MEMS.WHEN-NEW-RECORD-INSTANCE,JF_ACCESS_ADMIN,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,217
+inside a form,JF_ACCESS_ADMIN,BLOCK:REQS.WHEN-NEW-RECORD-INSTANCE,JF_ACCESS_ADMIN,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,199
+inside a form,JF_ACCESS_ADMIN,FILL_GRANTS,JF_ACCESS_ADMIN,NICE,2,2,Y,forms/xml/jf_access_admin_fmb.xml,233
+inside a form,JF_ACCESS_ADMIN,FILL_GRANTS,JF_ACCESS_ADMIN,SCOPE_WORD,2,2,Y,forms/xml/jf_access_admin_fmb.xml,233
+inside a form,JF_ACCESS_ADMIN,FILL_GRANTS,JF_ACCESS_ADMIN,TIER_WORD,2,2,Y,forms/xml/jf_access_admin_fmb.xml,233
+inside a form,JF_ACCESS_ADMIN,FILL_MEMS,JF_ACCESS_ADMIN,NICE,2,2,Y,forms/xml/jf_access_admin_fmb.xml,235
+inside a form,JF_ACCESS_ADMIN,FILL_MEMS,JF_ACCESS_ADMIN,ROLE_NAME,2,2,Y,forms/xml/jf_access_admin_fmb.xml,235
+inside a form,JF_ACCESS_ADMIN,FILL_MEMS,JF_ACCESS_ADMIN,SCOPE_WORD,2,2,Y,forms/xml/jf_access_admin_fmb.xml,235
+inside a form,JF_ACCESS_ADMIN,FILL_REQS,JF_ACCESS_ADMIN,NICE,2,2,Y,forms/xml/jf_access_admin_fmb.xml,231
+inside a form,JF_ACCESS_ADMIN,FILL_REQS,JF_ACCESS_ADMIN,ROLE_NAME,2,2,Y,forms/xml/jf_access_admin_fmb.xml,231
+inside a form,JF_ACCESS_ADMIN,FORM:APP_DISCARD,JF_ACCESS_ADMIN,DO_DISCARD,1,1,Y,forms/xml/jf_access_admin_fmb.xml,223
+inside a form,JF_ACCESS_ADMIN,FORM:APP_REFRESH,JF_ACCESS_ADMIN,REFRESH_ALL,1,1,Y,forms/xml/jf_access_admin_fmb.xml,221
+inside a form,JF_ACCESS_ADMIN,FORM:APP_SAVE,JF_ACCESS_ADMIN,DO_SAVE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,222
+inside a form,JF_ACCESS_ADMIN,FORM:WHEN-NEW-FORM-INSTANCE,JF_ACCESS_ADMIN,LOAD_PEOPLE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,243
+inside a form,JF_ACCESS_ADMIN,FORM:WHEN-NEW-FORM-INSTANCE,JF_ACCESS_ADMIN,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,243
+inside a form,JF_ACCESS_ADMIN,FORM:WHEN-NEW-FORM-INSTANCE,JF_ACCESS_ADMIN,SHOW_SECTION,1,1,Y,forms/xml/jf_access_admin_fmb.xml,243
+inside a form,JF_ACCESS_ADMIN,FORM:WHEN-NEW-FORM-INSTANCE,JF_ACCESS_ADMIN,STYLE_UI,1,1,Y,forms/xml/jf_access_admin_fmb.xml,243
+inside a form,JF_ACCESS_ADMIN,GRANT_ACCESS,JF_ACCESS_ADMIN,LOAD_GRANTS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,239
+inside a form,JF_ACCESS_ADMIN,GRANT_ACCESS,JF_ACCESS_ADMIN,PLAIN_ERR,1,1,Y,forms/xml/jf_access_admin_fmb.xml,239
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.BTN_DISCARD.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,DO_DISCARD,1,1,Y,forms/xml/jf_access_admin_fmb.xml,129
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.BTN_GR_GO.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,GRANT_ACCESS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,109
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.BTN_GR_REV.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,REVOKE_GRANT,1,1,Y,forms/xml/jf_access_admin_fmb.xml,112
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.BTN_MEM_REV.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,REVOKE_MEMBER,1,1,Y,forms/xml/jf_access_admin_fmb.xml,126
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,DO_SAVE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,132
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.BTN_RQ_APP.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,APPROVE_REQUEST,1,1,Y,forms/xml/jf_access_admin_fmb.xml,70
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.BTN_RQ_GO.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,REQUEST_ROLE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,64
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.BTN_TAB_GRANTS.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,SHOW_SECTION,1,1,Y,forms/xml/jf_access_admin_fmb.xml,22
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.BTN_TAB_MEMS.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,SHOW_SECTION,1,1,Y,forms/xml/jf_access_admin_fmb.xml,25
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.BTN_TAB_ROLES.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,SHOW_SECTION,1,1,Y,forms/xml/jf_access_admin_fmb.xml,19
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.GP_NEXT.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,LOAD_GRANTS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,78
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.GP_PREV.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,LOAD_GRANTS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,75
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.GP_REFR.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,LOAD_GRANTS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,81
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.MP_NEXT.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,LOAD_MEMS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,120
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.MP_PREV.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,LOAD_MEMS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,117
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.MP_REFR.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,LOAD_MEMS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,123
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.QP_NEXT.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,LOAD_REQS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,33
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.QP_PREV.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,LOAD_REQS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,30
+inside a form,JF_ACCESS_ADMIN,ITEM:CTL.QP_REFR.WHEN-BUTTON-PRESSED,JF_ACCESS_ADMIN,LOAD_REQS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,36
+inside a form,JF_ACCESS_ADMIN,LOAD_GRANTS,JF_ACCESS_ADMIN,FILL_GRANTS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,234
+inside a form,JF_ACCESS_ADMIN,LOAD_GRANTS,JF_ACCESS_ADMIN,PLAIN_ERR,1,1,Y,forms/xml/jf_access_admin_fmb.xml,234
+inside a form,JF_ACCESS_ADMIN,LOAD_MEMS,JF_ACCESS_ADMIN,FILL_MEMS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,236
+inside a form,JF_ACCESS_ADMIN,LOAD_MEMS,JF_ACCESS_ADMIN,PLAIN_ERR,1,1,Y,forms/xml/jf_access_admin_fmb.xml,236
+inside a form,JF_ACCESS_ADMIN,LOAD_REQS,JF_ACCESS_ADMIN,FILL_REQS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,232
+inside a form,JF_ACCESS_ADMIN,LOAD_REQS,JF_ACCESS_ADMIN,PLAIN_ERR,1,1,Y,forms/xml/jf_access_admin_fmb.xml,232
+inside a form,JF_ACCESS_ADMIN,REFRESH_ALL,JF_ACCESS_ADMIN,SHOW_SECTION,1,1,Y,forms/xml/jf_access_admin_fmb.xml,242
+inside a form,JF_ACCESS_ADMIN,REQUEST_ROLE,JF_ACCESS_ADMIN,LOAD_REQS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,237
+inside a form,JF_ACCESS_ADMIN,REQUEST_ROLE,JF_ACCESS_ADMIN,PLAIN_ERR,1,1,Y,forms/xml/jf_access_admin_fmb.xml,237
+inside a form,JF_ACCESS_ADMIN,REVOKE_GRANT,JF_ACCESS_ADMIN,LOAD_GRANTS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,240
+inside a form,JF_ACCESS_ADMIN,REVOKE_GRANT,JF_ACCESS_ADMIN,PLAIN_ERR,1,1,Y,forms/xml/jf_access_admin_fmb.xml,240
+inside a form,JF_ACCESS_ADMIN,REVOKE_MEMBER,JF_ACCESS_ADMIN,LOAD_MEMS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,241
+inside a form,JF_ACCESS_ADMIN,REVOKE_MEMBER,JF_ACCESS_ADMIN,PLAIN_ERR,1,1,Y,forms/xml/jf_access_admin_fmb.xml,241
+inside a form,JF_ACCESS_ADMIN,ROLE_NAME,JF_ACCESS_ADMIN,NICE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,226
+inside a form,JF_ACCESS_ADMIN,SHOW_SECTION,JF_ACCESS_ADMIN,LOAD_GRANTS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,229
+inside a form,JF_ACCESS_ADMIN,SHOW_SECTION,JF_ACCESS_ADMIN,LOAD_MEMS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,229
+inside a form,JF_ACCESS_ADMIN,SHOW_SECTION,JF_ACCESS_ADMIN,LOAD_REQS,1,1,Y,forms/xml/jf_access_admin_fmb.xml,229
+inside a form,JF_ACCESS_ADMIN,TIER_WORD,JF_ACCESS_ADMIN,NICE,1,1,Y,forms/xml/jf_access_admin_fmb.xml,228
+inside a form,JF_ASSESSMENT,BLOCK:CASES.WHEN-NEW-RECORD-INSTANCE,JF_ASSESSMENT,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_assessment_fmb.xml,128
+inside a form,JF_ASSESSMENT,BLOCK:CASES.WHEN-NEW-RECORD-INSTANCE,JF_ASSESSMENT,SHOW_CASE_DETAIL,1,1,Y,forms/xml/jf_assessment_fmb.xml,128
+inside a form,JF_ASSESSMENT,DO_ALT,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,151
+inside a form,JF_ASSESSMENT,DO_ALT,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,151
+inside a form,JF_ASSESSMENT,DO_CLOSE_PROS,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,150
+inside a form,JF_ASSESSMENT,DO_CLOSE_PROS,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,150
+inside a form,JF_ASSESSMENT,DO_CLOSE_PROS,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,150
+inside a form,JF_ASSESSMENT,DO_CLOSE_REQ,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,146
+inside a form,JF_ASSESSMENT,DO_CLOSE_REQ,JF_ASSESSMENT,LOAD_REQS,1,1,Y,forms/xml/jf_assessment_fmb.xml,146
+inside a form,JF_ASSESSMENT,DO_CLOSE_REQ,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,146
+inside a form,JF_ASSESSMENT,DO_DECIDE,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,145
+inside a form,JF_ASSESSMENT,DO_DECIDE,JF_ASSESSMENT,SHOW_CASE_DETAIL,1,1,Y,forms/xml/jf_assessment_fmb.xml,145
+inside a form,JF_ASSESSMENT,DO_DECIDE,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,145
+inside a form,JF_ASSESSMENT,DO_FINALIZE,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,144
+inside a form,JF_ASSESSMENT,DO_FINALIZE,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,144
+inside a form,JF_ASSESSMENT,DO_FINALIZE,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,144
+inside a form,JF_ASSESSMENT,DO_PROSECUTION,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,147
+inside a form,JF_ASSESSMENT,DO_PROSECUTION,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,147
+inside a form,JF_ASSESSMENT,DO_PROSECUTION,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,147
+inside a form,JF_ASSESSMENT,DO_PROS_WORK,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,148
+inside a form,JF_ASSESSMENT,DO_PROS_WORK,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,148
+inside a form,JF_ASSESSMENT,DO_PROS_WORK,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,148
+inside a form,JF_ASSESSMENT,DO_REASSESS,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,149
+inside a form,JF_ASSESSMENT,DO_REASSESS,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,149
+inside a form,JF_ASSESSMENT,DO_REASSESS,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,149
+inside a form,JF_ASSESSMENT,DO_SAVE_NOTES,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,142
+inside a form,JF_ASSESSMENT,DO_SAVE_NOTES,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,142
+inside a form,JF_ASSESSMENT,DO_SAVE_NOTES,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,142
+inside a form,JF_ASSESSMENT,DO_START,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,141
+inside a form,JF_ASSESSMENT,DO_START,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,141
+inside a form,JF_ASSESSMENT,DO_START,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,141
+inside a form,JF_ASSESSMENT,DO_SUBMIT,JF_ASSESSMENT,COMMIT_NOW,1,1,Y,forms/xml/jf_assessment_fmb.xml,143
+inside a form,JF_ASSESSMENT,DO_SUBMIT,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,143
+inside a form,JF_ASSESSMENT,DO_SUBMIT,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,143
+inside a form,JF_ASSESSMENT,FORM:APP_REFRESH,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,154
+inside a form,JF_ASSESSMENT,FORM:WHEN-NEW-FORM-INSTANCE,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,153
+inside a form,JF_ASSESSMENT,FORM:WHEN-NEW-FORM-INSTANCE,JF_ASSESSMENT,LOAD_REASONS,1,1,Y,forms/xml/jf_assessment_fmb.xml,153
+inside a form,JF_ASSESSMENT,FORM:WHEN-NEW-FORM-INSTANCE,JF_ASSESSMENT,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_assessment_fmb.xml,153
+inside a form,JF_ASSESSMENT,FORM:WHEN-NEW-FORM-INSTANCE,JF_ASSESSMENT,STYLE_UI,1,1,Y,forms/xml/jf_assessment_fmb.xml,153
+inside a form,JF_ASSESSMENT,FORM:WHEN-NEW-FORM-INSTANCE,JF_ASSESSMENT,TAB_COLORS,1,1,Y,forms/xml/jf_assessment_fmb.xml,153
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_ALT.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_ALT,1,1,Y,forms/xml/jf_assessment_fmb.xml,107
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_CLOSE_PROS.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_CLOSE_PROS,1,1,Y,forms/xml/jf_assessment_fmb.xml,104
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_CLOSE_REQ.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_CLOSE_REQ,1,1,Y,forms/xml/jf_assessment_fmb.xml,89
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_C_NEXT.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,35
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_C_PREV.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,32
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_C_REFRESH.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,38
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_DECIDE.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_DECIDE,1,1,Y,forms/xml/jf_assessment_fmb.xml,83
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_FINAL.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_FINALIZE,1,1,Y,forms/xml/jf_assessment_fmb.xml,58
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_PROS.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_PROSECUTION,1,1,Y,forms/xml/jf_assessment_fmb.xml,95
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_PROS_WORK.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_PROS_WORK,1,1,Y,forms/xml/jf_assessment_fmb.xml,98
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_REASSESS.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_REASSESS,1,1,Y,forms/xml/jf_assessment_fmb.xml,101
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_SAVE.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_SAVE_NOTES,1,1,Y,forms/xml/jf_assessment_fmb.xml,52
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_START.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_START,1,1,Y,forms/xml/jf_assessment_fmb.xml,49
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_SUBMIT.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,DO_SUBMIT,1,1,Y,forms/xml/jf_assessment_fmb.xml,55
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_TAB_CASES.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,SHOW_SECTION,1,1,Y,forms/xml/jf_assessment_fmb.xml,23
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_TAB_OUT.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,SHOW_SECTION,1,1,Y,forms/xml/jf_assessment_fmb.xml,29
+inside a form,JF_ASSESSMENT,ITEM:CTL.BTN_TAB_REQ.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,SHOW_SECTION,1,1,Y,forms/xml/jf_assessment_fmb.xml,26
+inside a form,JF_ASSESSMENT,LOAD_ALLEG,JF_ASSESSMENT,LBL,1,1,Y,forms/xml/jf_assessment_fmb.xml,136
+inside a form,JF_ASSESSMENT,LOAD_ALLEG,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,136
+inside a form,JF_ASSESSMENT,LOAD_CASES,JF_ASSESSMENT,LBL,2,2,Y,forms/xml/jf_assessment_fmb.xml,139
+inside a form,JF_ASSESSMENT,LOAD_CASES,JF_ASSESSMENT,SHOW_CASE_DETAIL,1,1,Y,forms/xml/jf_assessment_fmb.xml,139
+inside a form,JF_ASSESSMENT,LOAD_CASES,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,139
+inside a form,JF_ASSESSMENT,LOAD_CASES,JF_ASSESSMENT,TIER_WORD,1,1,Y,forms/xml/jf_assessment_fmb.xml,139
+inside a form,JF_ASSESSMENT,LOAD_REASONS,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,140
+inside a form,JF_ASSESSMENT,LOAD_REQS,JF_ASSESSMENT,LBL,1,1,Y,forms/xml/jf_assessment_fmb.xml,137
+inside a form,JF_ASSESSMENT,LOAD_REQS,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,137
+inside a form,JF_ASSESSMENT,SHOW_CASE_DETAIL,JF_ASSESSMENT,LBL,2,2,Y,forms/xml/jf_assessment_fmb.xml,138
+inside a form,JF_ASSESSMENT,SHOW_CASE_DETAIL,JF_ASSESSMENT,LOAD_ALLEG,1,1,Y,forms/xml/jf_assessment_fmb.xml,138
+inside a form,JF_ASSESSMENT,SHOW_CASE_DETAIL,JF_ASSESSMENT,LOAD_REQS,1,1,Y,forms/xml/jf_assessment_fmb.xml,138
+inside a form,JF_ASSESSMENT,SHOW_CASE_DETAIL,JF_ASSESSMENT,SHOW_ERR,1,1,Y,forms/xml/jf_assessment_fmb.xml,138
+inside a form,JF_ASSESSMENT,SHOW_SECTION,JF_ASSESSMENT,LOAD_CASES,1,1,Y,forms/xml/jf_assessment_fmb.xml,152
+inside a form,JF_ASSESSMENT,SHOW_SECTION,JF_ASSESSMENT,LOAD_REQS,1,1,Y,forms/xml/jf_assessment_fmb.xml,152
+inside a form,JF_ASSESSMENT,SHOW_SECTION,JF_ASSESSMENT,TAB_COLORS,1,1,Y,forms/xml/jf_assessment_fmb.xml,152
+inside a form,JF_ASSESSMENT,TIER_WORD,JF_ASSESSMENT,LBL,1,1,Y,forms/xml/jf_assessment_fmb.xml,131
+inside a form,JF_AUDIT,BLOCK:EVT.WHEN-NEW-RECORD-INSTANCE,JF_AUDIT,SHOW_DETAIL,1,1,Y,forms/xml/jf_audit_fmb.xml,61
+inside a form,JF_AUDIT,FILL_EVENTS,JF_AUDIT,NICE,2,2,Y,forms/xml/jf_audit_fmb.xml,67
+inside a form,JF_AUDIT,FILL_EVENTS,JF_AUDIT,OUTCOME_WORD,2,2,Y,forms/xml/jf_audit_fmb.xml,67
+inside a form,JF_AUDIT,FILL_EVENTS,JF_AUDIT,SHOW_DETAIL,1,1,Y,forms/xml/jf_audit_fmb.xml,67
+inside a form,JF_AUDIT,FORM:APP_REFRESH,JF_AUDIT,LOAD_EVENTS,1,1,Y,forms/xml/jf_audit_fmb.xml,70
+inside a form,JF_AUDIT,FORM:WHEN-NEW-FORM-INSTANCE,JF_AUDIT,LOAD_EVENTS,1,1,Y,forms/xml/jf_audit_fmb.xml,69
+inside a form,JF_AUDIT,FORM:WHEN-NEW-FORM-INSTANCE,JF_AUDIT,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_audit_fmb.xml,69
+inside a form,JF_AUDIT,FORM:WHEN-NEW-FORM-INSTANCE,JF_AUDIT,STYLE_UI,1,1,Y,forms/xml/jf_audit_fmb.xml,69
+inside a form,JF_AUDIT,ITEM:CTL.BTN_NEXT.WHEN-BUTTON-PRESSED,JF_AUDIT,LOAD_EVENTS,1,1,Y,forms/xml/jf_audit_fmb.xml,23
+inside a form,JF_AUDIT,ITEM:CTL.BTN_PREV.WHEN-BUTTON-PRESSED,JF_AUDIT,LOAD_EVENTS,1,1,Y,forms/xml/jf_audit_fmb.xml,20
+inside a form,JF_AUDIT,ITEM:CTL.BTN_REFRESH.WHEN-BUTTON-PRESSED,JF_AUDIT,LOAD_EVENTS,1,1,Y,forms/xml/jf_audit_fmb.xml,26
+inside a form,JF_AUDIT,LOAD_EVENTS,JF_AUDIT,FILL_EVENTS,1,1,Y,forms/xml/jf_audit_fmb.xml,68
+inside a form,JF_AUDIT,LOAD_EVENTS,JF_AUDIT,PLAIN_ERR,1,1,Y,forms/xml/jf_audit_fmb.xml,68
+inside a form,JF_AUDIT,OUTCOME_WORD,JF_AUDIT,NICE,1,1,Y,forms/xml/jf_audit_fmb.xml,65
+inside a form,JF_CALENDAR,BLOCK:DOCKET.WHEN-NEW-RECORD-INSTANCE,JF_CALENDAR,ON_DOCKET_SELECT,1,1,Y,forms/xml/jf_calendar_fmb.xml,116
+inside a form,JF_CALENDAR,BLOCK:DOCKET.WHEN-NEW-RECORD-INSTANCE,JF_CALENDAR,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_calendar_fmb.xml,116
+inside a form,JF_CALENDAR,BLOCK:UNSCH.WHEN-NEW-RECORD-INSTANCE,JF_CALENDAR,ON_UNSCH_SELECT,1,1,Y,forms/xml/jf_calendar_fmb.xml,125
+inside a form,JF_CALENDAR,BLOCK:UNSCH.WHEN-NEW-RECORD-INSTANCE,JF_CALENDAR,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_calendar_fmb.xml,125
+inside a form,JF_CALENDAR,DO_BOOK,JF_CALENDAR,COMMIT_NOW,1,1,Y,forms/xml/jf_calendar_fmb.xml,149
+inside a form,JF_CALENDAR,DO_BOOK,JF_CALENDAR,LOAD_DOCKET,1,1,Y,forms/xml/jf_calendar_fmb.xml,149
+inside a form,JF_CALENDAR,DO_BOOK,JF_CALENDAR,LOAD_UNSCH,1,1,Y,forms/xml/jf_calendar_fmb.xml,149
+inside a form,JF_CALENDAR,DO_BOOK,JF_CALENDAR,SHOW_ERR,1,1,Y,forms/xml/jf_calendar_fmb.xml,149
+inside a form,JF_CALENDAR,DO_CANCEL,JF_CALENDAR,COMMIT_NOW,1,1,Y,forms/xml/jf_calendar_fmb.xml,151
+inside a form,JF_CALENDAR,DO_CANCEL,JF_CALENDAR,LOAD_DOCKET,1,1,Y,forms/xml/jf_calendar_fmb.xml,151
+inside a form,JF_CALENDAR,DO_CANCEL,JF_CALENDAR,LOAD_UNSCH,1,1,Y,forms/xml/jf_calendar_fmb.xml,151
+inside a form,JF_CALENDAR,DO_CANCEL,JF_CALENDAR,SHOW_ERR,1,1,Y,forms/xml/jf_calendar_fmb.xml,151
+inside a form,JF_CALENDAR,DO_MOVE,JF_CALENDAR,COMMIT_NOW,1,1,Y,forms/xml/jf_calendar_fmb.xml,150
+inside a form,JF_CALENDAR,DO_MOVE,JF_CALENDAR,FIND_ROOM,1,1,Y,forms/xml/jf_calendar_fmb.xml,150
+inside a form,JF_CALENDAR,DO_MOVE,JF_CALENDAR,LOAD_DOCKET,1,1,Y,forms/xml/jf_calendar_fmb.xml,150
+inside a form,JF_CALENDAR,DO_MOVE,JF_CALENDAR,SHOW_ERR,1,1,Y,forms/xml/jf_calendar_fmb.xml,150
+inside a form,JF_CALENDAR,FIND_ROOM,JF_CALENDAR,SHORT_ROOM,1,1,Y,forms/xml/jf_calendar_fmb.xml,134
+inside a form,JF_CALENDAR,FORM:APP_REFRESH,JF_CALENDAR,REFRESH_ALL,1,1,Y,forms/xml/jf_calendar_fmb.xml,154
+inside a form,JF_CALENDAR,FORM:WHEN-NEW-FORM-INSTANCE,JF_CALENDAR,LOAD_DOCKET,1,1,Y,forms/xml/jf_calendar_fmb.xml,153
+inside a form,JF_CALENDAR,FORM:WHEN-NEW-FORM-INSTANCE,JF_CALENDAR,LOAD_ROOMS,1,1,Y,forms/xml/jf_calendar_fmb.xml,153
+inside a form,JF_CALENDAR,FORM:WHEN-NEW-FORM-INSTANCE,JF_CALENDAR,LOAD_UNSCH,1,1,Y,forms/xml/jf_calendar_fmb.xml,153
+inside a form,JF_CALENDAR,FORM:WHEN-NEW-FORM-INSTANCE,JF_CALENDAR,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_calendar_fmb.xml,153
+inside a form,JF_CALENDAR,FORM:WHEN-NEW-FORM-INSTANCE,JF_CALENDAR,STYLE_UI,1,1,Y,forms/xml/jf_calendar_fmb.xml,153
+inside a form,JF_CALENDAR,GO_TODAY,JF_CALENDAR,LOAD_DOCKET,1,1,Y,forms/xml/jf_calendar_fmb.xml,147
+inside a form,JF_CALENDAR,ITEM:CTL.BTN_CANCEL.WHEN-BUTTON-PRESSED,JF_CALENDAR,DO_CANCEL,1,1,Y,forms/xml/jf_calendar_fmb.xml,74
+inside a form,JF_CALENDAR,ITEM:CTL.BTN_MOVE.WHEN-BUTTON-PRESSED,JF_CALENDAR,DO_MOVE,1,1,Y,forms/xml/jf_calendar_fmb.xml,71
+inside a form,JF_CALENDAR,ITEM:CTL.BTN_NEXT_DAY.WHEN-BUTTON-PRESSED,JF_CALENDAR,MOVE_DAY,1,1,Y,forms/xml/jf_calendar_fmb.xml,42
+inside a form,JF_CALENDAR,ITEM:CTL.BTN_NEXT_WEEK.WHEN-BUTTON-PRESSED,JF_CALENDAR,MOVE_DAY,1,1,Y,forms/xml/jf_calendar_fmb.xml,45
+inside a form,JF_CALENDAR,ITEM:CTL.BTN_PREV_DAY.WHEN-BUTTON-PRESSED,JF_CALENDAR,MOVE_DAY,1,1,Y,forms/xml/jf_calendar_fmb.xml,36
+inside a form,JF_CALENDAR,ITEM:CTL.BTN_PREV_WEEK.WHEN-BUTTON-PRESSED,JF_CALENDAR,MOVE_DAY,1,1,Y,forms/xml/jf_calendar_fmb.xml,33
+inside a form,JF_CALENDAR,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,JF_CALENDAR,DO_BOOK,1,1,Y,forms/xml/jf_calendar_fmb.xml,68
+inside a form,JF_CALENDAR,ITEM:CTL.BTN_TODAY.WHEN-BUTTON-PRESSED,JF_CALENDAR,GO_TODAY,1,1,Y,forms/xml/jf_calendar_fmb.xml,39
+inside a form,JF_CALENDAR,ITEM:CTL.BTN_U_NEXT.WHEN-BUTTON-PRESSED,JF_CALENDAR,LOAD_UNSCH,1,1,Y,forms/xml/jf_calendar_fmb.xml,52
+inside a form,JF_CALENDAR,ITEM:CTL.BTN_U_PREV.WHEN-BUTTON-PRESSED,JF_CALENDAR,LOAD_UNSCH,1,1,Y,forms/xml/jf_calendar_fmb.xml,49
+inside a form,JF_CALENDAR,ITEM:CTL.CAL.WHEN-CUSTOM-ITEM-EVENT,JF_CALENDAR,FIND_ROOM,1,1,Y,forms/xml/jf_calendar_fmb.xml,59
+inside a form,JF_CALENDAR,ITEM:CTL.CAL.WHEN-CUSTOM-ITEM-EVENT,JF_CALENDAR,LOAD_DOCKET,1,1,Y,forms/xml/jf_calendar_fmb.xml,59
+inside a form,JF_CALENDAR,ITEM:CTL.CAL.WHEN-CUSTOM-ITEM-EVENT,JF_CALENDAR,PICK_BOOKING,1,1,Y,forms/xml/jf_calendar_fmb.xml,59
+inside a form,JF_CALENDAR,ITEM:CTL.CAL.WHEN-CUSTOM-ITEM-EVENT,JF_CALENDAR,PICK_TIME,1,1,Y,forms/xml/jf_calendar_fmb.xml,59
+inside a form,JF_CALENDAR,ITEM:CTL.ROOM.WHEN-LIST-CHANGED,JF_CALENDAR,LOAD_DOCKET,1,1,Y,forms/xml/jf_calendar_fmb.xml,30
+inside a form,JF_CALENDAR,LANE_OF,JF_CALENDAR,SHORT_ROOM,1,1,Y,forms/xml/jf_calendar_fmb.xml,133
+inside a form,JF_CALENDAR,LOAD_DOCKET,JF_CALENDAR,LANE_OF,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+inside a form,JF_CALENDAR,LOAD_DOCKET,JF_CALENDAR,LBL,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+inside a form,JF_CALENDAR,LOAD_DOCKET,JF_CALENDAR,LOAD_OPEN,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+inside a form,JF_CALENDAR,LOAD_DOCKET,JF_CALENDAR,ON_DOCKET_SELECT,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+inside a form,JF_CALENDAR,LOAD_DOCKET,JF_CALENDAR,SET_BEAN,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+inside a form,JF_CALENDAR,LOAD_DOCKET,JF_CALENDAR,SHORT_ROOM,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+inside a form,JF_CALENDAR,LOAD_DOCKET,JF_CALENDAR,SHOW_DAY,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+inside a form,JF_CALENDAR,LOAD_DOCKET,JF_CALENDAR,SHOW_ERR,1,1,Y,forms/xml/jf_calendar_fmb.xml,144
+inside a form,JF_CALENDAR,LOAD_DOCKET,JF_CALENDAR,TYPE_LBL,2,2,Y,forms/xml/jf_calendar_fmb.xml,144
+inside a form,JF_CALENDAR,LOAD_OPEN,JF_CALENDAR,REFRESH_MARKER,1,1,Y,forms/xml/jf_calendar_fmb.xml,138
+inside a form,JF_CALENDAR,LOAD_OPEN,JF_CALENDAR,SHOW_ERR,1,1,Y,forms/xml/jf_calendar_fmb.xml,138
+inside a form,JF_CALENDAR,LOAD_ROOMS,JF_CALENDAR,SHORT_ROOM,1,1,Y,forms/xml/jf_calendar_fmb.xml,143
+inside a form,JF_CALENDAR,LOAD_ROOMS,JF_CALENDAR,SHOW_ERR,1,1,Y,forms/xml/jf_calendar_fmb.xml,143
+inside a form,JF_CALENDAR,LOAD_UNSCH,JF_CALENDAR,LBL,1,1,Y,forms/xml/jf_calendar_fmb.xml,145
+inside a form,JF_CALENDAR,LOAD_UNSCH,JF_CALENDAR,ON_UNSCH_SELECT,1,1,Y,forms/xml/jf_calendar_fmb.xml,145
+inside a form,JF_CALENDAR,LOAD_UNSCH,JF_CALENDAR,SHOW_ERR,1,1,Y,forms/xml/jf_calendar_fmb.xml,145
+inside a form,JF_CALENDAR,LOAD_UNSCH,JF_CALENDAR,TYPE_LBL,1,1,Y,forms/xml/jf_calendar_fmb.xml,145
+inside a form,JF_CALENDAR,MOVE_DAY,JF_CALENDAR,LOAD_DOCKET,1,1,Y,forms/xml/jf_calendar_fmb.xml,146
+inside a form,JF_CALENDAR,ON_DOCKET_SELECT,JF_CALENDAR,FIND_ROOM,1,1,Y,forms/xml/jf_calendar_fmb.xml,141
+inside a form,JF_CALENDAR,ON_DOCKET_SELECT,JF_CALENDAR,LOAD_OPEN,1,1,Y,forms/xml/jf_calendar_fmb.xml,141
+inside a form,JF_CALENDAR,ON_DOCKET_SELECT,JF_CALENDAR,SHOW_ERR,1,1,Y,forms/xml/jf_calendar_fmb.xml,141
+inside a form,JF_CALENDAR,ON_UNSCH_SELECT,JF_CALENDAR,LOAD_OPEN,1,1,Y,forms/xml/jf_calendar_fmb.xml,142
+inside a form,JF_CALENDAR,ON_UNSCH_SELECT,JF_CALENDAR,SHOW_ERR,1,1,Y,forms/xml/jf_calendar_fmb.xml,142
+inside a form,JF_CALENDAR,PICK_BOOKING,JF_CALENDAR,ON_DOCKET_SELECT,1,1,Y,forms/xml/jf_calendar_fmb.xml,148
+inside a form,JF_CALENDAR,PICK_TIME,JF_CALENDAR,LOAD_OPEN,1,1,Y,forms/xml/jf_calendar_fmb.xml,140
+inside a form,JF_CALENDAR,PICK_TIME,JF_CALENDAR,ON_SLOT_PICK,1,1,Y,forms/xml/jf_calendar_fmb.xml,140
+inside a form,JF_CALENDAR,PICK_TIME,JF_CALENDAR,REFRESH_MARKER,1,1,Y,forms/xml/jf_calendar_fmb.xml,140
+inside a form,JF_CALENDAR,PICK_TIME,JF_CALENDAR,SHOW_ERR,1,1,Y,forms/xml/jf_calendar_fmb.xml,140
+inside a form,JF_CALENDAR,REFRESH_ALL,JF_CALENDAR,LOAD_DOCKET,1,1,Y,forms/xml/jf_calendar_fmb.xml,152
+inside a form,JF_CALENDAR,REFRESH_ALL,JF_CALENDAR,LOAD_UNSCH,1,1,Y,forms/xml/jf_calendar_fmb.xml,152
+inside a form,JF_CALENDAR,ROOM_LANE,JF_CALENDAR,SHORT_ROOM,1,1,Y,forms/xml/jf_calendar_fmb.xml,132
+inside a form,JF_CALENDAR,SET_BEAN,JF_CALENDAR,ROOM_LANE,1,1,Y,forms/xml/jf_calendar_fmb.xml,136
+inside a form,JF_CALENDAR,TYPE_LBL,JF_CALENDAR,LBL,1,1,Y,forms/xml/jf_calendar_fmb.xml,128
+inside a form,JF_CASE,BLOCK:CASES.WHEN-MOUSE-DOUBLECLICK,JF_CASE,LOAD_WORKSPACE,1,1,Y,forms/xml/jf_case_fmb.xml,77
+inside a form,JF_CASE,BLOCK:CASES.WHEN-MOUSE-DOUBLECLICK,JF_CASE,SHOW_SECTION,1,1,Y,forms/xml/jf_case_fmb.xml,77
+inside a form,JF_CASE,FORM:APP_REFRESH,JF_CASE,REFRESH_CASE,1,1,Y,forms/xml/jf_case_fmb.xml,88
+inside a form,JF_CASE,FORM:WHEN-NEW-FORM-INSTANCE,JF_CASE,CLEAR_WORKSPACE,1,1,Y,forms/xml/jf_case_fmb.xml,87
+inside a form,JF_CASE,FORM:WHEN-NEW-FORM-INSTANCE,JF_CASE,LOAD_MY_CASES,1,1,Y,forms/xml/jf_case_fmb.xml,87
+inside a form,JF_CASE,FORM:WHEN-NEW-FORM-INSTANCE,JF_CASE,LOAD_WORKSPACE,1,1,Y,forms/xml/jf_case_fmb.xml,87
+inside a form,JF_CASE,FORM:WHEN-NEW-FORM-INSTANCE,JF_CASE,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_case_fmb.xml,87
+inside a form,JF_CASE,FORM:WHEN-NEW-FORM-INSTANCE,JF_CASE,SHOW_SECTION,1,1,Y,forms/xml/jf_case_fmb.xml,87
+inside a form,JF_CASE,FORM:WHEN-NEW-FORM-INSTANCE,JF_CASE,STYLE_UI,1,1,Y,forms/xml/jf_case_fmb.xml,87
+inside a form,JF_CASE,ITEM:CTL.BTN_REFRESH.WHEN-BUTTON-PRESSED,JF_CASE,REFRESH_CASE,1,1,Y,forms/xml/jf_case_fmb.xml,36
+inside a form,JF_CASE,ITEM:CTL.BTN_TAB_ACTIVITY.WHEN-BUTTON-PRESSED,JF_CASE,SHOW_SECTION,1,1,Y,forms/xml/jf_case_fmb.xml,33
+inside a form,JF_CASE,ITEM:CTL.BTN_TAB_CASES.WHEN-BUTTON-PRESSED,JF_CASE,SHOW_SECTION,1,1,Y,forms/xml/jf_case_fmb.xml,30
+inside a form,JF_CASE,ITEM:CTL.BTN_TAB_OVERVIEW.WHEN-BUTTON-PRESSED,JF_CASE,SHOW_SECTION,1,1,Y,forms/xml/jf_case_fmb.xml,27
+inside a form,JF_CASE,ITEM:CTL.BTN_USE_CASE.WHEN-BUTTON-PRESSED,JF_CASE,LOAD_WORKSPACE,1,1,Y,forms/xml/jf_case_fmb.xml,44
+inside a form,JF_CASE,ITEM:CTL.BTN_USE_CASE.WHEN-BUTTON-PRESSED,JF_CASE,SHOW_SECTION,1,1,Y,forms/xml/jf_case_fmb.xml,44
+inside a form,JF_CASE,ITEM:CTL.KPI.WHEN-CUSTOM-ITEM-EVENT,JF_CASE,SHOW_SECTION,2,2,Y,forms/xml/jf_case_fmb.xml,22
+inside a form,JF_CASE,LOAD_WORKSPACE,JF_CASE,CLEAR_WORKSPACE,2,2,Y,forms/xml/jf_case_fmb.xml,84
+inside a form,JF_CASE,REFRESH_CASE,JF_CASE,CLEAR_WORKSPACE,1,1,Y,forms/xml/jf_case_fmb.xml,86
+inside a form,JF_CASE,REFRESH_CASE,JF_CASE,LOAD_MY_CASES,1,1,Y,forms/xml/jf_case_fmb.xml,86
+inside a form,JF_CASE,REFRESH_CASE,JF_CASE,LOAD_WORKSPACE,1,1,Y,forms/xml/jf_case_fmb.xml,86
+inside a form,JF_CASE,REFRESH_CASE,JF_CASE,SHOW_SECTION,1,1,Y,forms/xml/jf_case_fmb.xml,86
+inside a form,JF_DOCUMENTS,ADD_DOCUMENT,JF_DOCUMENTS,CLEAR_ADD,1,1,Y,forms/xml/jf_documents_fmb.xml,154
+inside a form,JF_DOCUMENTS,ADD_DOCUMENT,JF_DOCUMENTS,DO_SAVE,1,1,Y,forms/xml/jf_documents_fmb.xml,154
+inside a form,JF_DOCUMENTS,ADD_DOCUMENT,JF_DOCUMENTS,LOAD_DOCS,1,1,Y,forms/xml/jf_documents_fmb.xml,154
+inside a form,JF_DOCUMENTS,ADD_DOCUMENT,JF_DOCUMENTS,PLAIN_ERR,1,1,Y,forms/xml/jf_documents_fmb.xml,154
+inside a form,JF_DOCUMENTS,ADD_DOCUMENT,JF_DOCUMENTS,SHOW_SECTION,1,1,Y,forms/xml/jf_documents_fmb.xml,154
+inside a form,JF_DOCUMENTS,BLOCK:DOCS.WHEN-NEW-RECORD-INSTANCE,JF_DOCUMENTS,SCHEDULE_VERSIONS,1,1,Y,forms/xml/jf_documents_fmb.xml,127
+inside a form,JF_DOCUMENTS,BLOCK:DOCS.WHEN-NEW-RECORD-INSTANCE,JF_DOCUMENTS,SHOW_DOC_DETAIL,1,1,Y,forms/xml/jf_documents_fmb.xml,127
+inside a form,JF_DOCUMENTS,BLOCK:VERS.WHEN-NEW-RECORD-INSTANCE,JF_DOCUMENTS,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_documents_fmb.xml,138
+inside a form,JF_DOCUMENTS,CHECK_CONTENT,JF_DOCUMENTS,DO_SAVE,1,1,Y,forms/xml/jf_documents_fmb.xml,151
+inside a form,JF_DOCUMENTS,CHECK_CONTENT,JF_DOCUMENTS,PLAIN_ERR,1,1,Y,forms/xml/jf_documents_fmb.xml,151
+inside a form,JF_DOCUMENTS,DO_SAVE,JF_DOCUMENTS,PLAIN_ERR,1,1,Y,forms/xml/jf_documents_fmb.xml,143
+inside a form,JF_DOCUMENTS,FILL_DOCS,JF_DOCUMENTS,NICE,2,2,Y,forms/xml/jf_documents_fmb.xml,147
+inside a form,JF_DOCUMENTS,FILL_DOCS,JF_DOCUMENTS,SHOW_DOC_DETAIL,1,1,Y,forms/xml/jf_documents_fmb.xml,147
+inside a form,JF_DOCUMENTS,FILL_DOCS,JF_DOCUMENTS,TIER_WORD,2,2,Y,forms/xml/jf_documents_fmb.xml,147
+inside a form,JF_DOCUMENTS,FORM:APP_REFRESH,JF_DOCUMENTS,REFRESH_ALL,1,1,Y,forms/xml/jf_documents_fmb.xml,158
+inside a form,JF_DOCUMENTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_DOCUMENTS,LOAD_DOCS,1,1,Y,forms/xml/jf_documents_fmb.xml,157
+inside a form,JF_DOCUMENTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_DOCUMENTS,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_documents_fmb.xml,157
+inside a form,JF_DOCUMENTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_DOCUMENTS,STYLE_UI,1,1,Y,forms/xml/jf_documents_fmb.xml,157
+inside a form,JF_DOCUMENTS,FORM:WHEN-TIMER-EXPIRED,JF_DOCUMENTS,LOAD_VERSIONS,1,1,Y,forms/xml/jf_documents_fmb.xml,156
+inside a form,JF_DOCUMENTS,ITEM:CTL.BTN_ADD_CLEAR.WHEN-BUTTON-PRESSED,JF_DOCUMENTS,CLEAR_ADD,1,1,Y,forms/xml/jf_documents_fmb.xml,76
+inside a form,JF_DOCUMENTS,ITEM:CTL.BTN_ADD_GO.WHEN-BUTTON-PRESSED,JF_DOCUMENTS,ADD_DOCUMENT,1,1,Y,forms/xml/jf_documents_fmb.xml,79
+inside a form,JF_DOCUMENTS,ITEM:CTL.BTN_CHECK.WHEN-BUTTON-PRESSED,JF_DOCUMENTS,CHECK_CONTENT,1,1,Y,forms/xml/jf_documents_fmb.xml,43
+inside a form,JF_DOCUMENTS,ITEM:CTL.BTN_NEXT.WHEN-BUTTON-PRESSED,JF_DOCUMENTS,LOAD_DOCS,1,1,Y,forms/xml/jf_documents_fmb.xml,31
+inside a form,JF_DOCUMENTS,ITEM:CTL.BTN_PREV.WHEN-BUTTON-PRESSED,JF_DOCUMENTS,LOAD_DOCS,1,1,Y,forms/xml/jf_documents_fmb.xml,28
+inside a form,JF_DOCUMENTS,ITEM:CTL.BTN_REFRESH.WHEN-BUTTON-PRESSED,JF_DOCUMENTS,LOAD_DOCS,1,1,Y,forms/xml/jf_documents_fmb.xml,34
+inside a form,JF_DOCUMENTS,ITEM:CTL.BTN_RELEASE.WHEN-BUTTON-PRESSED,JF_DOCUMENTS,RELEASE_VERSION,1,1,Y,forms/xml/jf_documents_fmb.xml,60
+inside a form,JF_DOCUMENTS,ITEM:CTL.BTN_TAB_ADD.WHEN-BUTTON-PRESSED,JF_DOCUMENTS,SHOW_SECTION,1,1,Y,forms/xml/jf_documents_fmb.xml,21
+inside a form,JF_DOCUMENTS,ITEM:CTL.BTN_TAB_DOCS.WHEN-BUTTON-PRESSED,JF_DOCUMENTS,SHOW_SECTION,1,1,Y,forms/xml/jf_documents_fmb.xml,18
+inside a form,JF_DOCUMENTS,LOAD_DOCS,JF_DOCUMENTS,FILL_DOCS,1,1,Y,forms/xml/jf_documents_fmb.xml,148
+inside a form,JF_DOCUMENTS,LOAD_DOCS,JF_DOCUMENTS,LOAD_VERSIONS,1,1,Y,forms/xml/jf_documents_fmb.xml,148
+inside a form,JF_DOCUMENTS,LOAD_DOCS,JF_DOCUMENTS,PLAIN_ERR,1,1,Y,forms/xml/jf_documents_fmb.xml,148
+inside a form,JF_DOCUMENTS,LOAD_VERSIONS,JF_DOCUMENTS,FILL_VERS,1,1,Y,forms/xml/jf_documents_fmb.xml,150
+inside a form,JF_DOCUMENTS,LOAD_VERSIONS,JF_DOCUMENTS,PLAIN_ERR,1,1,Y,forms/xml/jf_documents_fmb.xml,150
+inside a form,JF_DOCUMENTS,REFRESH_ALL,JF_DOCUMENTS,LOAD_DOCS,1,1,Y,forms/xml/jf_documents_fmb.xml,155
+inside a form,JF_DOCUMENTS,RELEASE_VERSION,JF_DOCUMENTS,DO_SAVE,1,1,Y,forms/xml/jf_documents_fmb.xml,152
+inside a form,JF_DOCUMENTS,RELEASE_VERSION,JF_DOCUMENTS,PLAIN_ERR,1,1,Y,forms/xml/jf_documents_fmb.xml,152
+inside a form,JF_DOCUMENTS,TIER_WORD,JF_DOCUMENTS,NICE,1,1,Y,forms/xml/jf_documents_fmb.xml,141
+inside a form,JF_HEARING,BLOCK:HRG.WHEN-NEW-RECORD-INSTANCE,JF_HEARING,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_hearing_fmb.xml,142
+inside a form,JF_HEARING,BLOCK:HRG.WHEN-NEW-RECORD-INSTANCE,JF_HEARING,SHOW_HEARING,1,1,Y,forms/xml/jf_hearing_fmb.xml,142
+inside a form,JF_HEARING,DO_ADJOURN,JF_HEARING,COMMIT_NOW,1,1,Y,forms/xml/jf_hearing_fmb.xml,159
+inside a form,JF_HEARING,DO_ADJOURN,JF_HEARING,LOAD_LIST,1,1,Y,forms/xml/jf_hearing_fmb.xml,159
+inside a form,JF_HEARING,DO_ADJOURN,JF_HEARING,SHOW_ERR,1,1,Y,forms/xml/jf_hearing_fmb.xml,159
+inside a form,JF_HEARING,DO_CLOSE,JF_HEARING,COMMIT_NOW,1,1,Y,forms/xml/jf_hearing_fmb.xml,161
+inside a form,JF_HEARING,DO_CLOSE,JF_HEARING,LOAD_LIST,1,1,Y,forms/xml/jf_hearing_fmb.xml,161
+inside a form,JF_HEARING,DO_CLOSE,JF_HEARING,SHOW_ERR,1,1,Y,forms/xml/jf_hearing_fmb.xml,161
+inside a form,JF_HEARING,DO_DISPOSITION,JF_HEARING,COMMIT_NOW,1,1,Y,forms/xml/jf_hearing_fmb.xml,160
+inside a form,JF_HEARING,DO_DISPOSITION,JF_HEARING,SHOW_ERR,1,1,Y,forms/xml/jf_hearing_fmb.xml,160
+inside a form,JF_HEARING,DO_DISPOSITION,JF_HEARING,SHOW_HEARING,1,1,Y,forms/xml/jf_hearing_fmb.xml,160
+inside a form,JF_HEARING,DO_OUTCOME,JF_HEARING,COMMIT_NOW,1,1,Y,forms/xml/jf_hearing_fmb.xml,158
+inside a form,JF_HEARING,DO_OUTCOME,JF_HEARING,LOAD_LIST,1,1,Y,forms/xml/jf_hearing_fmb.xml,158
+inside a form,JF_HEARING,DO_OUTCOME,JF_HEARING,SHOW_ERR,1,1,Y,forms/xml/jf_hearing_fmb.xml,158
+inside a form,JF_HEARING,FIND_FILE,JF_HEARING,LBL,1,1,Y,forms/xml/jf_hearing_fmb.xml,152
+inside a form,JF_HEARING,FIND_FILE,JF_HEARING,SHOW_ERR,1,1,Y,forms/xml/jf_hearing_fmb.xml,152
+inside a form,JF_HEARING,FORM:APP_REFRESH,JF_HEARING,REFRESH_ALL,1,1,Y,forms/xml/jf_hearing_fmb.xml,164
+inside a form,JF_HEARING,FORM:WHEN-NEW-FORM-INSTANCE,JF_HEARING,LOAD_LIST,1,1,Y,forms/xml/jf_hearing_fmb.xml,163
+inside a form,JF_HEARING,FORM:WHEN-NEW-FORM-INSTANCE,JF_HEARING,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_hearing_fmb.xml,163
+inside a form,JF_HEARING,FORM:WHEN-NEW-FORM-INSTANCE,JF_HEARING,STYLE_UI,1,1,Y,forms/xml/jf_hearing_fmb.xml,163
+inside a form,JF_HEARING,FORM:WHEN-NEW-FORM-INSTANCE,JF_HEARING,TAB_COLORS,1,1,Y,forms/xml/jf_hearing_fmb.xml,163
+inside a form,JF_HEARING,ITEM:CTL.BTN_ADJOURN.WHEN-BUTTON-PRESSED,JF_HEARING,DO_ADJOURN,1,1,Y,forms/xml/jf_hearing_fmb.xml,79
+inside a form,JF_HEARING,ITEM:CTL.BTN_CLOSE.WHEN-BUTTON-PRESSED,JF_HEARING,DO_CLOSE,1,1,Y,forms/xml/jf_hearing_fmb.xml,104
+inside a form,JF_HEARING,ITEM:CTL.BTN_DISP.WHEN-BUTTON-PRESSED,JF_HEARING,DO_DISPOSITION,1,1,Y,forms/xml/jf_hearing_fmb.xml,96
+inside a form,JF_HEARING,ITEM:CTL.BTN_NEXT_FN.WHEN-BUTTON-PRESSED,JF_HEARING,MOVE_RANGE,1,1,Y,forms/xml/jf_hearing_fmb.xml,27
+inside a form,JF_HEARING,ITEM:CTL.BTN_PREV_FN.WHEN-BUTTON-PRESSED,JF_HEARING,MOVE_RANGE,1,1,Y,forms/xml/jf_hearing_fmb.xml,24
+inside a form,JF_HEARING,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,JF_HEARING,DO_OUTCOME,1,1,Y,forms/xml/jf_hearing_fmb.xml,70
+inside a form,JF_HEARING,ITEM:CTL.BTN_REFRESH.WHEN-BUTTON-PRESSED,JF_HEARING,LOAD_LIST,1,1,Y,forms/xml/jf_hearing_fmb.xml,30
+inside a form,JF_HEARING,ITEM:CTL.BTN_TAB_ADJ.WHEN-BUTTON-PRESSED,JF_HEARING,SHOW_SECTION,1,1,Y,forms/xml/jf_hearing_fmb.xml,46
+inside a form,JF_HEARING,ITEM:CTL.BTN_TAB_CLOSE.WHEN-BUTTON-PRESSED,JF_HEARING,SHOW_SECTION,1,1,Y,forms/xml/jf_hearing_fmb.xml,52
+inside a form,JF_HEARING,ITEM:CTL.BTN_TAB_CNT.WHEN-BUTTON-PRESSED,JF_HEARING,SHOW_SECTION,1,1,Y,forms/xml/jf_hearing_fmb.xml,49
+inside a form,JF_HEARING,ITEM:CTL.BTN_TAB_HIST.WHEN-BUTTON-PRESSED,JF_HEARING,SHOW_SECTION,1,1,Y,forms/xml/jf_hearing_fmb.xml,40
+inside a form,JF_HEARING,ITEM:CTL.BTN_TAB_OUT.WHEN-BUTTON-PRESSED,JF_HEARING,SHOW_SECTION,1,1,Y,forms/xml/jf_hearing_fmb.xml,43
+inside a form,JF_HEARING,LOAD_CHARGES,JF_HEARING,LBL,2,2,Y,forms/xml/jf_hearing_fmb.xml,151
+inside a form,JF_HEARING,LOAD_CHARGES,JF_HEARING,SHOW_ERR,1,1,Y,forms/xml/jf_hearing_fmb.xml,151
+inside a form,JF_HEARING,LOAD_HISTORY,JF_HEARING,LBL,1,1,Y,forms/xml/jf_hearing_fmb.xml,150
+inside a form,JF_HEARING,LOAD_HISTORY,JF_HEARING,SHOW_ERR,1,1,Y,forms/xml/jf_hearing_fmb.xml,150
+inside a form,JF_HEARING,LOAD_LIST,JF_HEARING,LBL,2,2,Y,forms/xml/jf_hearing_fmb.xml,155
+inside a form,JF_HEARING,LOAD_LIST,JF_HEARING,SHOW_ERR,1,1,Y,forms/xml/jf_hearing_fmb.xml,155
+inside a form,JF_HEARING,LOAD_LIST,JF_HEARING,SHOW_HEARING,1,1,Y,forms/xml/jf_hearing_fmb.xml,155
+inside a form,JF_HEARING,LOAD_LIST,JF_HEARING,SHOW_RANGE,1,1,Y,forms/xml/jf_hearing_fmb.xml,155
+inside a form,JF_HEARING,LOAD_LIST,JF_HEARING,TYPE_LBL,2,2,Y,forms/xml/jf_hearing_fmb.xml,155
+inside a form,JF_HEARING,MOVE_RANGE,JF_HEARING,LOAD_LIST,1,1,Y,forms/xml/jf_hearing_fmb.xml,156
+inside a form,JF_HEARING,OUT_LBL,JF_HEARING,LBL,1,1,Y,forms/xml/jf_hearing_fmb.xml,146
+inside a form,JF_HEARING,REFRESH_ALL,JF_HEARING,LOAD_LIST,1,1,Y,forms/xml/jf_hearing_fmb.xml,162
+inside a form,JF_HEARING,SHOW_HEARING,JF_HEARING,FIND_FILE,1,1,Y,forms/xml/jf_hearing_fmb.xml,153
+inside a form,JF_HEARING,SHOW_HEARING,JF_HEARING,LBL,1,1,Y,forms/xml/jf_hearing_fmb.xml,153
+inside a form,JF_HEARING,SHOW_HEARING,JF_HEARING,LOAD_CHARGES,1,1,Y,forms/xml/jf_hearing_fmb.xml,153
+inside a form,JF_HEARING,SHOW_HEARING,JF_HEARING,LOAD_HISTORY,1,1,Y,forms/xml/jf_hearing_fmb.xml,153
+inside a form,JF_HEARING,SHOW_HEARING,JF_HEARING,OUT_LBL,1,1,Y,forms/xml/jf_hearing_fmb.xml,153
+inside a form,JF_HEARING,SHOW_HEARING,JF_HEARING,SHOW_ERR,1,1,Y,forms/xml/jf_hearing_fmb.xml,153
+inside a form,JF_HEARING,SHOW_HEARING,JF_HEARING,TYPE_LBL,1,1,Y,forms/xml/jf_hearing_fmb.xml,153
+inside a form,JF_HEARING,SHOW_SECTION,JF_HEARING,TAB_COLORS,1,1,Y,forms/xml/jf_hearing_fmb.xml,157
+inside a form,JF_HEARING,TYPE_LBL,JF_HEARING,LBL,1,1,Y,forms/xml/jf_hearing_fmb.xml,145
+inside a form,JF_HOME,FORM:APP_REFRESH,JF_HOME,LOAD_DASHBOARD,1,1,Y,forms/xml/jf_home_fmb.xml,54
+inside a form,JF_HOME,FORM:WHEN-NEW-FORM-INSTANCE,JF_HOME,LOAD_DASHBOARD,1,1,Y,forms/xml/jf_home_fmb.xml,53
+inside a form,JF_HOME,FORM:WHEN-NEW-FORM-INSTANCE,JF_HOME,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_home_fmb.xml,53
+inside a form,JF_HOME,FORM:WHEN-NEW-FORM-INSTANCE,JF_HOME,STYLE_UI,1,1,Y,forms/xml/jf_home_fmb.xml,53
+inside a form,JF_HOME,ITEM:CTL.BTN_REFRESH.WHEN-BUTTON-PRESSED,JF_HOME,LOAD_DASHBOARD,1,1,Y,forms/xml/jf_home_fmb.xml,21
+inside a form,JF_INTAKE,BLOCK:INT.WHEN-NEW-RECORD-INSTANCE,JF_INTAKE,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_intake_fmb.xml,83
+inside a form,JF_INTAKE,BLOCK:INT.WHEN-NEW-RECORD-INSTANCE,JF_INTAKE,SHOW_INT_DETAIL,1,1,Y,forms/xml/jf_intake_fmb.xml,83
+inside a form,JF_INTAKE,DO_RETURN,JF_INTAKE,COMMIT_NOW,1,1,Y,forms/xml/jf_intake_fmb.xml,95
+inside a form,JF_INTAKE,DO_RETURN,JF_INTAKE,LOAD_INTAKE,1,1,Y,forms/xml/jf_intake_fmb.xml,95
+inside a form,JF_INTAKE,DO_RETURN,JF_INTAKE,NEW_KEY,1,1,Y,forms/xml/jf_intake_fmb.xml,95
+inside a form,JF_INTAKE,DO_RETURN,JF_INTAKE,SHOW_ERR,1,1,Y,forms/xml/jf_intake_fmb.xml,95
+inside a form,JF_INTAKE,DO_ROUTE,JF_INTAKE,COMMIT_NOW,1,1,Y,forms/xml/jf_intake_fmb.xml,96
+inside a form,JF_INTAKE,DO_ROUTE,JF_INTAKE,LOAD_INTAKE,1,1,Y,forms/xml/jf_intake_fmb.xml,96
+inside a form,JF_INTAKE,DO_ROUTE,JF_INTAKE,SHOW_ERR,1,1,Y,forms/xml/jf_intake_fmb.xml,96
+inside a form,JF_INTAKE,DO_TRIAGE,JF_INTAKE,COMMIT_NOW,1,1,Y,forms/xml/jf_intake_fmb.xml,94
+inside a form,JF_INTAKE,DO_TRIAGE,JF_INTAKE,LOAD_INTAKE,1,1,Y,forms/xml/jf_intake_fmb.xml,94
+inside a form,JF_INTAKE,DO_TRIAGE,JF_INTAKE,SHOW_ERR,1,1,Y,forms/xml/jf_intake_fmb.xml,94
+inside a form,JF_INTAKE,FORM:APP_REFRESH,JF_INTAKE,LOAD_INTAKE,1,1,Y,forms/xml/jf_intake_fmb.xml,98
+inside a form,JF_INTAKE,FORM:WHEN-NEW-FORM-INSTANCE,JF_INTAKE,LOAD_COUNSEL,1,1,Y,forms/xml/jf_intake_fmb.xml,97
+inside a form,JF_INTAKE,FORM:WHEN-NEW-FORM-INSTANCE,JF_INTAKE,LOAD_INTAKE,1,1,Y,forms/xml/jf_intake_fmb.xml,97
+inside a form,JF_INTAKE,FORM:WHEN-NEW-FORM-INSTANCE,JF_INTAKE,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_intake_fmb.xml,97
+inside a form,JF_INTAKE,FORM:WHEN-NEW-FORM-INSTANCE,JF_INTAKE,STYLE_UI,1,1,Y,forms/xml/jf_intake_fmb.xml,97
+inside a form,JF_INTAKE,ITEM:CTL.BTN_I_NEXT.WHEN-BUTTON-PRESSED,JF_INTAKE,LOAD_INTAKE,1,1,Y,forms/xml/jf_intake_fmb.xml,25
+inside a form,JF_INTAKE,ITEM:CTL.BTN_I_PREV.WHEN-BUTTON-PRESSED,JF_INTAKE,LOAD_INTAKE,1,1,Y,forms/xml/jf_intake_fmb.xml,22
+inside a form,JF_INTAKE,ITEM:CTL.BTN_I_REFRESH.WHEN-BUTTON-PRESSED,JF_INTAKE,LOAD_INTAKE,1,1,Y,forms/xml/jf_intake_fmb.xml,28
+inside a form,JF_INTAKE,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,JF_INTAKE,DO_ROUTE,1,1,Y,forms/xml/jf_intake_fmb.xml,54
+inside a form,JF_INTAKE,ITEM:CTL.BTN_RETURN.WHEN-BUTTON-PRESSED,JF_INTAKE,DO_RETURN,1,1,Y,forms/xml/jf_intake_fmb.xml,51
+inside a form,JF_INTAKE,ITEM:CTL.BTN_TRIAGE.WHEN-BUTTON-PRESSED,JF_INTAKE,DO_TRIAGE,1,1,Y,forms/xml/jf_intake_fmb.xml,41
+inside a form,JF_INTAKE,LOAD_ALLEG,JF_INTAKE,SHOW_ERR,1,1,Y,forms/xml/jf_intake_fmb.xml,90
+inside a form,JF_INTAKE,LOAD_COUNSEL,JF_INTAKE,SHOW_ERR,1,1,Y,forms/xml/jf_intake_fmb.xml,93
+inside a form,JF_INTAKE,LOAD_INTAKE,JF_INTAKE,LBL,1,1,Y,forms/xml/jf_intake_fmb.xml,92
+inside a form,JF_INTAKE,LOAD_INTAKE,JF_INTAKE,SHOW_ERR,1,1,Y,forms/xml/jf_intake_fmb.xml,92
+inside a form,JF_INTAKE,LOAD_INTAKE,JF_INTAKE,SHOW_INT_DETAIL,1,1,Y,forms/xml/jf_intake_fmb.xml,92
+inside a form,JF_INTAKE,LOAD_INTAKE,JF_INTAKE,TIER_WORD,1,1,Y,forms/xml/jf_intake_fmb.xml,92
+inside a form,JF_INTAKE,SHOW_INT_DETAIL,JF_INTAKE,LBL,2,2,Y,forms/xml/jf_intake_fmb.xml,91
+inside a form,JF_INTAKE,SHOW_INT_DETAIL,JF_INTAKE,LOAD_ALLEG,1,1,Y,forms/xml/jf_intake_fmb.xml,91
+inside a form,JF_INTAKE,SHOW_INT_DETAIL,JF_INTAKE,SHOW_ERR,1,1,Y,forms/xml/jf_intake_fmb.xml,91
+inside a form,JF_INTAKE,TIER_WORD,JF_INTAKE,LBL,1,1,Y,forms/xml/jf_intake_fmb.xml,86
+inside a form,JF_POLICE_REPORT,BLOCK:INV.WHEN-NEW-RECORD-INSTANCE,JF_POLICE_REPORT,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_police_report_fmb.xml,135
+inside a form,JF_POLICE_REPORT,BLOCK:INV.WHEN-NEW-RECORD-INSTANCE,JF_POLICE_REPORT,SHOW_INV_DETAIL,1,1,Y,forms/xml/jf_police_report_fmb.xml,135
+inside a form,JF_POLICE_REPORT,BLOCK:IRQ.WHEN-NEW-RECORD-INSTANCE,JF_POLICE_REPORT,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_police_report_fmb.xml,143
+inside a form,JF_POLICE_REPORT,BLOCK:IRQ.WHEN-NEW-RECORD-INSTANCE,JF_POLICE_REPORT,SHOW_IRQ_DETAIL,1,1,Y,forms/xml/jf_police_report_fmb.xml,143
+inside a form,JF_POLICE_REPORT,DO_ADD_ALLEG,JF_POLICE_REPORT,COMMIT_NOW,1,1,Y,forms/xml/jf_police_report_fmb.xml,163
+inside a form,JF_POLICE_REPORT,DO_ADD_ALLEG,JF_POLICE_REPORT,LOAD_ALLEG,1,1,Y,forms/xml/jf_police_report_fmb.xml,163
+inside a form,JF_POLICE_REPORT,DO_ADD_ALLEG,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,163
+inside a form,JF_POLICE_REPORT,DO_CERTIFY,JF_POLICE_REPORT,COMMIT_NOW,1,1,Y,forms/xml/jf_police_report_fmb.xml,161
+inside a form,JF_POLICE_REPORT,DO_CERTIFY,JF_POLICE_REPORT,LOAD_INV,1,1,Y,forms/xml/jf_police_report_fmb.xml,161
+inside a form,JF_POLICE_REPORT,DO_CERTIFY,JF_POLICE_REPORT,NEW_KEY,1,1,Y,forms/xml/jf_police_report_fmb.xml,161
+inside a form,JF_POLICE_REPORT,DO_CERTIFY,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,161
+inside a form,JF_POLICE_REPORT,DO_RESPOND,JF_POLICE_REPORT,COMMIT_NOW,1,1,Y,forms/xml/jf_police_report_fmb.xml,164
+inside a form,JF_POLICE_REPORT,DO_RESPOND,JF_POLICE_REPORT,LOAD_IRQ,1,1,Y,forms/xml/jf_police_report_fmb.xml,164
+inside a form,JF_POLICE_REPORT,DO_RESPOND,JF_POLICE_REPORT,NEW_KEY,1,1,Y,forms/xml/jf_police_report_fmb.xml,164
+inside a form,JF_POLICE_REPORT,DO_RESPOND,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,164
+inside a form,JF_POLICE_REPORT,DO_RETURN,JF_POLICE_REPORT,COMMIT_NOW,1,1,Y,forms/xml/jf_police_report_fmb.xml,162
+inside a form,JF_POLICE_REPORT,DO_RETURN,JF_POLICE_REPORT,LOAD_INV,1,1,Y,forms/xml/jf_police_report_fmb.xml,162
+inside a form,JF_POLICE_REPORT,DO_RETURN,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,162
+inside a form,JF_POLICE_REPORT,DO_SAVE_DRAFT,JF_POLICE_REPORT,COMMIT_NOW,1,1,Y,forms/xml/jf_police_report_fmb.xml,159
+inside a form,JF_POLICE_REPORT,DO_SAVE_DRAFT,JF_POLICE_REPORT,LOAD_INV,1,1,Y,forms/xml/jf_police_report_fmb.xml,159
+inside a form,JF_POLICE_REPORT,DO_SAVE_DRAFT,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,159
+inside a form,JF_POLICE_REPORT,DO_START,JF_POLICE_REPORT,COMMIT_NOW,1,1,Y,forms/xml/jf_police_report_fmb.xml,166
+inside a form,JF_POLICE_REPORT,DO_START,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,166
+inside a form,JF_POLICE_REPORT,DO_START,JF_POLICE_REPORT,SHOW_SECTION,1,1,Y,forms/xml/jf_police_report_fmb.xml,166
+inside a form,JF_POLICE_REPORT,DO_UNIT_REVIEW,JF_POLICE_REPORT,COMMIT_NOW,1,1,Y,forms/xml/jf_police_report_fmb.xml,160
+inside a form,JF_POLICE_REPORT,DO_UNIT_REVIEW,JF_POLICE_REPORT,LOAD_INV,1,1,Y,forms/xml/jf_police_report_fmb.xml,160
+inside a form,JF_POLICE_REPORT,DO_UNIT_REVIEW,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,160
+inside a form,JF_POLICE_REPORT,FORM:APP_REFRESH,JF_POLICE_REPORT,REFRESH_ALL,1,1,Y,forms/xml/jf_police_report_fmb.xml,169
+inside a form,JF_POLICE_REPORT,FORM:WHEN-NEW-FORM-INSTANCE,JF_POLICE_REPORT,LOAD_INV,1,1,Y,forms/xml/jf_police_report_fmb.xml,168
+inside a form,JF_POLICE_REPORT,FORM:WHEN-NEW-FORM-INSTANCE,JF_POLICE_REPORT,LOAD_PARTIES,1,1,Y,forms/xml/jf_police_report_fmb.xml,168
+inside a form,JF_POLICE_REPORT,FORM:WHEN-NEW-FORM-INSTANCE,JF_POLICE_REPORT,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_police_report_fmb.xml,168
+inside a form,JF_POLICE_REPORT,FORM:WHEN-NEW-FORM-INSTANCE,JF_POLICE_REPORT,STYLE_UI,1,1,Y,forms/xml/jf_police_report_fmb.xml,168
+inside a form,JF_POLICE_REPORT,FORM:WHEN-NEW-FORM-INSTANCE,JF_POLICE_REPORT,TAB_COLORS,1,1,Y,forms/xml/jf_police_report_fmb.xml,168
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_ADD_ALG.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,DO_ADD_ALLEG,1,1,Y,forms/xml/jf_police_report_fmb.xml,81
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_CERTIFY.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,DO_CERTIFY,1,1,Y,forms/xml/jf_police_report_fmb.xml,62
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_I_NEXT.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,LOAD_INV,1,1,Y,forms/xml/jf_police_report_fmb.xml,37
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_I_PREV.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,LOAD_INV,1,1,Y,forms/xml/jf_police_report_fmb.xml,34
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_I_REFRESH.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,LOAD_INV,1,1,Y,forms/xml/jf_police_report_fmb.xml,40
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_RESPOND.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,DO_RESPOND,1,1,Y,forms/xml/jf_police_report_fmb.xml,87
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_RETURN.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,DO_RETURN,1,1,Y,forms/xml/jf_police_report_fmb.xml,65
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_SAVE_DRAFT.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,DO_SAVE_DRAFT,1,1,Y,forms/xml/jf_police_report_fmb.xml,56
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_START.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,DO_START,1,1,Y,forms/xml/jf_police_report_fmb.xml,110
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_TAB_INV.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,SHOW_SECTION,1,1,Y,forms/xml/jf_police_report_fmb.xml,24
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_TAB_NEW.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,SHOW_SECTION,1,1,Y,forms/xml/jf_police_report_fmb.xml,30
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_TAB_REQ.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,SHOW_SECTION,1,1,Y,forms/xml/jf_police_report_fmb.xml,27
+inside a form,JF_POLICE_REPORT,ITEM:CTL.BTN_UNIT_REV.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,DO_UNIT_REVIEW,1,1,Y,forms/xml/jf_police_report_fmb.xml,59
+inside a form,JF_POLICE_REPORT,LOAD_ALLEG,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,151
+inside a form,JF_POLICE_REPORT,LOAD_INV,JF_POLICE_REPORT,LBL,2,2,Y,forms/xml/jf_police_report_fmb.xml,155
+inside a form,JF_POLICE_REPORT,LOAD_INV,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,155
+inside a form,JF_POLICE_REPORT,LOAD_INV,JF_POLICE_REPORT,SHOW_INV_DETAIL,1,1,Y,forms/xml/jf_police_report_fmb.xml,155
+inside a form,JF_POLICE_REPORT,LOAD_INV,JF_POLICE_REPORT,STATUS_VA,1,1,Y,forms/xml/jf_police_report_fmb.xml,155
+inside a form,JF_POLICE_REPORT,LOAD_INV,JF_POLICE_REPORT,TIER_WORD,1,1,Y,forms/xml/jf_police_report_fmb.xml,155
+inside a form,JF_POLICE_REPORT,LOAD_IRQ,JF_POLICE_REPORT,LBL,1,1,Y,forms/xml/jf_police_report_fmb.xml,157
+inside a form,JF_POLICE_REPORT,LOAD_IRQ,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,157
+inside a form,JF_POLICE_REPORT,LOAD_IRQ,JF_POLICE_REPORT,SHOW_IRQ_DETAIL,1,1,Y,forms/xml/jf_police_report_fmb.xml,157
+inside a form,JF_POLICE_REPORT,LOAD_PARTIES,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,158
+inside a form,JF_POLICE_REPORT,REFRESH_ALL,JF_POLICE_REPORT,LOAD_INV,1,1,Y,forms/xml/jf_police_report_fmb.xml,167
+inside a form,JF_POLICE_REPORT,REFRESH_ALL,JF_POLICE_REPORT,LOAD_IRQ,1,1,Y,forms/xml/jf_police_report_fmb.xml,167
+inside a form,JF_POLICE_REPORT,SHOW_INV_DETAIL,JF_POLICE_REPORT,LBL,1,1,Y,forms/xml/jf_police_report_fmb.xml,153
+inside a form,JF_POLICE_REPORT,SHOW_INV_DETAIL,JF_POLICE_REPORT,LOAD_ALLEG,1,1,Y,forms/xml/jf_police_report_fmb.xml,153
+inside a form,JF_POLICE_REPORT,SHOW_INV_DETAIL,JF_POLICE_REPORT,SET_BAR,1,1,Y,forms/xml/jf_police_report_fmb.xml,153
+inside a form,JF_POLICE_REPORT,SHOW_INV_DETAIL,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,153
+inside a form,JF_POLICE_REPORT,SHOW_IRQ_DETAIL,JF_POLICE_REPORT,LBL,1,1,Y,forms/xml/jf_police_report_fmb.xml,156
+inside a form,JF_POLICE_REPORT,SHOW_IRQ_DETAIL,JF_POLICE_REPORT,SHOW_ERR,1,1,Y,forms/xml/jf_police_report_fmb.xml,156
+inside a form,JF_POLICE_REPORT,SHOW_SECTION,JF_POLICE_REPORT,LOAD_INV,1,1,Y,forms/xml/jf_police_report_fmb.xml,165
+inside a form,JF_POLICE_REPORT,SHOW_SECTION,JF_POLICE_REPORT,LOAD_IRQ,1,1,Y,forms/xml/jf_police_report_fmb.xml,165
+inside a form,JF_POLICE_REPORT,SHOW_SECTION,JF_POLICE_REPORT,TAB_COLORS,1,1,Y,forms/xml/jf_police_report_fmb.xml,165
+inside a form,JF_POLICE_REPORT,TIER_WORD,JF_POLICE_REPORT,LBL,1,1,Y,forms/xml/jf_police_report_fmb.xml,146
+inside a form,JF_QUEUE,FORM:APP_REFRESH,JF_QUEUE,LOAD_PAGE,1,1,Y,forms/xml/jf_queue_fmb.xml,62
+inside a form,JF_QUEUE,FORM:WHEN-NEW-FORM-INSTANCE,JF_QUEUE,LOAD_PAGE,1,1,Y,forms/xml/jf_queue_fmb.xml,61
+inside a form,JF_QUEUE,FORM:WHEN-NEW-FORM-INSTANCE,JF_QUEUE,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_queue_fmb.xml,61
+inside a form,JF_QUEUE,FORM:WHEN-NEW-FORM-INSTANCE,JF_QUEUE,STYLE_UI,1,1,Y,forms/xml/jf_queue_fmb.xml,61
+inside a form,JF_QUEUE,ITEM:CTL.BTN_NEXT.WHEN-BUTTON-PRESSED,JF_QUEUE,LOAD_PAGE,1,1,Y,forms/xml/jf_queue_fmb.xml,23
+inside a form,JF_QUEUE,ITEM:CTL.BTN_PREV.WHEN-BUTTON-PRESSED,JF_QUEUE,LOAD_PAGE,1,1,Y,forms/xml/jf_queue_fmb.xml,20
+inside a form,JF_QUEUE,ITEM:CTL.BTN_REFRESH.WHEN-BUTTON-PRESSED,JF_QUEUE,LOAD_PAGE,1,1,Y,forms/xml/jf_queue_fmb.xml,26
+inside a form,JF_RECORDS,APPROVE_DRY_RUN,JF_RECORDS,LOAD_RETS,1,1,Y,forms/xml/jf_records_fmb.xml,161
+inside a form,JF_RECORDS,APPROVE_DRY_RUN,JF_RECORDS,PLAIN_ERR,1,1,Y,forms/xml/jf_records_fmb.xml,161
+inside a form,JF_RECORDS,APPROVE_RELEASE,JF_RECORDS,LOAD_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,158
+inside a form,JF_RECORDS,APPROVE_RELEASE,JF_RECORDS,PLAIN_ERR,1,1,Y,forms/xml/jf_records_fmb.xml,158
+inside a form,JF_RECORDS,BLOCK:HOLDS.WHEN-NEW-RECORD-INSTANCE,JF_RECORDS,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_records_fmb.xml,131
+inside a form,JF_RECORDS,BLOCK:RETS.WHEN-NEW-RECORD-INSTANCE,JF_RECORDS,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_records_fmb.xml,140
+inside a form,JF_RECORDS,FILL_HOLDS,JF_RECORDS,HOLD_WORD,2,2,Y,forms/xml/jf_records_fmb.xml,152
+inside a form,JF_RECORDS,FILL_RETS,JF_RECORDS,NICE,2,2,Y,forms/xml/jf_records_fmb.xml,154
+inside a form,JF_RECORDS,FILL_RETS,JF_RECORDS,REVIEW_WORD,2,2,Y,forms/xml/jf_records_fmb.xml,154
+inside a form,JF_RECORDS,FORM:APP_DISCARD,JF_RECORDS,DO_DISCARD,1,1,Y,forms/xml/jf_records_fmb.xml,146
+inside a form,JF_RECORDS,FORM:APP_REFRESH,JF_RECORDS,REFRESH_ALL,1,1,Y,forms/xml/jf_records_fmb.xml,144
+inside a form,JF_RECORDS,FORM:APP_SAVE,JF_RECORDS,DO_SAVE,1,1,Y,forms/xml/jf_records_fmb.xml,145
+inside a form,JF_RECORDS,FORM:WHEN-NEW-FORM-INSTANCE,JF_RECORDS,LOAD_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,163
+inside a form,JF_RECORDS,FORM:WHEN-NEW-FORM-INSTANCE,JF_RECORDS,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_records_fmb.xml,163
+inside a form,JF_RECORDS,FORM:WHEN-NEW-FORM-INSTANCE,JF_RECORDS,STYLE_UI,1,1,Y,forms/xml/jf_records_fmb.xml,163
+inside a form,JF_RECORDS,HOLD_WORD,JF_RECORDS,NICE,1,1,Y,forms/xml/jf_records_fmb.xml,149
+inside a form,JF_RECORDS,ITEM:CTL.BTN_APP_REL.WHEN-BUTTON-PRESSED,JF_RECORDS,APPROVE_RELEASE,1,1,Y,forms/xml/jf_records_fmb.xml,51
+inside a form,JF_RECORDS,ITEM:CTL.BTN_APP_RET.WHEN-BUTTON-PRESSED,JF_RECORDS,APPROVE_DRY_RUN,1,1,Y,forms/xml/jf_records_fmb.xml,74
+inside a form,JF_RECORDS,ITEM:CTL.BTN_DISCARD.WHEN-BUTTON-PRESSED,JF_RECORDS,DO_DISCARD,1,1,Y,forms/xml/jf_records_fmb.xml,77
+inside a form,JF_RECORDS,ITEM:CTL.BTN_PLACE.WHEN-BUTTON-PRESSED,JF_RECORDS,PLACE_HOLD,1,1,Y,forms/xml/jf_records_fmb.xml,42
+inside a form,JF_RECORDS,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,JF_RECORDS,DO_SAVE,1,1,Y,forms/xml/jf_records_fmb.xml,80
+inside a form,JF_RECORDS,ITEM:CTL.BTN_REJ_REL.WHEN-BUTTON-PRESSED,JF_RECORDS,REJECT_RELEASE,1,1,Y,forms/xml/jf_records_fmb.xml,54
+inside a form,JF_RECORDS,ITEM:CTL.BTN_REQ_REL.WHEN-BUTTON-PRESSED,JF_RECORDS,REQUEST_RELEASE,1,1,Y,forms/xml/jf_records_fmb.xml,48
+inside a form,JF_RECORDS,ITEM:CTL.BTN_START_REV.WHEN-BUTTON-PRESSED,JF_RECORDS,START_REVIEW,1,1,Y,forms/xml/jf_records_fmb.xml,71
+inside a form,JF_RECORDS,ITEM:CTL.BTN_TAB_HOLDS.WHEN-BUTTON-PRESSED,JF_RECORDS,SHOW_SECTION,1,1,Y,forms/xml/jf_records_fmb.xml,19
+inside a form,JF_RECORDS,ITEM:CTL.BTN_TAB_RET.WHEN-BUTTON-PRESSED,JF_RECORDS,SHOW_SECTION,1,1,Y,forms/xml/jf_records_fmb.xml,22
+inside a form,JF_RECORDS,ITEM:CTL.HP_NEXT.WHEN-BUTTON-PRESSED,JF_RECORDS,LOAD_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,30
+inside a form,JF_RECORDS,ITEM:CTL.HP_PREV.WHEN-BUTTON-PRESSED,JF_RECORDS,LOAD_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,27
+inside a form,JF_RECORDS,ITEM:CTL.HP_REFR.WHEN-BUTTON-PRESSED,JF_RECORDS,LOAD_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,33
+inside a form,JF_RECORDS,ITEM:CTL.RP_NEXT.WHEN-BUTTON-PRESSED,JF_RECORDS,LOAD_RETS,1,1,Y,forms/xml/jf_records_fmb.xml,62
+inside a form,JF_RECORDS,ITEM:CTL.RP_PREV.WHEN-BUTTON-PRESSED,JF_RECORDS,LOAD_RETS,1,1,Y,forms/xml/jf_records_fmb.xml,59
+inside a form,JF_RECORDS,ITEM:CTL.RP_REFR.WHEN-BUTTON-PRESSED,JF_RECORDS,LOAD_RETS,1,1,Y,forms/xml/jf_records_fmb.xml,65
+inside a form,JF_RECORDS,LOAD_HOLDS,JF_RECORDS,FILL_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,153
+inside a form,JF_RECORDS,LOAD_HOLDS,JF_RECORDS,PLAIN_ERR,1,1,Y,forms/xml/jf_records_fmb.xml,153
+inside a form,JF_RECORDS,LOAD_RETS,JF_RECORDS,FILL_RETS,1,1,Y,forms/xml/jf_records_fmb.xml,155
+inside a form,JF_RECORDS,LOAD_RETS,JF_RECORDS,PLAIN_ERR,1,1,Y,forms/xml/jf_records_fmb.xml,155
+inside a form,JF_RECORDS,PLACE_HOLD,JF_RECORDS,LOAD_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,156
+inside a form,JF_RECORDS,PLACE_HOLD,JF_RECORDS,PLAIN_ERR,1,1,Y,forms/xml/jf_records_fmb.xml,156
+inside a form,JF_RECORDS,REFRESH_ALL,JF_RECORDS,LOAD_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,162
+inside a form,JF_RECORDS,REFRESH_ALL,JF_RECORDS,LOAD_RETS,1,1,Y,forms/xml/jf_records_fmb.xml,162
+inside a form,JF_RECORDS,REJECT_RELEASE,JF_RECORDS,LOAD_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,159
+inside a form,JF_RECORDS,REJECT_RELEASE,JF_RECORDS,PLAIN_ERR,1,1,Y,forms/xml/jf_records_fmb.xml,159
+inside a form,JF_RECORDS,REQUEST_RELEASE,JF_RECORDS,LOAD_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,157
+inside a form,JF_RECORDS,REQUEST_RELEASE,JF_RECORDS,PLAIN_ERR,1,1,Y,forms/xml/jf_records_fmb.xml,157
+inside a form,JF_RECORDS,REVIEW_WORD,JF_RECORDS,NICE,1,1,Y,forms/xml/jf_records_fmb.xml,150
+inside a form,JF_RECORDS,SHOW_SECTION,JF_RECORDS,LOAD_HOLDS,1,1,Y,forms/xml/jf_records_fmb.xml,151
+inside a form,JF_RECORDS,SHOW_SECTION,JF_RECORDS,LOAD_RETS,1,1,Y,forms/xml/jf_records_fmb.xml,151
+inside a form,JF_RECORDS,START_REVIEW,JF_RECORDS,LOAD_RETS,1,1,Y,forms/xml/jf_records_fmb.xml,160
+inside a form,JF_RECORDS,START_REVIEW,JF_RECORDS,PLAIN_ERR,1,1,Y,forms/xml/jf_records_fmb.xml,160
+inside a form,JF_REGISTRY,BLOCK:FILES.WHEN-NEW-RECORD-INSTANCE,JF_REGISTRY,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_registry_fmb.xml,123
+inside a form,JF_REGISTRY,BLOCK:FILES.WHEN-NEW-RECORD-INSTANCE,JF_REGISTRY,SHOW_FILE_DETAIL,1,1,Y,forms/xml/jf_registry_fmb.xml,123
+inside a form,JF_REGISTRY,BLOCK:INBOX.WHEN-NEW-RECORD-INSTANCE,JF_REGISTRY,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_registry_fmb.xml,113
+inside a form,JF_REGISTRY,BLOCK:INBOX.WHEN-NEW-RECORD-INSTANCE,JF_REGISTRY,SHOW_INBOX_DETAIL,1,1,Y,forms/xml/jf_registry_fmb.xml,113
+inside a form,JF_REGISTRY,DO_ACK,JF_REGISTRY,COMMIT_NOW,1,1,Y,forms/xml/jf_registry_fmb.xml,131
+inside a form,JF_REGISTRY,DO_ACK,JF_REGISTRY,LOAD_INBOX,1,1,Y,forms/xml/jf_registry_fmb.xml,131
+inside a form,JF_REGISTRY,DO_ACK,JF_REGISTRY,SHOW_ERR,1,1,Y,forms/xml/jf_registry_fmb.xml,131
+inside a form,JF_REGISTRY,DO_CLARIFY,JF_REGISTRY,COMMIT_NOW,1,1,Y,forms/xml/jf_registry_fmb.xml,132
+inside a form,JF_REGISTRY,DO_CLARIFY,JF_REGISTRY,LOAD_INBOX,1,1,Y,forms/xml/jf_registry_fmb.xml,132
+inside a form,JF_REGISTRY,DO_CLARIFY,JF_REGISTRY,SHOW_ERR,1,1,Y,forms/xml/jf_registry_fmb.xml,132
+inside a form,JF_REGISTRY,DO_REGISTER,JF_REGISTRY,COMMIT_NOW,1,1,Y,forms/xml/jf_registry_fmb.xml,133
+inside a form,JF_REGISTRY,DO_REGISTER,JF_REGISTRY,LOAD_INBOX,1,1,Y,forms/xml/jf_registry_fmb.xml,133
+inside a form,JF_REGISTRY,DO_REGISTER,JF_REGISTRY,SHOW_ERR,1,1,Y,forms/xml/jf_registry_fmb.xml,133
+inside a form,JF_REGISTRY,DO_REQUEST_HEARING,JF_REGISTRY,COMMIT_NOW,1,1,Y,forms/xml/jf_registry_fmb.xml,139
+inside a form,JF_REGISTRY,DO_REQUEST_HEARING,JF_REGISTRY,LOAD_FILES,1,1,Y,forms/xml/jf_registry_fmb.xml,139
+inside a form,JF_REGISTRY,DO_REQUEST_HEARING,JF_REGISTRY,SHOW_ERR,1,1,Y,forms/xml/jf_registry_fmb.xml,139
+inside a form,JF_REGISTRY,FORM:APP_REFRESH,JF_REGISTRY,REFRESH_ALL,1,1,Y,forms/xml/jf_registry_fmb.xml,142
+inside a form,JF_REGISTRY,FORM:WHEN-NEW-FORM-INSTANCE,JF_REGISTRY,LOAD_INBOX,1,1,Y,forms/xml/jf_registry_fmb.xml,141
+inside a form,JF_REGISTRY,FORM:WHEN-NEW-FORM-INSTANCE,JF_REGISTRY,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_registry_fmb.xml,141
+inside a form,JF_REGISTRY,FORM:WHEN-NEW-FORM-INSTANCE,JF_REGISTRY,STYLE_UI,1,1,Y,forms/xml/jf_registry_fmb.xml,141
+inside a form,JF_REGISTRY,FORM:WHEN-NEW-FORM-INSTANCE,JF_REGISTRY,TAB_COLORS,1,1,Y,forms/xml/jf_registry_fmb.xml,141
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_ACK.WHEN-BUTTON-PRESSED,JF_REGISTRY,DO_ACK,1,1,Y,forms/xml/jf_registry_fmb.xml,43
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_CLARIFY.WHEN-BUTTON-PRESSED,JF_REGISTRY,DO_CLARIFY,1,1,Y,forms/xml/jf_registry_fmb.xml,49
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_F_NEXT.WHEN-BUTTON-PRESSED,JF_REGISTRY,LOAD_FILES,1,1,Y,forms/xml/jf_registry_fmb.xml,63
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_F_PREV.WHEN-BUTTON-PRESSED,JF_REGISTRY,LOAD_FILES,1,1,Y,forms/xml/jf_registry_fmb.xml,60
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_F_REFRESH.WHEN-BUTTON-PRESSED,JF_REGISTRY,LOAD_FILES,1,1,Y,forms/xml/jf_registry_fmb.xml,66
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_I_NEXT.WHEN-BUTTON-PRESSED,JF_REGISTRY,LOAD_INBOX,1,1,Y,forms/xml/jf_registry_fmb.xml,31
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_I_PREV.WHEN-BUTTON-PRESSED,JF_REGISTRY,LOAD_INBOX,1,1,Y,forms/xml/jf_registry_fmb.xml,28
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_I_REFRESH.WHEN-BUTTON-PRESSED,JF_REGISTRY,LOAD_INBOX,1,1,Y,forms/xml/jf_registry_fmb.xml,34
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,JF_REGISTRY,DO_REGISTER,1,1,Y,forms/xml/jf_registry_fmb.xml,55
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_REQ_HEARING.WHEN-BUTTON-PRESSED,JF_REGISTRY,DO_REQUEST_HEARING,1,1,Y,forms/xml/jf_registry_fmb.xml,85
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_TAB_FILES.WHEN-BUTTON-PRESSED,JF_REGISTRY,SHOW_SECTION,1,1,Y,forms/xml/jf_registry_fmb.xml,24
+inside a form,JF_REGISTRY,ITEM:CTL.BTN_TAB_INBOX.WHEN-BUTTON-PRESSED,JF_REGISTRY,SHOW_SECTION,1,1,Y,forms/xml/jf_registry_fmb.xml,21
+inside a form,JF_REGISTRY,LOAD_COUNTS,JF_REGISTRY,LBL,2,2,Y,forms/xml/jf_registry_fmb.xml,134
+inside a form,JF_REGISTRY,LOAD_COUNTS,JF_REGISTRY,SHOW_ERR,1,1,Y,forms/xml/jf_registry_fmb.xml,134
+inside a form,JF_REGISTRY,LOAD_FILES,JF_REGISTRY,LBL,1,1,Y,forms/xml/jf_registry_fmb.xml,137
+inside a form,JF_REGISTRY,LOAD_FILES,JF_REGISTRY,SHOW_ERR,1,1,Y,forms/xml/jf_registry_fmb.xml,137
+inside a form,JF_REGISTRY,LOAD_FILES,JF_REGISTRY,SHOW_FILE_DETAIL,1,1,Y,forms/xml/jf_registry_fmb.xml,137
+inside a form,JF_REGISTRY,LOAD_FILES,JF_REGISTRY,STATUS_VA,1,1,Y,forms/xml/jf_registry_fmb.xml,137
+inside a form,JF_REGISTRY,LOAD_INBOX,JF_REGISTRY,LBL,1,1,Y,forms/xml/jf_registry_fmb.xml,130
+inside a form,JF_REGISTRY,LOAD_INBOX,JF_REGISTRY,SHOW_ERR,1,1,Y,forms/xml/jf_registry_fmb.xml,130
+inside a form,JF_REGISTRY,LOAD_INBOX,JF_REGISTRY,SHOW_INBOX_DETAIL,1,1,Y,forms/xml/jf_registry_fmb.xml,130
+inside a form,JF_REGISTRY,REFRESH_ALL,JF_REGISTRY,LOAD_FILES,1,1,Y,forms/xml/jf_registry_fmb.xml,140
+inside a form,JF_REGISTRY,REFRESH_ALL,JF_REGISTRY,LOAD_INBOX,1,1,Y,forms/xml/jf_registry_fmb.xml,140
+inside a form,JF_REGISTRY,SHOW_FILE_DETAIL,JF_REGISTRY,LOAD_COUNTS,1,1,Y,forms/xml/jf_registry_fmb.xml,135
+inside a form,JF_REGISTRY,SHOW_SECTION,JF_REGISTRY,LOAD_FILES,1,1,Y,forms/xml/jf_registry_fmb.xml,138
+inside a form,JF_REGISTRY,SHOW_SECTION,JF_REGISTRY,TAB_COLORS,1,1,Y,forms/xml/jf_registry_fmb.xml,138
+inside a form,JF_REPORTS,CHECK_OUTPUT,JF_REPORTS,PLAIN_ERR,1,1,Y,forms/xml/jf_reports_fmb.xml,84
+inside a form,JF_REPORTS,CHECK_OUTPUT,JF_REPORTS,SHOW_META,1,1,Y,forms/xml/jf_reports_fmb.xml,84
+inside a form,JF_REPORTS,DO_SAVE,JF_REPORTS,PLAIN_ERR,1,1,Y,forms/xml/jf_reports_fmb.xml,77
+inside a form,JF_REPORTS,FILL_CAT,JF_REPORTS,REPORT_TITLE,1,1,Y,forms/xml/jf_reports_fmb.xml,78
+inside a form,JF_REPORTS,FILL_JOBS,JF_REPORTS,NICE,4,4,Y,forms/xml/jf_reports_fmb.xml,80
+inside a form,JF_REPORTS,FORM:APP_REFRESH,JF_REPORTS,REFRESH_ALL,1,1,Y,forms/xml/jf_reports_fmb.xml,87
+inside a form,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_REPORTS,LOAD_CAT,1,1,Y,forms/xml/jf_reports_fmb.xml,86
+inside a form,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_REPORTS,LOAD_JOBS,1,1,Y,forms/xml/jf_reports_fmb.xml,86
+inside a form,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_REPORTS,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_reports_fmb.xml,86
+inside a form,JF_REPORTS,FORM:WHEN-NEW-FORM-INSTANCE,JF_REPORTS,STYLE_UI,1,1,Y,forms/xml/jf_reports_fmb.xml,86
+inside a form,JF_REPORTS,ITEM:CTL.BTN_CHECK.WHEN-BUTTON-PRESSED,JF_REPORTS,CHECK_OUTPUT,1,1,Y,forms/xml/jf_reports_fmb.xml,32
+inside a form,JF_REPORTS,ITEM:CTL.BTN_NEXT.WHEN-BUTTON-PRESSED,JF_REPORTS,LOAD_JOBS,1,1,Y,forms/xml/jf_reports_fmb.xml,26
+inside a form,JF_REPORTS,ITEM:CTL.BTN_PREV.WHEN-BUTTON-PRESSED,JF_REPORTS,LOAD_JOBS,1,1,Y,forms/xml/jf_reports_fmb.xml,23
+inside a form,JF_REPORTS,ITEM:CTL.BTN_REFRESH.WHEN-BUTTON-PRESSED,JF_REPORTS,LOAD_JOBS,1,1,Y,forms/xml/jf_reports_fmb.xml,29
+inside a form,JF_REPORTS,ITEM:CTL.BTN_RUN.WHEN-BUTTON-PRESSED,JF_REPORTS,RUN_REPORT,1,1,Y,forms/xml/jf_reports_fmb.xml,18
+inside a form,JF_REPORTS,LOAD_CAT,JF_REPORTS,FILL_CAT,1,1,Y,forms/xml/jf_reports_fmb.xml,79
+inside a form,JF_REPORTS,LOAD_CAT,JF_REPORTS,PLAIN_ERR,1,1,Y,forms/xml/jf_reports_fmb.xml,79
+inside a form,JF_REPORTS,LOAD_JOBS,JF_REPORTS,FILL_JOBS,1,1,Y,forms/xml/jf_reports_fmb.xml,81
+inside a form,JF_REPORTS,LOAD_JOBS,JF_REPORTS,PLAIN_ERR,1,1,Y,forms/xml/jf_reports_fmb.xml,81
+inside a form,JF_REPORTS,REFRESH_ALL,JF_REPORTS,LOAD_CAT,1,1,Y,forms/xml/jf_reports_fmb.xml,85
+inside a form,JF_REPORTS,REFRESH_ALL,JF_REPORTS,LOAD_JOBS,1,1,Y,forms/xml/jf_reports_fmb.xml,85
+inside a form,JF_REPORTS,REPORT_TITLE,JF_REPORTS,NICE,1,1,Y,forms/xml/jf_reports_fmb.xml,76
+inside a form,JF_REPORTS,RUN_REPORT,JF_REPORTS,DO_SAVE,1,1,Y,forms/xml/jf_reports_fmb.xml,83
+inside a form,JF_REPORTS,RUN_REPORT,JF_REPORTS,LOAD_JOBS,1,1,Y,forms/xml/jf_reports_fmb.xml,83
+inside a form,JF_REPORTS,RUN_REPORT,JF_REPORTS,PLAIN_ERR,1,1,Y,forms/xml/jf_reports_fmb.xml,83
+inside a form,JF_REPORTS,RUN_REPORT,JF_REPORTS,SHOW_META,1,1,Y,forms/xml/jf_reports_fmb.xml,83
+inside a form,JF_REPORTS,SHOW_META,JF_REPORTS,NICE,1,1,Y,forms/xml/jf_reports_fmb.xml,82
+inside a form,JF_REVIEW,BLOCK:REV.WHEN-NEW-RECORD-INSTANCE,JF_REVIEW,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_review_fmb.xml,94
+inside a form,JF_REVIEW,BLOCK:REV.WHEN-NEW-RECORD-INSTANCE,JF_REVIEW,SHOW_REV_DETAIL,1,1,Y,forms/xml/jf_review_fmb.xml,94
+inside a form,JF_REVIEW,DO_APPROVE,JF_REVIEW,COMMIT_NOW,1,1,Y,forms/xml/jf_review_fmb.xml,105
+inside a form,JF_REVIEW,DO_APPROVE,JF_REVIEW,LOAD_QUEUE,1,1,Y,forms/xml/jf_review_fmb.xml,105
+inside a form,JF_REVIEW,DO_APPROVE,JF_REVIEW,SHOW_ERR,1,1,Y,forms/xml/jf_review_fmb.xml,105
+inside a form,JF_REVIEW,DO_REASSIGN,JF_REVIEW,COMMIT_NOW,1,1,Y,forms/xml/jf_review_fmb.xml,108
+inside a form,JF_REVIEW,DO_REASSIGN,JF_REVIEW,LOAD_QUEUE,1,1,Y,forms/xml/jf_review_fmb.xml,108
+inside a form,JF_REVIEW,DO_REASSIGN,JF_REVIEW,SHOW_ERR,1,1,Y,forms/xml/jf_review_fmb.xml,108
+inside a form,JF_REVIEW,DO_RELEASE,JF_REVIEW,COMMIT_NOW,1,1,Y,forms/xml/jf_review_fmb.xml,107
+inside a form,JF_REVIEW,DO_RELEASE,JF_REVIEW,LOAD_QUEUE,1,1,Y,forms/xml/jf_review_fmb.xml,107
+inside a form,JF_REVIEW,DO_RELEASE,JF_REVIEW,NEW_KEY,1,1,Y,forms/xml/jf_review_fmb.xml,107
+inside a form,JF_REVIEW,DO_RELEASE,JF_REVIEW,SHOW_ERR,1,1,Y,forms/xml/jf_review_fmb.xml,107
+inside a form,JF_REVIEW,DO_REOPEN,JF_REVIEW,COMMIT_NOW,1,1,Y,forms/xml/jf_review_fmb.xml,109
+inside a form,JF_REVIEW,DO_REOPEN,JF_REVIEW,LOAD_QUEUE,1,1,Y,forms/xml/jf_review_fmb.xml,109
+inside a form,JF_REVIEW,DO_REOPEN,JF_REVIEW,SHOW_ERR,1,1,Y,forms/xml/jf_review_fmb.xml,109
+inside a form,JF_REVIEW,DO_RETURN,JF_REVIEW,COMMIT_NOW,1,1,Y,forms/xml/jf_review_fmb.xml,106
+inside a form,JF_REVIEW,DO_RETURN,JF_REVIEW,LOAD_QUEUE,1,1,Y,forms/xml/jf_review_fmb.xml,106
+inside a form,JF_REVIEW,DO_RETURN,JF_REVIEW,SHOW_ERR,1,1,Y,forms/xml/jf_review_fmb.xml,106
+inside a form,JF_REVIEW,FORM:APP_REFRESH,JF_REVIEW,LOAD_QUEUE,1,1,Y,forms/xml/jf_review_fmb.xml,111
+inside a form,JF_REVIEW,FORM:WHEN-NEW-FORM-INSTANCE,JF_REVIEW,LOAD_COUNSEL,1,1,Y,forms/xml/jf_review_fmb.xml,110
+inside a form,JF_REVIEW,FORM:WHEN-NEW-FORM-INSTANCE,JF_REVIEW,LOAD_QUEUE,1,1,Y,forms/xml/jf_review_fmb.xml,110
+inside a form,JF_REVIEW,FORM:WHEN-NEW-FORM-INSTANCE,JF_REVIEW,REFRESH_ACTIONS,1,1,Y,forms/xml/jf_review_fmb.xml,110
+inside a form,JF_REVIEW,FORM:WHEN-NEW-FORM-INSTANCE,JF_REVIEW,STYLE_UI,1,1,Y,forms/xml/jf_review_fmb.xml,110
+inside a form,JF_REVIEW,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,JF_REVIEW,DO_APPROVE,1,1,Y,forms/xml/jf_review_fmb.xml,47
+inside a form,JF_REVIEW,ITEM:CTL.BTN_REASSIGN.WHEN-BUTTON-PRESSED,JF_REVIEW,DO_REASSIGN,1,1,Y,forms/xml/jf_review_fmb.xml,60
+inside a form,JF_REVIEW,ITEM:CTL.BTN_RELEASE.WHEN-BUTTON-PRESSED,JF_REVIEW,DO_RELEASE,1,1,Y,forms/xml/jf_review_fmb.xml,67
+inside a form,JF_REVIEW,ITEM:CTL.BTN_REOPEN.WHEN-BUTTON-PRESSED,JF_REVIEW,DO_REOPEN,1,1,Y,forms/xml/jf_review_fmb.xml,53
+inside a form,JF_REVIEW,ITEM:CTL.BTN_RETURN.WHEN-BUTTON-PRESSED,JF_REVIEW,DO_RETURN,1,1,Y,forms/xml/jf_review_fmb.xml,50
+inside a form,JF_REVIEW,ITEM:CTL.BTN_R_NEXT.WHEN-BUTTON-PRESSED,JF_REVIEW,LOAD_QUEUE,1,1,Y,forms/xml/jf_review_fmb.xml,28
+inside a form,JF_REVIEW,ITEM:CTL.BTN_R_PREV.WHEN-BUTTON-PRESSED,JF_REVIEW,LOAD_QUEUE,1,1,Y,forms/xml/jf_review_fmb.xml,25
+inside a form,JF_REVIEW,ITEM:CTL.BTN_R_REFRESH.WHEN-BUTTON-PRESSED,JF_REVIEW,LOAD_QUEUE,1,1,Y,forms/xml/jf_review_fmb.xml,31
+inside a form,JF_REVIEW,LOAD_ALLEG,JF_REVIEW,LBL,2,2,Y,forms/xml/jf_review_fmb.xml,101
+inside a form,JF_REVIEW,LOAD_ALLEG,JF_REVIEW,SHOW_ERR,1,1,Y,forms/xml/jf_review_fmb.xml,101
+inside a form,JF_REVIEW,LOAD_COUNSEL,JF_REVIEW,SHOW_ERR,1,1,Y,forms/xml/jf_review_fmb.xml,104
+inside a form,JF_REVIEW,LOAD_QUEUE,JF_REVIEW,SHOW_ERR,1,1,Y,forms/xml/jf_review_fmb.xml,103
+inside a form,JF_REVIEW,LOAD_QUEUE,JF_REVIEW,SHOW_REV_DETAIL,1,1,Y,forms/xml/jf_review_fmb.xml,103
+inside a form,JF_REVIEW,SHOW_REV_DETAIL,JF_REVIEW,LBL,2,2,Y,forms/xml/jf_review_fmb.xml,102
+inside a form,JF_REVIEW,SHOW_REV_DETAIL,JF_REVIEW,LOAD_ALLEG,1,1,Y,forms/xml/jf_review_fmb.xml,102
+inside a form,JF_REVIEW,SHOW_REV_DETAIL,JF_REVIEW,SHOW_ERR,1,1,Y,forms/xml/jf_review_fmb.xml,102
+inside a form,JF_REVIEW,TIER_WORD,JF_REVIEW,LBL,1,1,Y,forms/xml/jf_review_fmb.xml,97
+menu dispatch,JF_MENU,MENU:ACTIONS_MENU.ACT_DISCARD,,FORM:APP_DISCARD,1,1,Y,forms/xml/jf_menu_mmb.xml,31
+menu dispatch,JF_MENU,MENU:ACTIONS_MENU.ACT_REFRESH,,FORM:APP_REFRESH,1,1,Y,forms/xml/jf_menu_mmb.xml,29
+menu dispatch,JF_MENU,MENU:ACTIONS_MENU.ACT_SAVE,,FORM:APP_SAVE,1,1,Y,forms/xml/jf_menu_mmb.xml,30
+library dispatch,jf_common,CONFIRM_UNSAVED,,FORM:APP_DISCARD,1,1,Y,forms/jf_common.pld,516
+library dispatch,jf_common,CONFIRM_UNSAVED,,FORM:APP_SAVE,1,1,Y,forms/jf_common.pld,503
+navigation,JF_CASE,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,JF_ASSESSMENT,FORM,1,1,Y,forms/xml/jf_case_fmb.xml,39
+navigation,JF_CASE,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,JF_INTAKE,FORM,1,1,N,forms/xml/jf_case_fmb.xml,39
+navigation,JF_CASE,ITEM:CTL.BTN_PRIMARY.WHEN-BUTTON-PRESSED,JF_POLICE_REPORT,FORM,1,1,Y,forms/xml/jf_case_fmb.xml,39
+navigation,JF_HOME,ITEM:CTL.KPI.WHEN-CUSTOM-ITEM-EVENT,JF_QUEUE,FORM,1,1,Y,forms/xml/jf_home_fmb.xml,18
+navigation,JF_HOME,ITEM:CTL.KPI.WHEN-CUSTOM-ITEM-EVENT,JF_REVIEW,FORM,1,1,Y,forms/xml/jf_home_fmb.xml,18
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_ACCESS_ADMIN,JF_ACCESS_ADMIN,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,23
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_AUDIT_LOG,JF_AUDIT,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,24
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_CROWN_ASSESS,JF_ASSESSMENT,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,16
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_CROWN_INTAKE,JF_INTAKE,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,15
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_CROWN_REVIEW,JF_REVIEW,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,17
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_DASHBOARD,JF_HOME,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,11
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_DOCUMENTS,JF_DOCUMENTS,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,21
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_HEARING_OUTCOME,JF_HEARING,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,20
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_MY_CASES,JF_CASE,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,13
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_POLICE_RCC,JF_POLICE_REPORT,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,14
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_RECORDS_HOLDS,JF_RECORDS,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,22
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_REGISTRY_FILE,JF_REGISTRY,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,18
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_REPORTS,JF_REPORTS,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,25
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_SCHEDULER,JF_CALENDAR,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,19
+navigation,JF_MENU,MENU:WORKSPACES_MENU.WS_WORK_QUEUE,JF_QUEUE,FORM,1,1,Y,forms/xml/jf_menu_mmb.xml,12
+navigation,jf_common,ROUTE_NAV_CODE,JF_ACCESS_ADMIN,FORM,1,1,Y,forms/jf_common.pld,59; 595
+navigation,jf_common,ROUTE_NAV_CODE,JF_ASSESSMENT,FORM,1,1,Y,forms/jf_common.pld,56; 595
+navigation,jf_common,ROUTE_NAV_CODE,JF_AUDIT,FORM,1,1,Y,forms/jf_common.pld,60; 595
+navigation,jf_common,ROUTE_NAV_CODE,JF_CALENDAR,FORM,1,3,Y,forms/jf_common.pld,57; 595; 626; 627
+navigation,jf_common,ROUTE_NAV_CODE,JF_CASE,FORM,1,3,Y,forms/jf_common.pld,54; 595; 616; 617
+navigation,jf_common,ROUTE_NAV_CODE,JF_DOCUMENTS,FORM,1,1,Y,forms/jf_common.pld,58; 595
+navigation,jf_common,ROUTE_NAV_CODE,JF_HEARING,FORM,1,3,Y,forms/jf_common.pld,58; 595; 628; 629
+navigation,jf_common,ROUTE_NAV_CODE,JF_HOME,FORM,1,5,Y,forms/jf_common.pld,54; 258; 285; 287; 288; 595
+navigation,jf_common,ROUTE_NAV_CODE,JF_INTAKE,FORM,1,3,Y,forms/jf_common.pld,55; 595; 620; 621
+navigation,jf_common,ROUTE_NAV_CODE,JF_POLICE_REPORT,FORM,1,3,Y,forms/jf_common.pld,55; 595; 618; 619
+navigation,jf_common,ROUTE_NAV_CODE,JF_QUEUE,FORM,1,1,Y,forms/jf_common.pld,54; 595
+navigation,jf_common,ROUTE_NAV_CODE,JF_RECORDS,FORM,1,1,Y,forms/jf_common.pld,59; 595
+navigation,jf_common,ROUTE_NAV_CODE,JF_REGISTRY,FORM,1,3,Y,forms/jf_common.pld,57; 595; 624; 625
+navigation,jf_common,ROUTE_NAV_CODE,JF_REPORTS,FORM,1,1,Y,forms/jf_common.pld,60; 595
+navigation,jf_common,ROUTE_NAV_CODE,JF_REVIEW,FORM,1,3,Y,forms/jf_common.pld,56; 595; 622; 623
+menu access,jf_common,BUILD_NAV,JF_MENU,MENU:WORKSPACES_MENU,2,1,Y,forms/jf_common.pld,322; 324
+menu attachment,JF_ACCESS_ADMIN,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_access_admin_fmb.xml,3
+menu attachment,JF_ASSESSMENT,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_assessment_fmb.xml,3
+menu attachment,JF_AUDIT,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_audit_fmb.xml,3
+menu attachment,JF_CALENDAR,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_calendar_fmb.xml,3
+menu attachment,JF_CASE,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_case_fmb.xml,3
+menu attachment,JF_DOCUMENTS,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_documents_fmb.xml,3
+menu attachment,JF_HEARING,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_hearing_fmb.xml,3
+menu attachment,JF_HOME,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_home_fmb.xml,3
+menu attachment,JF_INTAKE,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_intake_fmb.xml,3
+menu attachment,JF_POLICE_REPORT,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_police_report_fmb.xml,3
+menu attachment,JF_QUEUE,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_queue_fmb.xml,3
+menu attachment,JF_RECORDS,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_records_fmb.xml,3
+menu attachment,JF_REGISTRY,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_registry_fmb.xml,3
+menu attachment,JF_REPORTS,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_reports_fmb.xml,3
+menu attachment,JF_REVIEW,FORM,JF_MENU,MENU,1,1,Y,forms/xml/jf_review_fmb.xml,3
+hosted component,JF_ACCESS_ADMIN,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_access_admin_fmb.xml,8
+hosted component,JF_ACCESS_ADMIN,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_access_admin_fmb.xml,9
+hosted component,JF_ASSESSMENT,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_assessment_fmb.xml,8
+hosted component,JF_ASSESSMENT,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_assessment_fmb.xml,9
+hosted component,JF_AUDIT,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_audit_fmb.xml,8
+hosted component,JF_AUDIT,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_audit_fmb.xml,9
+hosted component,JF_CALENDAR,ITEM:CTL.CAL,JfSchedulerCalendar,JFSCHEDULERCALENDAR,1,1,Y,forms/xml/jf_calendar_fmb.xml,58
+hosted component,JF_CALENDAR,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_calendar_fmb.xml,8
+hosted component,JF_CALENDAR,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_calendar_fmb.xml,9
+hosted component,JF_CASE,ITEM:CTL.BAR,JfProcessBar,JFPROCESSBAR,1,1,Y,forms/xml/jf_case_fmb.xml,18
+hosted component,JF_CASE,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_case_fmb.xml,9
+hosted component,JF_CASE,ITEM:CTL.KPI,JfMetricCards,JFMETRICCARDS,1,1,Y,forms/xml/jf_case_fmb.xml,21
+hosted component,JF_CASE,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_case_fmb.xml,10
+hosted component,JF_CASE,ITEM:CTL.TIMELINE,JfActivityTimeline,JFACTIVITYTIMELINE,1,1,Y,forms/xml/jf_case_fmb.xml,46
+hosted component,JF_DOCUMENTS,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_documents_fmb.xml,8
+hosted component,JF_DOCUMENTS,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_documents_fmb.xml,9
+hosted component,JF_HEARING,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_hearing_fmb.xml,8
+hosted component,JF_HEARING,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_hearing_fmb.xml,9
+hosted component,JF_HOME,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_home_fmb.xml,8
+hosted component,JF_HOME,ITEM:CTL.KPI,JfMetricCards,JFMETRICCARDS,1,1,Y,forms/xml/jf_home_fmb.xml,17
+hosted component,JF_HOME,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_home_fmb.xml,9
+hosted component,JF_INTAKE,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_intake_fmb.xml,8
+hosted component,JF_INTAKE,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_intake_fmb.xml,9
+hosted component,JF_POLICE_REPORT,ITEM:CTL.BAR,JfProcessBar,JFPROCESSBAR,1,1,Y,forms/xml/jf_police_report_fmb.xml,32
+hosted component,JF_POLICE_REPORT,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_police_report_fmb.xml,8
+hosted component,JF_POLICE_REPORT,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_police_report_fmb.xml,9
+hosted component,JF_QUEUE,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_queue_fmb.xml,8
+hosted component,JF_QUEUE,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_queue_fmb.xml,9
+hosted component,JF_RECORDS,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_records_fmb.xml,8
+hosted component,JF_RECORDS,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_records_fmb.xml,9
+hosted component,JF_REGISTRY,ITEM:CTL.BAR,JfProcessBar,JFPROCESSBAR,1,1,Y,forms/xml/jf_registry_fmb.xml,58
+hosted component,JF_REGISTRY,ITEM:CTL.BAR_I,JfProcessBar,JFPROCESSBAR,1,1,Y,forms/xml/jf_registry_fmb.xml,26
+hosted component,JF_REGISTRY,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_registry_fmb.xml,8
+hosted component,JF_REGISTRY,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_registry_fmb.xml,9
+hosted component,JF_REPORTS,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_reports_fmb.xml,8
+hosted component,JF_REPORTS,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_reports_fmb.xml,9
+hosted component,JF_REVIEW,ITEM:CTL.HDR,JfAppHeader,JFAPPHEADER,1,1,Y,forms/xml/jf_review_fmb.xml,8
+hosted component,JF_REVIEW,ITEM:CTL.NAV,JfSideNav,JFSIDENAV,1,1,Y,forms/xml/jf_review_fmb.xml,9
+component event,JfActivityTimeline,TIMELINE_SELECTED,JF_CASE,ITEM:CTL.TIMELINE.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_case_fmb.xml,47
+component event,JfMetricCards,CARD_CLICKED,JF_CASE,ITEM:CTL.KPI.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_case_fmb.xml,22
+component event,JfMetricCards,CARD_CLICKED,JF_HOME,ITEM:CTL.KPI.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_home_fmb.xml,18
+component event,JfProcessBar,STAGE_CLICKED,JF_CASE,ITEM:CTL.BAR.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_case_fmb.xml,19
+component event,JfSchedulerCalendar,BOOKING_SELECTED,JF_CALENDAR,ITEM:CTL.CAL.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_calendar_fmb.xml,59
+component event,JfSchedulerCalendar,SLOT_SELECTED,JF_CALENDAR,ITEM:CTL.CAL.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_calendar_fmb.xml,59
+component event,JfSideNav,ITEM_CLICKED,JF_ACCESS_ADMIN,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_access_admin_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_ASSESSMENT,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_assessment_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_AUDIT,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_audit_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_CALENDAR,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_calendar_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_CASE,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_case_fmb.xml,11
+component event,JfSideNav,ITEM_CLICKED,JF_DOCUMENTS,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_documents_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_HEARING,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_hearing_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_HOME,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_home_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_INTAKE,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_intake_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_POLICE_REPORT,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_police_report_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_QUEUE,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_queue_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_RECORDS,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_records_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_REGISTRY,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_registry_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_REPORTS,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_reports_fmb.xml,10
+component event,JfSideNav,ITEM_CLICKED,JF_REVIEW,ITEM:CTL.NAV.WHEN-CUSTOM-ITEM-EVENT,1,1,Y,forms/xml/jf_review_fmb.xml,10
+report dataset,JF_RPT_CASE_AUDIT_HISTORY,DATASET,sql/20_report_datasets.sql,JF_REPORT_API.GET_CLAIMED_ROWS,1,1,Y,reports/xml/jf_rpt_case_audit_history.xml,18
+report dataset,JF_RPT_CROWN_PIPELINE,DATASET,sql/20_report_datasets.sql,JF_REPORT_API.GET_CLAIMED_ROWS,1,1,Y,reports/xml/jf_rpt_crown_pipeline.xml,18
+report dataset,JF_RPT_DAILY_DOCKET,DATASET,sql/20_report_datasets.sql,JF_REPORT_API.GET_CLAIMED_ROWS,1,1,Y,reports/xml/jf_rpt_daily_docket.xml,18
+report dataset,JF_RPT_QUEUE_AGING,DATASET,sql/20_report_datasets.sql,JF_REPORT_API.GET_CLAIMED_ROWS,1,1,Y,reports/xml/jf_rpt_queue_aging.xml,18
+report dataset,JF_RPT_RECORDS_RETENTION,DATASET,sql/20_report_datasets.sql,JF_REPORT_API.GET_CLAIMED_ROWS,1,1,Y,reports/xml/jf_rpt_records_retention.xml,18
+report dataset,JF_RPT_ROOM_UTILIZATION,DATASET,sql/20_report_datasets.sql,JF_REPORT_API.GET_CLAIMED_ROWS,1,1,Y,reports/xml/jf_rpt_room_utilization.xml,18
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.COURT_FILE_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/04_sec_pkg_and_vpd.sql,663
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.COURT_FILE_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_LOCATION,1,1,Y,sql/04_sec_pkg_and_vpd.sql,670
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.COURT_FILE_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,3,3,Y,sql/04_sec_pkg_and_vpd.sql,667; 668; 669
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.DOCUMENT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/04_sec_pkg_and_vpd.sql,700
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.DOCUMENT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,1,1,Y,sql/04_sec_pkg_and_vpd.sql,715
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.DOCUMENT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_UNIT,1,1,Y,sql/04_sec_pkg_and_vpd.sql,706
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.DOCUMENT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,4,4,Y,sql/04_sec_pkg_and_vpd.sql,704; 705; 713; 714
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.PARTY_CONTACT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/04_sec_pkg_and_vpd.sql,739
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.PARTY_CONTACT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,1,1,Y,sql/04_sec_pkg_and_vpd.sql,744
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.PARTY_CONTACT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/04_sec_pkg_and_vpd.sql,743
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.POLICE_INV_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/04_sec_pkg_and_vpd.sql,540
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.POLICE_INV_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_UNIT,1,1,Y,sql/04_sec_pkg_and_vpd.sql,546
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.POLICE_INV_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,2,2,Y,sql/04_sec_pkg_and_vpd.sql,544; 545
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.POLICE_RPT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/04_sec_pkg_and_vpd.sql,576
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.POLICE_RPT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,1,1,Y,sql/04_sec_pkg_and_vpd.sql,590
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.POLICE_RPT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_UNIT,1,1,Y,sql/04_sec_pkg_and_vpd.sql,582
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.POLICE_RPT_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,3,3,Y,sql/04_sec_pkg_and_vpd.sql,580; 581; 589
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.PROSECUTION_CASE_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/04_sec_pkg_and_vpd.sql,620
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.PROSECUTION_CASE_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,1,1,Y,sql/04_sec_pkg_and_vpd.sql,624
+package to package,sql/04_sec_pkg_and_vpd.sql,JF_VPD.PROSECUTION_CASE_PREDICATE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,3,3,Y,sql/04_sec_pkg_and_vpd.sql,625; 626; 635
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.ACCEPT_AND_ROUTE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,1,1,Y,sql/07_api_types_and_core.sql,2281
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.ACCEPT_AND_ROUTE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,2,2,Y,sql/07_api_types_and_core.sql,2257; 2282
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.ACCEPT_AND_ROUTE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/07_api_types_and_core.sql,2258; 2274
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.BEGIN_TRIAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/07_api_types_and_core.sql,2140
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.BEGIN_TRIAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/07_api_types_and_core.sql,2141; 2153
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.COMPLETE_ALTERNATIVE_TASK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/07_api_types_and_core.sql,2671
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.GET_ASSESSMENT_VIEW,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P3_CROWN,1,1,Y,sql/07_api_types_and_core.sql,2875
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.GET_ASSESSMENT_VIEW,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,1,1,Y,sql/07_api_types_and_core.sql,2870
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.GET_ASSESSMENT_VIEW,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/07_api_types_and_core.sql,2854
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.GET_ASSESSMENT_VIEW,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,4,4,Y,sql/07_api_types_and_core.sql,2856; 2867; 2871; 2876
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.LOCK_ASSIGNED_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,1,1,Y,sql/07_api_types_and_core.sql,2122
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.LOCK_ASSIGNED_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,3,3,Y,sql/07_api_types_and_core.sql,2089; 2090; 2105
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.LOCK_ASSIGNED_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,4,4,Y,sql/07_api_types_and_core.sql,2091; 2106; 2118; 2123
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.LOCK_CALLER,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/07_api_types_and_core.sql,2067; 2070
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.PROPOSE_ALLEGATION_DECISION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/07_api_types_and_core.sql,2432
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.RETURN_FOR_CORRECTION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/07_api_types_and_core.sql,2191
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.RETURN_FOR_CORRECTION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/07_api_types_and_core.sql,2192; 2207
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.RETURN_FOR_CORRECTION,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.APPLY_VALIDATED_RETURN,1,1,Y,sql/07_api_types_and_core.sql,2220
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.REVIEW_AND_CLOSE_INFO_REQUEST,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,2,2,Y,sql/07_api_types_and_core.sql,2511; 2512
+package to package,sql/07_api_types_and_core.sql,JF_CROWN_API.REVIEW_AND_CLOSE_INFO_REQUEST,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/07_api_types_and_core.sql,2513; 2526
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.GET_CASE_WORKSPACE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/07_api_types_and_core.sql,856
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.GET_CASE_WORKSPACE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,8,8,Y,sql/07_api_types_and_core.sql,861; 862; 887; 888; 889; 914; 915; 916
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.GET_CASE_WORKSPACE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,5,5,Y,sql/07_api_types_and_core.sql,858; 874; 900; 927; 941
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.GET_DASHBOARD_METRICS,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/07_api_types_and_core.sql,801
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.GET_DASHBOARD_METRICS,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,8,8,Y,sql/07_api_types_and_core.sql,806; 807; 815; 816; 817; 825; 826; 827
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.HANDLE_UI_ACTION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/07_api_types_and_core.sql,995
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.HANDLE_UI_ACTION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/07_api_types_and_core.sql,992; 997
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.LIST_MY_CASES_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/07_api_types_and_core.sql,756
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.LIST_MY_CASES_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ACTIVE_ASSIGNMENT,2,2,Y,sql/07_api_types_and_core.sql,764; 770
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.LIST_WORK_QUEUE_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/07_api_types_and_core.sql,650
+package to package,sql/07_api_types_and_core.sql,JF_QUEUE_API.LIST_WORK_QUEUE_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,10,10,Y,sql/07_api_types_and_core.sql,655; 656; 673; 674; 675; 692; 693; 694; 711; 712
+package to package,sql/08_api_court_and_ops.sql,JF_AUDIT_QUERY_API.LIST_SCOPED_AUDIT_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/08_api_court_and_ops.sql,2159
+package to package,sql/08_api_court_and_ops.sql,JF_AUDIT_QUERY_API.LIST_SCOPED_AUDIT_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/08_api_court_and_ops.sql,2160
+package to package,sql/08_api_court_and_ops.sql,JF_AUDIT_QUERY_API.LIST_SCOPED_AUDIT_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,2161
+package to package,sql/08_api_court_and_ops.sql,JF_HEARING_API.ADJOURN_HEARING,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,907
+package to package,sql/08_api_court_and_ops.sql,JF_HEARING_API.CLOSE_COURT_FILE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,1017
+package to package,sql/08_api_court_and_ops.sql,JF_HEARING_API.RECORD_CHARGE_DISPOSITION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,957
+package to package,sql/08_api_court_and_ops.sql,JF_HEARING_API.RECORD_CHARGE_DISPOSITION,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.EMIT_RELEASED_MILESTONE,1,1,Y,sql/08_api_court_and_ops.sql,973
+package to package,sql/08_api_court_and_ops.sql,JF_HEARING_API.RECORD_HEARING_OUTCOME,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,863
+package to package,sql/08_api_court_and_ops.sql,JF_HEARING_API.REQUIRE_CLERK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_LOCATION,1,1,Y,sql/08_api_court_and_ops.sql,830
+package to package,sql/08_api_court_and_ops.sql,JF_HEARING_API.REQUIRE_CLERK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/08_api_court_and_ops.sql,827
+package to package,sql/08_api_court_and_ops.sql,JF_HEARING_API.REQUIRE_CLERK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/08_api_court_and_ops.sql,825; 828
+package to package,sql/08_api_court_and_ops.sql,JF_RECORDS_API.APPROVE_HOLD_RELEASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,1684
+package to package,sql/08_api_court_and_ops.sql,JF_RECORDS_API.APPROVE_RETENTION_DRY_RUN,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,1814
+package to package,sql/08_api_court_and_ops.sql,JF_RECORDS_API.REJECT_HOLD_RELEASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,1729
+package to package,sql/08_api_court_and_ops.sql,JF_RECORDS_API.REQUEST_HOLD_RELEASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,1640
+package to package,sql/08_api_court_and_ops.sql,JF_RECORDS_API.REQUIRE_RECORDS_ROLE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/08_api_court_and_ops.sql,1589
+package to package,sql/08_api_court_and_ops.sql,JF_RECORDS_API.REQUIRE_RECORDS_ROLE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/08_api_court_and_ops.sql,1587; 1590
+package to package,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.CANCEL_BOOKING,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,746
+package to package,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.GET_CALENDAR_PROJECTION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/08_api_court_and_ops.sql,500
+package to package,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.GET_CALENDAR_PROJECTION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_LOCATION,1,1,Y,sql/08_api_court_and_ops.sql,504
+package to package,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.REQUIRE_SCHED_PRINCIPAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_LOCATION,1,1,Y,sql/08_api_court_and_ops.sql,474
+package to package,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.REQUIRE_SCHED_PRINCIPAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/08_api_court_and_ops.sql,471
+package to package,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.REQUIRE_SCHED_PRINCIPAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,3,3,Y,sql/08_api_court_and_ops.sql,469; 472; 476
+package to package,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.RESCHEDULE_SLOT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,697
+package to package,sql/08_api_court_and_ops.sql,JF_SCHEDULE_API.RESERVE_SLOT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/08_api_court_and_ops.sql,575; 585
+package to package,sql/08_api_court_and_ops.sql,JF_TASK_API.ASSIGN_TASK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/08_api_court_and_ops.sql,1409
+package to package,sql/08_api_court_and_ops.sql,JF_TASK_API.ASSIGN_TASK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/08_api_court_and_ops.sql,1411; 1421
+package to package,sql/08_api_court_and_ops.sql,JF_TASK_API.COMPLETE_TASK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/08_api_court_and_ops.sql,1448
+package to package,sql/08_api_court_and_ops.sql,JF_TASK_API.COMPLETE_TASK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/08_api_court_and_ops.sql,1450; 1461
+package to package,sql/08_api_court_and_ops.sql,JF_TASK_API.CREATE_TASK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/08_api_court_and_ops.sql,1381
+package to package,sql/08_api_court_and_ops.sql,JF_TASK_API.CREATE_TASK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/08_api_court_and_ops.sql,1383
+package to package,sql/08_api_court_and_ops.sql,JF_TASK_API.LIST_MY_TASKS_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/08_api_court_and_ops.sql,1498
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.CHK_REPORT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/11_api_casework.sql,320
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.GET_RCC_OVERVIEW,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/11_api_casework.sql,468
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_CASE_ALLEGATIONS,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,2,2,Y,sql/11_api_casework.sql,975; 976
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_DECISION_HISTORY,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/11_api_casework.sql,1049
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_INTAKE_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P3_CROWN,2,2,Y,sql/11_api_casework.sql,807; 819
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_INTAKE_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,2,2,Y,sql/11_api_casework.sql,806; 818
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_INTAKE_PAGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/11_api_casework.sql,794
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_RELEASED_NOTICES,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/11_api_casework.sql,747
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_REPORT_ALLEGATIONS,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/11_api_casework.sql,563
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_REVIEW_QUEUE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P3_CROWN,2,2,Y,sql/11_api_casework.sql,1160; 1173
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LIST_REVIEW_QUEUE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,2,2,Y,sql/11_api_casework.sql,1159; 1172
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LOAD_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P3_CROWN,1,1,Y,sql/11_api_casework.sql,367
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LOAD_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,1,1,Y,sql/11_api_casework.sql,363
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LOAD_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ACTIVE_ASSIGNMENT,1,1,Y,sql/11_api_casework.sql,356
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LOAD_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,2,2,Y,sql/11_api_casework.sql,339; 340
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.LOAD_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,5,5,Y,sql/11_api_casework.sql,352; 357; 360; 364; 368
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.REGISTER_PARTY,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.LOG_BUSINESS_AUDIT,1,1,Y,sql/11_api_casework.sql,671
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.REQUIRE_CTX,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/11_api_casework.sql,268
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.REQUIRE_CTX,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,1,1,Y,sql/11_api_casework.sql,298
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.REQUIRE_CTX,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_UNIT,1,1,Y,sql/11_api_casework.sql,285
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.REQUIRE_CTX,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/11_api_casework.sql,275
+package to package,sql/11_api_casework.sql,JF_CASEWORK_API.REQUIRE_CTX,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,5,5,Y,sql/11_api_casework.sql,270; 282; 287; 295; 300
+package to package,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.APPROVE_ROLE_CHANGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.LOG_BUSINESS_AUDIT,1,1,Y,sql/12_api_handoff.sql,1418
+package to package,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.APPROVE_ROLE_CHANGE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/12_api_handoff.sql,1352; 1371
+package to package,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.REQUIRE_ACCESS_ADMIN,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/12_api_handoff.sql,1203
+package to package,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.REQUIRE_ACCESS_ADMIN,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/12_api_handoff.sql,1201; 1204
+package to package,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.REVOKE_CASE_ACCESS,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/12_api_handoff.sql,1478
+package to package,sql/12_api_handoff.sql,JF_ACCESS_ADMIN_API.REVOKE_MEMBERSHIP,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/12_api_handoff.sql,1517
+package to package,sql/13_trusted_handoff_security.sql,JF_HANDOFF_PKG.BEGIN_INSERT_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/13_trusted_handoff_security.sql,101
+package to package,sql/13_trusted_handoff_security.sql,JF_HANDOFF_PKG.BEGIN_INSERT_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_UNIT,1,1,Y,sql/13_trusted_handoff_security.sql,133
+package to package,sql/13_trusted_handoff_security.sql,JF_HANDOFF_PKG.BEGIN_INSERT_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/13_trusted_handoff_security.sql,102
+package to package,sql/13_trusted_handoff_security.sql,JF_HANDOFF_PKG.DENY,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/13_trusted_handoff_security.sql,73
+package to package,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.DELIVER_RCC_TO_CROWN,sql/13_trusted_handoff_security.sql,JF_HANDOFF_PKG.BEGIN_INSERT_CASE,1,1,Y,sql/14_api_handoff_trusted.sql,559
+package to package,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.DELIVER_RCC_TO_CROWN,sql/13_trusted_handoff_security.sql,JF_HANDOFF_PKG.END_OPERATION,4,4,Y,sql/14_api_handoff_trusted.sql,569; 572; 575; 623
+package to package,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.DENY_DELIVERY,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,429
+package to package,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.EMIT_OUTBOX_EVENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,167
+package to package,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.REPLAY_CHECK,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,416
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.ADD_REPORT_ALLEGATION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1116
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.CERTIFY_SUBMIT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1286
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.CERTIFY_SUBMIT,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.DELIVER_RCC_TO_CROWN,1,1,Y,sql/14_api_handoff_trusted.sql,1358
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.CERTIFY_SUBMIT,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.EMIT_OUTBOX_EVENT,1,1,Y,sql/14_api_handoff_trusted.sql,1336
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.CERTIFY_SUBMIT,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.REPLAY_CHECK,1,1,Y,sql/14_api_handoff_trusted.sql,1295
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.CLOSE_INVESTIGATION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,883
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.CREATE_RCC_DRAFT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1002
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.GET_RELEASED_RECEIPTS,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1515
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.PREPARE_REPORT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,833
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.REOPEN_INVESTIGATION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,943
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.REQUIRE_POLICE_PRINCIPAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_UNIT,1,1,Y,sql/14_api_handoff_trusted.sql,749
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.REQUIRE_POLICE_PRINCIPAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,3,3,Y,sql/14_api_handoff_trusted.sql,739; 743; 744
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.REQUIRE_POLICE_PRINCIPAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,5,5,Y,sql/14_api_handoff_trusted.sql,731; 735; 740; 745; 751
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.RESPOND_INFO_REQUEST,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1463
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.RESPOND_INFO_REQUEST,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.APPLY_CLARIFICATION_RESPONSE,1,1,Y,sql/14_api_handoff_trusted.sql,1482
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.RETURN_DRAFT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1220
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.REVISE_RCC_DRAFT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1057
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.SHA256_TEXT,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.COMPUTE_SHA256,1,1,Y,sql/14_api_handoff_trusted.sql,706
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.SUBMIT_UNIT_REVIEW,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1161
+package to package,sql/14_api_handoff_trusted.sql,JF_POLICE_API.SUPERSEDE_WITH_NEW_REVISION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1399
+package to package,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.ACKNOWLEDGE_REFERRAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,2131
+package to package,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.APPLY_AMENDED_REFERRAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,2352
+package to package,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.GET_RELEASED_PROJECTION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,2419
+package to package,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.REGISTER_COURT_FILE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,2262
+package to package,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.REGISTER_COURT_FILE,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.COMPUTE_SHA256,1,1,Y,sql/14_api_handoff_trusted.sql,2228
+package to package,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.REGISTER_COURT_FILE,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.EMIT_RELEASED_MILESTONE,1,1,Y,sql/14_api_handoff_trusted.sql,2304
+package to package,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.REQUEST_CLARIFICATION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,2175
+package to package,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.REQUIRE_REGISTRY_PRINCIPAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_LOCATION,1,1,Y,sql/14_api_handoff_trusted.sql,2100
+package to package,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.REQUIRE_REGISTRY_PRINCIPAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/14_api_handoff_trusted.sql,2097
+package to package,sql/14_api_handoff_trusted.sql,JF_REGISTRY_API.REQUIRE_REGISTRY_PRINCIPAL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,3,3,Y,sql/14_api_handoff_trusted.sql,2095; 2098; 2102
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.APPROVE_DECISION_VERSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1599
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.APPROVE_EXACT_SNAPSHOT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1691
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.APPROVE_REOPEN,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,2048
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.COMPUTE_CASE_SNAPSHOT_HASH,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.COMPUTE_SHA256,1,1,Y,sql/14_api_handoff_trusted.sql,1574
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.CONFIRM_INSTRUMENT_AND_RELEASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1786
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.CONFIRM_INSTRUMENT_AND_RELEASE,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.DELIVER_RELEASE_TO_REGISTRY,1,1,Y,sql/14_api_handoff_trusted.sql,1831
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.CONFIRM_INSTRUMENT_AND_RELEASE,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.EMIT_OUTBOX_EVENT,1,1,Y,sql/14_api_handoff_trusted.sql,1815
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.CONFIRM_INSTRUMENT_AND_RELEASE,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.REPLAY_CHECK,1,1,Y,sql/14_api_handoff_trusted.sql,1789
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.REASSIGN_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/14_api_handoff_trusted.sql,1960
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.REASSIGN_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,1,1,Y,sql/14_api_handoff_trusted.sql,2004
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.REASSIGN_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,2,2,Y,sql/14_api_handoff_trusted.sql,1961; 2005
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.REASSIGN_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.LOG_BUSINESS_AUDIT,1,1,Y,sql/14_api_handoff_trusted.sql,2016
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.REASSIGN_CASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,3,3,Y,sql/14_api_handoff_trusted.sql,1962; 1979; 2001
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.REQUEST_AMENDMENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1864
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.REQUIRE_CROWN_SUP,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/14_api_handoff_trusted.sql,1556
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.REQUIRE_CROWN_SUP,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/14_api_handoff_trusted.sql,1554; 1557
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.RETURN_FOR_REVISION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1643
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.SUPERSEDE_WITH_APPROVED_RELEASE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/14_api_handoff_trusted.sql,1917
+package to package,sql/14_api_handoff_trusted.sql,JF_REVIEW_API.SUPERSEDE_WITH_APPROVED_RELEASE,sql/14_api_handoff_trusted.sql,JF_HANDOFF_INTERNAL.SUPERSEDE_WITH_AMENDMENT,1,1,Y,sql/14_api_handoff_trusted.sql,1928
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.CREATE_DOCUMENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P3_CROWN,1,1,Y,sql/16_api_gaps.sql,1265
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.CREATE_DOCUMENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,1,1,Y,sql/16_api_gaps.sql,1260
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.CREATE_DOCUMENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,4,4,Y,sql/16_api_gaps.sql,1231; 1232; 1251; 1252
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.CREATE_DOCUMENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.LOG_BUSINESS_AUDIT,1,1,Y,sql/16_api_gaps.sql,1300
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.CREATE_DOCUMENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/16_api_gaps.sql,1280
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.CREATE_DOCUMENT,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.REGISTER_DOCUMENT_VERSION,1,1,Y,sql/16_api_gaps.sql,1294
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.GET_HEARING_DETAIL,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/16_api_gaps.sql,970
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_COURT_FILE_CHARGES,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/16_api_gaps.sql,551
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_DOCUMENT_VERSIONS,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,1,1,Y,sql/16_api_gaps.sql,1167
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_DOCUMENT_VERSIONS,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/16_api_gaps.sql,1165; 1168
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_HEARING_DOCKET,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/16_api_gaps.sql,727
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_HEARING_HISTORY,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/16_api_gaps.sql,1043
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_OPEN_SLOTS,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/16_api_gaps.sql,874
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.LIST_REPORT_CATALOGUE,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,1,1,Y,sql/16_api_gaps.sql,1674
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.REQUEST_HEARING,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.LOG_BUSINESS_AUDIT,1,1,Y,sql/16_api_gaps.sql,640
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.REQUEST_HEARING,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/16_api_gaps.sql,620
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.REQUIRE_CTX,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/16_api_gaps.sql,371
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.REQUIRE_CTX,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_LOCATION,1,1,Y,sql/16_api_gaps.sql,388
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.REQUIRE_CTX,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,1,1,Y,sql/16_api_gaps.sql,378
+package to package,sql/16_api_gaps.sql,JF_WORKSPACE_API.REQUIRE_CTX,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,4,4,Y,sql/16_api_gaps.sql,373; 385; 390; 400
+package to package,sql/18_end_session.sql,JF_SESSION_API.END_SESSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/18_end_session.sql,96
+package to package,sql/18_end_session.sql,JF_SESSION_API.END_SESSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.LOG_BUSINESS_AUDIT,1,1,Y,sql/18_end_session.sql,100
+package to package,sql/18_end_session.sql,JF_SESSION_API.END_SESSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/18_end_session.sql,98
+package to package,sql/18_end_session.sql,JF_SESSION_API.GET_SESSION_CONTEXT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/18_end_session.sql,37
+package to package,sql/18_end_session.sql,JF_SESSION_API.GET_SESSION_CONTEXT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_LOCATION,1,1,Y,sql/18_end_session.sql,62
+package to package,sql/18_end_session.sql,JF_SESSION_API.GET_SESSION_CONTEXT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,1,1,Y,sql/18_end_session.sql,60
+package to package,sql/18_end_session.sql,JF_SESSION_API.GET_SESSION_CONTEXT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_UNIT,1,1,Y,sql/18_end_session.sql,61
+package to package,sql/18_end_session.sql,JF_SESSION_API.GET_SESSION_CONTEXT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/18_end_session.sql,39; 57
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.DOWNLOAD_DOCUMENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,1,1,Y,sql/19_fix_document_digest_chunk.sql,154
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.DOWNLOAD_DOCUMENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/19_fix_document_digest_chunk.sql,138
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.DOWNLOAD_DOCUMENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.LOG_ACCESS_AUDIT,1,1,Y,sql/19_fix_document_digest_chunk.sql,158
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.DOWNLOAD_DOCUMENT,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,3,3,Y,sql/19_fix_document_digest_chunk.sql,140; 151; 155
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.GET_DOCUMENT_META,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,1,1,Y,sql/19_fix_document_digest_chunk.sql,121
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.GET_DOCUMENT_META,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/19_fix_document_digest_chunk.sql,104
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.GET_DOCUMENT_META,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,3,3,Y,sql/19_fix_document_digest_chunk.sql,106; 118; 122
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.REGISTER_DOCUMENT_VERSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,1,1,Y,sql/19_fix_document_digest_chunk.sql,70
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.REGISTER_DOCUMENT_VERSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/19_fix_document_digest_chunk.sql,43
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.REGISTER_DOCUMENT_VERSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,3,3,Y,sql/19_fix_document_digest_chunk.sql,45; 67; 71
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.RELEASE_DOCUMENT_VERSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CAN_ACCESS_P4_SEALED,1,1,Y,sql/19_fix_document_digest_chunk.sql,192
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.RELEASE_DOCUMENT_VERSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/19_fix_document_digest_chunk.sql,175
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.RELEASE_DOCUMENT_VERSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_UNIT,1,1,Y,sql/19_fix_document_digest_chunk.sql,215
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.RELEASE_DOCUMENT_VERSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ACTIVE_ASSIGNMENT,1,1,Y,sql/19_fix_document_digest_chunk.sql,200
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.RELEASE_DOCUMENT_VERSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_VALID_GRANT,2,2,Y,sql/19_fix_document_digest_chunk.sql,201; 216
+package to package,sql/19_fix_document_digest_chunk.sql,JF_DOCUMENT_API.RELEASE_DOCUMENT_VERSION,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,5,5,Y,sql/19_fix_document_digest_chunk.sql,177; 188; 193; 202; 217
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.CLAIM_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.CLEAR_CLAIM_CONTEXT,2,2,Y,sql/20_report_datasets.sql,496; 499
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.CLAIM_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_LOCATION,1,1,Y,sql/20_report_datasets.sql,171
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.CLAIM_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,4,4,Y,sql/20_report_datasets.sql,170; 424; 459; 484
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.CLAIM_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,9,9,Y,sql/20_report_datasets.sql,183; 184; 185; 189; 190; 191; 203; 206; 207
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.CLAIM_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,4,4,Y,sql/20_report_datasets.sql,143; 154; 158; 163
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.CLAIM_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.REVALIDATE_PRINCIPAL_SCOPE,1,1,Y,sql/20_report_datasets.sql,162
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.CLAIM_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.SET_CLAIM_CONTEXT,1,1,Y,sql/20_report_datasets.sql,177
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.COMPLETE_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,3,3,Y,sql/20_report_datasets.sql,581; 592; 599
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.CREATE_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/20_report_datasets.sql,78
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.CREATE_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_REGION,1,1,Y,sql/20_report_datasets.sql,83
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.CREATE_JOB,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,2,2,Y,sql/20_report_datasets.sql,72; 80
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.GET_OUTPUT_META,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/20_report_datasets.sql,626
+package to package,sql/20_report_datasets.sql,JF_REPORT_API.GET_OUTPUT_META,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,3,3,Y,sql/20_report_datasets.sql,628; 638; 642
+package to package,sql/22_process_bar_api.sql,JF_PROCESS_API.DENY,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.RAISE_PUBLIC_DENIAL,1,1,Y,sql/22_process_bar_api.sql,43
+package to package,sql/22_process_bar_api.sql,JF_PROCESS_API.GET_PROCESS_BAR,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_ID,1,1,Y,sql/22_process_bar_api.sql,67
+package to package,sql/22_process_bar_api.sql,JF_PROCESS_API.GET_PROCESS_BAR,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.GET_PRINCIPAL_LOCATION,1,1,Y,sql/22_process_bar_api.sql,156
+package to package,sql/22_process_bar_api.sql,JF_PROCESS_API.GET_PROCESS_BAR,sql/04_sec_pkg_and_vpd.sql,JF_SEC_PKG.HAS_ROLE,8,8,Y,sql/22_process_bar_api.sql,71; 109; 110; 146; 147
+policy,sql/06_enable_vpd.sql,JF_VPD_COURT_FILE,sql/04_sec_pkg_and_vpd.sql,JF_VPD.COURT_FILE_PREDICATE,1,1,Y,sql/06_enable_vpd.sql,36
+policy,sql/06_enable_vpd.sql,JF_VPD_DOCUMENT,sql/04_sec_pkg_and_vpd.sql,JF_VPD.DOCUMENT_PREDICATE,1,1,Y,sql/06_enable_vpd.sql,46
+policy,sql/06_enable_vpd.sql,JF_VPD_PARTY_CONTACT,sql/04_sec_pkg_and_vpd.sql,JF_VPD.PARTY_CONTACT_PREDICATE,1,1,Y,sql/06_enable_vpd.sql,56
+policy,sql/06_enable_vpd.sql,JF_VPD_POL_INV,sql/04_sec_pkg_and_vpd.sql,JF_VPD.POLICE_INV_PREDICATE,1,1,Y,sql/06_enable_vpd.sql,6
+policy,sql/06_enable_vpd.sql,JF_VPD_POL_RPT,sql/04_sec_pkg_and_vpd.sql,JF_VPD.POLICE_RPT_PREDICATE,1,1,Y,sql/06_enable_vpd.sql,16
+policy,sql/13_trusted_handoff_security.sql,JF_VPD_PROS_CASE,sql/04_sec_pkg_and_vpd.sql,JF_VPD.PROSECUTION_CASE_PREDICATE,1,1,Y,sql/13_trusted_handoff_security.sql,254
+policy,sql/13_trusted_handoff_security.sql,JF_VPD_PROS_CASE_INS,sql/13_trusted_handoff_security.sql,JF_VPD_HANDOFF.CASE_INSERT_PREDICATE,1,1,Y,sql/13_trusted_handoff_security.sql,264
+record handover,JF_ASSESSMENT,DO_SUBMIT,JF_REVIEW,LOAD_QUEUE,0,0,Y,sql/07_api_types_and_core.sql,2563
+record handover,JF_POLICE_REPORT,DO_CERTIFY,JF_INTAKE,LOAD_INTAKE,0,0,Y,sql/14_api_handoff_trusted.sql,577
+record handover,JF_REVIEW,DO_RELEASE,JF_REGISTRY,LOAD_INBOX,0,0,Y,sql/14_api_handoff_trusted.sql,686
