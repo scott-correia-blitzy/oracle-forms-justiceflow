@@ -1,28 +1,52 @@
 ---
 title: "How a difference is classified"
 config:
-  themeCSS: ".marker { overflow: visible; } .marker path { transform: translateX(-5px); }"
+  layout: grid
+  themeCSS: ".label p { line-height: 1.25; } .edgeLabel foreignObject { overflow: visible; } .edgeLabel p { box-shadow: 4px 0 #FFFFFF, -4px 0 #FFFFFF; } .marker { overflow: visible; } .marker path { transform: translateX(-3px); }"
   flowchart:
-    wrappingWidth: 340
-    curve: bumpY
+    wrappingWidth: 1000
     padding: 8
-    nodeSpacing: 16
-    rankSpacing: 38
+    minNodeWidth: 60
+  grid:
+    columnGap: 76
+    rowGap: 60
+    containerPadding: 0
+    titleGap: 0
+    placements:
+      W: { row: 1, column: 2 }
+      Q4: { row: 1, column: 4, verticalAlign: bottom }
+      C: { row: 2, column: 1 }
+      Q1: { row: 2, column: 2 }
+      Q2: { row: 2, column: 3 }
+      Q3: { row: 2, column: 4 }
+      M: { row: 3, column: 2 }
+      Q5: { row: 3, column: 4 }
+      Q6: { row: 3, column: 5 }
+      D: { row: 4, column: 4, verticalAlign: bottom }
+      K: { row: 4, column: 5 }
 ---
 flowchart TB
-  C["Compare the case"]:::target
-  Q1{{"Equal in every compared aspect,
-with no required difference missing?"}}
+  C["Compare
+the case"]:::target
+  Q1{{"Equal in every compared
+aspect, with no required
+difference missing?"}}
   M["Match"]:::target
-  Q2{{"Listed as an allowed difference?"}}
-  Q3{{"Required, not only proposed?"}}
-  Q4{{"Required: are its terms agreed,
-or is a test log enough?"}}
+  Q2{{"Listed as
+an allowed
+difference?"}}
+  Q3{{"Required, not
+only proposed?"}}
+  Q4{{"Required: are its
+terms agreed, or is
+a test log enough?"}}
   Q5{{"Proposed: has the
 customer decided?"}}
-  Q6{{"Does the result follow
-its terms or the decision?"}}
-  K["Confirmed difference"]:::target
+  Q6{{"Does the result
+follow its terms or
+the decision?"}}
+  K["Confirmed
+difference"]:::target
   W["Case waits for the decision:
 agreed terms are missing,
 such as the watermark text.
@@ -37,24 +61,17 @@ Records or Access Admin."]:::rest
   Q3 -->|"yes"| Q4
   Q4 -->|"yes"| Q6
   Q4 -->|"no"| W
-  Q2 ~~~ W
   Q2 -->|"no"| D
   Q2 -->|"yes"| Q3
   Q5 -->|"no: today's
 behavior applies"| D
   Q5 -->|"yes"| Q6
-  Q6 --->|"no: rejected, or
-not as agreed"| D
+  Q6 -->|"no: rejected,
+or not as
+agreed"| D
   Q6 -->|"yes"| K
-  W -->|"compare
-again after
-the decision"| C
-  D -->|"compare
-again after
-the fix"| C
-  linkStyle 2,13 translate:0 -1px
-  linkStyle 6,10 interpolate rounded translate:0 -2px
-  linkStyle 8,12 interpolate stepAfter translate:0 -3.5px
-  linkStyle 14,15 interpolate stepAfter translate:0 3.5px
+  W -->|"compare again
+after the decision"| C
+  D -->|"compare again after the fix"| C
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

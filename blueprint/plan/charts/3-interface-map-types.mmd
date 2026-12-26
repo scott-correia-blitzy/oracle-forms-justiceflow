@@ -1,23 +1,27 @@
 ---
 title: "Interfaces outside the sample by class"
 config:
-  layout: elk
-  elk:
-    nodePlacementStrategy: NETWORK_SIMPLEX
+  layout: layered
+  markdownAutoWrap: false
+  themeCSS: ".label div { line-height: 1.25 !important; } .edgeLabel div { line-height: 1.1 !important; } .edgeLabel p { padding: 0 4px; } .marker { overflow: visible; } .arrowMarkerPath { translate: -3px 0; }"
   flowchart:
     wrappingWidth: 340
-    padding: 10
-    nodeSpacing: 18
-    rankSpacing: 120
+    padding: 8
+    nodeSpacing: 19
+    rankSpacing: 110
+    titleTopMargin: 20
 ---
 flowchart LR
   M["Menu"]:::target
   F["`12 other forms,
-251 triggers, 186 program units`"]:::target
+251 triggers,
+186 program units`"]:::target
   R["5 other reports"]:::target
-  P["Review, registry and hearing packages"]:::rest
+  P["`Review, registry
+and hearing packages`"]:::rest
   T["Tables with a row filter"]:::rest
-  G["Report and handoff routines"]:::rest
+  G["`Report and
+handoff routines`"]:::rest
   L["jf_common, sample module"]:::sample
   U["Program units of the same form"]:::target
   A["JF_API packages, 2 in the sample"]:::rest
@@ -33,18 +37,13 @@ sample package`"]:::sample
   F -->|"445 call pairs"| U
   F -->|"89 package calls"| A
   F -->|"28 hosted instances"| J
-  J -->|"`15 event checks
-in 14 triggers:
-JfSideNav 12,
-JfSchedulerCalendar 2,
-JfMetricCards 1`"| F
+  J -->|"`15 event checks in 14 triggers: JfSideNav 12,
+JfSchedulerCalendar 2, JfMetricCards 1`"| F
   R -->|"5 dataset calls"| Q
   P -->|"8 handoff calls"| H
   T -->|"4 policies"| V
-  G -->|"`1 context,
-JF_RPT_CTX`"| S
-  G -->|"`1 context,
-JF_HANDOFF_CTX`"| K
+  G -->|"`1 context, JF_RPT_CTX`"| S
+  G -->|"`1 context, JF_HANDOFF_CTX`"| K
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

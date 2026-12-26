@@ -11,11 +11,11 @@ flowchart TB
   F["`Future-state rule FBR-02
 Business logic runs in service layers and existing packages`"]:::target
   R["`Requirement REQ-38
-Record a decision with a reason code and text per selected allegation`"]:::target
+The web client records a decision with a reason code and text per selected allegation`"]:::target
   L["`Backlog item BL-16
 Assessment and decision commands`"]:::target
   T["`Test TC-38
-Run one step in both clients; compare rows and audit`"]:::target
+One step runs in both clients; rows and audit are compared`"]:::target
   C["`Criterion AC-38
 Both clients store one decision with equal reasons, review flag and latest status for one authorized case. Missing input, or an assessment version from another case, stores nothing. No outcome adds a handoff row.`"]:::target
   F --> R --> L --> T --> C

@@ -2,39 +2,35 @@
 title: "Call interfaces of the sample"
 config:
   layout: elk
+  themeVariables:
+    fontSize: 22px
+  themeCSS: ".marker { overflow: visible; } .marker path { transform-origin: 10px 5px; transform: translateX(-3px) scale(1.15); } .flowchart-link { stroke-width: 1.4px !important; } foreignObject div { line-height: 1.35 !important; } .edgeLabel p { padding: 0 4px; } .flowchartTitleText { font-size: 25px !important; }"
   elk:
     nodePlacementStrategy: NETWORK_SIMPLEX
   flowchart:
     curve: linear
     wrappingWidth: 340
-    padding: 4
-    nodeSpacing: 32
-    rankSpacing: 70
+    padding: 5
+    titleTopMargin: 22
 ---
 flowchart LR
   T3["`Triggers of
-JF_POLICE_
-REPORT,
+JF_POLICE_REPORT,
 sample form`"]:::sample -->|"`23 trigger-to-unit
-45 unit-to-unit
-pairs`"| F3["`JF_POLICE_
-REPORT
+45 unit-to-unit pairs`"| F3["`JF_POLICE_REPORT
 sample form`"]:::sample
   T1["`Triggers of
 JF_CASE,
 sample form`"]:::sample -->|"`16 trigger-to-unit
-5 unit-to-unit
-pairs`"| F1["`JF_CASE
+5 unit-to-unit pairs`"| F1["`JF_CASE
 sample form`"]:::sample
-  R["`JF_RPT_CROWN_
-PIPELINE
+  R["`JF_RPT_CROWN_PIPELINE
 sample report`"]:::sample --->|"1 call"| E["`JF_REPORT_API
 supporting package`"]:::rest
   T2["`Triggers of
 JF_ASSESSMENT,
 sample form`"]:::sample -->|"`25 trigger-to-unit
-49 unit-to-unit
-pairs`"| F2["`JF_ASSESSMENT
+49 unit-to-unit pairs`"| F2["`JF_ASSESSMENT
 sample form`"]:::sample
   F3 -->|"9 calls"| O["`JF_POLICE_API
 sample package`"]:::sample
