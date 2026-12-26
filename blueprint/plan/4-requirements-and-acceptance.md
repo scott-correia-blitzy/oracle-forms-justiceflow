@@ -18,7 +18,7 @@ Acceptance requires observable parity across all four domains and a named test a
 
 **Evidence limits.** The evidence covers the committed JusticeFlow repository (69 code files, 27,854 lines of code) and the Technical Specification; no proof slice has been built or executed against a live Oracle Forms 14c runtime, process sign-off items remain open, and no claim goes beyond that evidence.
 
-**Next technical decision.** Police and Crown reviewers confirm the inquiry criteria, named accounts and test data needed to record the matching Forms cases.
+**Next technical decision.** Police and Crown reviewers confirm the proof-slice acceptance criteria, named accounts and test data needed to record the matching Forms cases.
 
 ## Functional requirements
 
