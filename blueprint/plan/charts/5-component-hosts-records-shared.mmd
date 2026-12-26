@@ -6,7 +6,8 @@ config:
     nodePlacementStrategy: SIMPLE
   flowchart:
     wrappingWidth: 340
-    padding: 32
+    minNodeWidth: 170
+    padding: 14
 ---
 flowchart LR
   JF_HOME["JF_HOME"]:::target
@@ -25,5 +26,5 @@ flowchart LR
   JF_AUDIT --> JfAppHeader & JfSideNav
   JF_REPORTS --> JfAppHeader & JfSideNav
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
-  classDef component line-height:43px
+  classDef component line-height:61px
   class JfMetricCards,JfAppHeader,JfSideNav component

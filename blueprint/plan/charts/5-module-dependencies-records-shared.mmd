@@ -3,13 +3,14 @@ title: "Module dependencies in records and shared screens"
 config:
   layout: elk
   elk:
-    nodePlacementStrategy: NETWORK_SIMPLEX
+    nodePlacementStrategy: LINEAR_SEGMENTS
     forceNodeModelOrder: true
   flowchart:
     curve: linear
     wrappingWidth: 340
-    minNodeWidth: 60
-    padding: 22
+    minNodeWidth: 206
+    padding: 4
+    titleTopMargin: 16
 ---
 flowchart LR
   JF_HOME["`JF_HOME
@@ -49,3 +50,9 @@ flowchart LR
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
+  classDef caller line-height:19px
+  classDef library line-height:106px
+  classDef script line-height:68px
+  class JF_HOME,JF_QUEUE,JF_MENU,JF_RECORDS,JF_ACCESS_ADMIN,JF_AUDIT,JF_REPORTS,JF_RPT_CASE_AUDIT_HISTORY,JF_RPT_RECORDS_RETENTION caller
+  class jf_common library
+  class sql07,sql08,sql16,sql12,sql20 script

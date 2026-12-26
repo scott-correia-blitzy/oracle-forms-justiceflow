@@ -1,50 +1,71 @@
 ---
 title: "How one agency adopts the web client"
 config:
+  layout: elk
+  elk:
+    cycleBreakingStrategy: MODEL_ORDER
+    nodePlacementStrategy: NETWORK_SIMPLEX
+  themeCSS: ".marker { overflow: visible; } .marker path { transform: translateX(-2.5px); }"
   flowchart:
     wrappingWidth: 340
-    padding: 10
-    nodeSpacing: 65
-    rankSpacing: 50
-    subGraphTitleMargin:
-      top: 4
-      bottom: 32
+    minNodeWidth: 0
+    padding: 5
 ---
-flowchart TB
-  A["1. Module accepted
-in its phase"]:::target --> B["2. Agency reviewers
-approve it"]:::target --> C["3. Module opens in the
-agency's web navigation"]:::target
-  subgraph S2["Side by side, on the
-same packages and tables"]
-    D["4. Opened modules:
-users work in the web client"]:::target
-    E["5. Waiting modules:
-users work in Oracle Forms"]:::sample
-  end
-  C --> D
-  subgraph S3["Switch-off needs both"]
-    F["6. Every module it runs
-is in web use with
-parity sign-off"]:::target
-    G["7. M-10 complete:
-cut-over verification
+flowchart LR
+  A["1. Module
+accepted
+in its phase"]:::target
+  B["2. Agency
+reviewers
+approve it"]:::target
+  H["8. Oracle
+Forms is
+switched off
+for the agency:
+needs both
+6 and 7"]:::rest
+  C["3. Module
+opens in the
+agency's web
+navigation"]:::target
+  F["6. Every
+module it runs
+is in web use
+with parity
+sign-off"]:::target
+  G["7. M-10
+complete:
+cut-over
+verification
 passes"]:::rest
-  end
-  W["Way back: withdraw
-the module from the
-web navigation and
-use its Forms version,
-same named account,
+  D["4. Opened
+modules: users
+work in the
+web client"]:::target
+  E["5. Waiting
+modules: users
+work in Oracle
+Forms, on the
+same packages
+and tables"]:::sample
+  W["Way back:
+withdraw the
+module from the
+web navigation
+and use its Forms
+version, same
+named account,
 no data converted"]:::sample
-  D --> F
-  E ~~~ G
+  A --> B --> C
+  C --> D
+  E -->|"once each
+passes
+steps 1 to 3"| D
   D -.->|"if needed,
 until step 8"| W
-  W -.->|"after the fix"| A
-  F --> H["8. Oracle Forms
-is switched off
-for the agency"]:::rest
+  W -.->|"&nbsp;after the fix&nbsp;"| A
+  D --> F
+  F --> H
   G --> H
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
