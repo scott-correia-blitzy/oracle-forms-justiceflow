@@ -2,51 +2,81 @@
 title: "Client that serves each agency by phase"
 config:
   layout: dagre
+  themeCSS: ".marker { overflow: visible; } .marker path { transform: translateX(-5.5px); } foreignObject div { line-height: 1.25 !important; } .edgeLabel p { padding: 0 3px; }"
   flowchart:
-    curve: monotoneY
+    curve: basis
     wrappingWidth: 1000
-    padding: 6
-    minNodeWidth: 300
-    nodeSpacing: 40
-    rankSpacing: 36
-    titleTopMargin: 84
+    padding: 4
+    minNodeWidth: 100
+    nodeSpacing: 4
+    rankSpacing: -4
+    titleTopMargin: -34
     subGraphTitleMargin:
       top: 6
-      bottom: 138
+      bottom: 90
 ---
 flowchart TB
-  subgraph R["A module opens to an agency after phase acceptance and agency approval. Until then, its entry in the web navigation
-is marked Oracle Forms, and the user opens Oracle Forms separately with the same named account.
-Every report is requested in Oracle Forms until the wave 3 reporting screen opens, even one whose replacement has
-passed parity. The .NET worker never takes those jobs.
-Solid arrow: order of the phases. Dotted arrow: a record in shared Oracle tables, read through public packages. While only
-the earlier phase is open, it crosses between the web client and Oracle Forms. Neither client calls the other."]
+  subgraph R["A module opens to an agency after phase acceptance and agency approval. Until then, its entry in the web navigation is marked
+Oracle Forms, and the user opens Oracle Forms separately with the same named account. Every report is requested in Oracle Forms
+until the wave 3 reporting screen opens, even one whose replacement has passed parity. The .NET worker never takes those jobs.
+Solid arrow: order of the phases. Dotted arrow: a record in shared Oracle tables, read through public packages. While only the earlier
+phase is open, it crosses between the web client and Oracle Forms. Neither client calls the other.
+Amber border: proof slice and sample. Blue border: domain waves. Gray border: cross-cutting and retirement."]
+    direction LR
+    H["Retirement
+Ends Oracle
+Forms 14c and
+Oracle Reports.
+Web client only,
+agency by
+agency: M-10 first,
+then parity sign-off
+for every module
+the agency runs"]:::rest
     A["Proof slice
-Oracle Forms for every agency"]:::sample
+Oracle Forms for
+every agency"]:::sample
     B["Sample, first pass
-Oracle Forms for every agency"]:::sample
+Oracle Forms for
+every agency"]:::sample
     C["Sample, remainder
-Police reports, Crown cases, assessment"]:::target
+Web client:
+police reports,
+Crown cases,
+assessment"]:::sample
     D["Domain wave 1
-Crown intake and review"]:::target
+Web client:
+Crown intake
+and review"]:::target
     E["Domain wave 2
-Court screens, documents for police and Crown"]:::target
+Web client:
+court screens,
+documents
+for police
+and Crown"]:::target
     F["Domain wave 3
-Records, audit, and the reporting screen, which
-takes report requests and shows their status"]:::target
+Web client:
+records, audit,
+and the reporting
+screen, which
+takes report
+requests
+and shows
+their status"]:::target
     G["Cross-cutting
-Home, queue, menu, access administration
-Accepted at M-09, then opens to agencies"]:::target
+Web client:
+home, queue,
+menu, access
+administration
+Accepted at M-09,
+then opens
+to agencies"]:::rest
   end
-  H["Retirement
-Ends Oracle Forms 14c and Oracle Reports.
-Web client only, agency by agency: M-10 first, then
-parity sign-off for every module the agency runs"]:::rest
-  A -- "Work may start after M-02,
-the proof slice exit, and
-overlaps the later phases" --> G
-  G ~~~ F
+  A ~~~ B
+  A ~~~ B
   A --> B
+  A ~~~ B
+  A ~~~ B
   B --> C
   C -. "Police report
 to intake" .-> D
@@ -56,13 +86,24 @@ to review" .-> D
   D -. "Return notice
 to police" .-> C
   D -. "Review
-to registry" .-> E
+to
+registry" .-> E
   D --> E
   E --> F
-  E ~~~ F
-  F -- "Work closes at M-09, after
-M-08, the exit of wave 3" --> G
+  A -- "Work may start
+after M-02, the
+proof slice exit,
+and overlaps the
+later phases" --> G
+  F -- "Work closes
+at M-09,
+after M-08,
+the exit of
+wave 3" --> G
   G ---> H
+  H ~~~~ G
+  G ~~~ F
+  F ~~~ E
   linkStyle default stroke-width:2px
   classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
