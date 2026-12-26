@@ -272,11 +272,11 @@ The backlog groups implementation and comparison work by the gate each item supp
 | **BL-16** | Assessment and decision commands | WP-05 |
 | **BL-17** | Prosecution commands | WP-05 |
 | **BL-07** | Library services and React shell | WP-03 |
-| **BL-08** | AppHeader component | WP-03 |
-| **BL-09** | SideNav component | WP-03 |
-| **BL-10** | ProcessBar component | WP-03 |
-| **BL-11** | MetricCards component | WP-03 |
-| **BL-12** | ActivityTimeline component | WP-03 |
+| **BL-08** | `AppHeader` component | WP-03 |
+| **BL-09** | `SideNav` component | WP-03 |
+| **BL-10** | `ProcessBar` component | WP-03 |
+| **BL-11** | `MetricCards` component | WP-03 |
+| **BL-12** | `ActivityTimeline` component | WP-03 |
 | **BL-13** | Transaction runner and boundary records | WP-03 |
 | **BL-18** | Handoff across the two clients | WP-06 |
 | **BL-19** | Report endpoint and worker | WP-06 |
