@@ -486,7 +486,7 @@ Lists are pipe-separated; positions are one-based, `lane_idx` zero-based. Zero, 
 | **`JfSchedulerCalendar`** | `LANES` list; `BOOKINGS` list: `booking_id~lane_idx~start_min~end_min~status~label`; `SELECTED_ID`, `TITLE`, `DATE_RANGE`, `TIMEZONE`, `FONT_SIZE`, `SCALE` | 100 bookings; invalid ones dropped. Statuses (trimmed, lower-cased): `adjourned`, `blocked`, `conflict`, `cancelled`, `proposed`, otherwise `confirmed`. |
 | **`JfAppHeader`** | `TITLE`, `USER_TEXT` | None |
 
-**Reporting (FBR-06).** A snapshot contains the rows copied at claim. Printed scope uses the creation region. Entitlement and row selection use the requester's roles, region and location at claim. `JusticeFlow.Reporting` provides the C# contract `IReportJobs` to `JusticeFlow.Api` and `JusticeFlow.ParityHarness`. `JusticeFlow.Api` owns the separate HTTP contract below.
+**Reporting (FBR-06).** A snapshot contains the rows copied at claim. Its scope code keeps the creation region. Entitlement and row selection use the requester's roles, region and location at claim. `JusticeFlow.Reporting` provides the C# contract `IReportJobs` to `JusticeFlow.Api` and `JusticeFlow.ParityHarness`. `JusticeFlow.Api` owns the separate HTTP contract below.
 
 | Step | Contract and responsibility (design intent) | Commit point |
 | --- | --- | --- |

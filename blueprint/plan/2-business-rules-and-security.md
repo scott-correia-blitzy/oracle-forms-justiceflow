@@ -484,7 +484,7 @@ The answers to these questions are not stated in the plan.
 | **Target controls** | What storage and retention apply to boundary logs? What idle interval ends a held transaction, and what watermark text is accepted? |
 | **Sign-off** | Who decides the remedy for SF-01 to SF-20, and by which gate? Who approves the query and transaction records, and which security or compliance decisions are conditions for cut-over? |
 
-**Discrepancies.** Executable code governs where prose and code disagree. The [discrepancy inventory](data/2-discrepancies.csv) contains 219 rows in nine topics. Discrepancies rank by modules affected, highest first; equal counts keep the inventory order. Modules affected are those that hold the governing code or depend on it through calls or shared behavior.
+**Discrepancies.** Executable code governs where prose and code disagree. The [discrepancy inventory](data/2-discrepancies.csv) contains 230 rows in nine topics. Discrepancies rank by modules affected, highest first; equal counts keep the inventory order. Modules affected are those that hold the governing code or depend on it through calls or shared behavior.
 
 | Topic | Disagreements |
 | --- | ---: |
@@ -493,7 +493,7 @@ The answers to these questions are not stated in the plan.
 | **Database schema** | 36 |
 | **Handoff** | 29 |
 | **Package surface** | 8 |
-| **Reports** | 14 |
+| **Reports** | 25 |
 | **Screens and navigation** | 76 |
 | **Security rules** | 17 |
 | **Transactions** | 5 |
