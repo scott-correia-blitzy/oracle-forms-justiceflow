@@ -243,8 +243,10 @@ List and total match only those three. PC-28 adds higher IDs that fail the row f
 | **Police and court workspace branches** | Those roles are not offered the proof-slice screens. |
 
 **Difference policy.** Observable data, rules, refusals, state changes, transactions, events and limits must match. Report parity also checks rows, scope, ten columns, order, titles and headings.
-FBR-08 lists intended differences and does not authorize them; a proposed one needs customer confirmation. Any unlisted difference is a defect; the case remains open until correction and a new comparison.
+Any unlisted difference is a defect; the case remains open until correction and a new comparison.
 See Target design, Current-to-future-state gap analysis for classification.
+
+**Intended parity differences.** FBR-08 lists these without authorizing them; a proposed one needs customer confirmation.
 
 | Difference | Current behavior | Status and rule | Customer confirms | Until then |
 | --- | --- | --- | --- | --- |
@@ -383,7 +385,7 @@ Acceptance preserves both partial behaviors listed under Evidence appendix, Assu
 | design intent | Planned or extrapolated, not yet proven on a built slice | INFERRED |
 | not stated in the plan | A gap in the inputs, listed as an open question | NOT VERIFIED |
 
-**Agreed terms.** What the customer confirms for a listed difference, such as its content, storage or value. The difference table in [Functional parity matrix](#functional-parity-matrix) names it for each difference. A result meets the agreed terms when it differs from Oracle Forms only in that way.
+**Agreed terms.** What the customer confirms for a listed difference, such as its content, storage or value. The Intended parity differences table in [Functional parity matrix](#functional-parity-matrix) names it for each difference. A result meets the agreed terms when it differs from Oracle Forms only in that way.
 
 **Assessment version.** One saved state of a case's assessment. Each charging decision belongs to one allegation and one version.
 

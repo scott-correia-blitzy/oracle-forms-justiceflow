@@ -170,7 +170,7 @@ The target rules apply to every agency. Database protection stays in Oracle.
 | **FBR-07** | Agency-by-agency coexistence preserves cross-agency trusted handoffs (JF_HANDOFF_INTERNAL, outbox/inbox queues) while agencies transition from Oracle Forms to .NET and React. | Agencies move independently. | Public packages, retained delivery. |
 | **FBR-08** | Initial migration preserves current functional behavior and data contracts; screen layout and workflow redesign are deferred to a separate post-parity phase. | Cut-over depends on observable parity. | `JusticeFlow.ParityHarness`, agency acceptance gates. |
 
-These enforcement choices are design intent. FBR-06 covers how output is generated, not whether users receive a file. Customers confirm this and other proposed differences under Requirements and acceptance, Functional parity matrix.
+These enforcement choices are design intent. FBR-06 covers how output is generated, not file delivery to users. Customers confirm this and other proposed differences under Requirements and acceptance, Functional parity matrix, Intended parity differences.
 
 **Transaction boundaries.** The [commit inventory](data/2-commit-inventory.csv) contains 814 rows. Sites rank by boundary type, then forms by commit points.
 
