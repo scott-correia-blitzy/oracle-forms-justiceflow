@@ -1,53 +1,90 @@
 ---
 title: "Containers of the whole target"
 config:
+  layout: grid
+  themeCSS: ".label p { line-height: 1.2; } .marker { overflow: visible; } .marker path { transform-origin: 10px 5px; transform: translateX(-3px) scale(0.85); }"
+  grid:
+    rowGap: 26
+    columnGap: 86
+    cellGap: 13
+    containerPadding: 0
+    titleGap: 0
+    placements:
+      U: { row: 1, column: 1, verticalAlign: top }
+      WEB: { row: 1, column: 1, verticalAlign: top }
+      NET: { row: 1, column: 2, verticalAlign: top }
+      ORA: { row: 2, column: 2, verticalAlign: top, horizontalAlign: left }
+      PH: { row: 1, column: 3, verticalAlign: top }
+      API: { row: 1, column: 1, verticalAlign: top, horizontalAlign: left }
+      SVC: { row: 1, column: 2, verticalAlign: top }
+      SE: { row: 2, column: 1, horizontalAlign: left }
+      DA: { row: 2, column: 2, horizontalAlign: right }
+      SH: { row: 1, column: 1 }
+      CO: { row: 1, column: 1 }
+      FC: { row: 1, column: 1 }
+      FP: { row: 1, column: 1 }
+      FO: { row: 1, column: 1 }
+      FR: { row: 1, column: 1 }
+      FT: { row: 1, column: 1 }
+      FA: { row: 1, column: 1 }
+      CW: { row: 1, column: 1 }
+      CA: { row: 1, column: 1 }
+      CT: { row: 1, column: 1 }
+      AA: { row: 1, column: 1 }
+      RP: { row: 1, column: 1 }
+      RE: { row: 1, column: 1 }
+      PR: { row: 1, column: 1 }
+      HO: { row: 1, column: 1 }
+      SC: { row: 2, column: 1 }
+      PK: { row: 2, column: 2 }
+      TB: { row: 1, column: 1 }
   flowchart:
     wrappingWidth: 340
     minNodeWidth: 0
-    padding: 5
-    nodeSpacing: 7
-    rankSpacing: 13
-    titleTopMargin: 16
-    subGraphTitleMargin:
-      top: 0
-      bottom: 18
+    padding: 3
+    titleTopMargin: 12
+    diagramPadding: 2
 ---
 flowchart TB
-  U["Named users of every agency"]
-  subgraph WEB["React web client"]
-    direction TB
-    SH["web/shell"]:::target ~~~ CO["web/components"]:::target
-    FC["web/features/
-casework"]:::target ~~~ FP["web/features/
-police-reporting"]:::target
-    FO["web/features/
-court-operations"]:::target ~~~ FR["web/features/
-records"]:::target
-    FT["web/features/
-reporting"]:::target ~~~ FA["web/features/
-access-administration"]:::target
-  end
+  U["Named users
+of every agency"]
   PH["JusticeFlow.
 ParityHarness,
-verification only"]:::target
+verification
+only"]:::target
+  subgraph WEB["React web client"]
+    SH["web/shell"]:::target
+    CO["web/components"]:::target
+    FC["web/features/
+casework"]:::target
+    FP["web/features/
+police-reporting"]:::target
+    FO["web/features/
+court-operations"]:::target
+    FR["web/features/
+records"]:::target
+    FT["web/features/
+reporting"]:::target
+    FA["web/features/
+access-
+administration"]:::target
+  end
   subgraph NET[".NET services"]
-    API["JusticeFlow.Api"]:::target
-    SE["JusticeFlow.Sessions"]:::target
-    DA["JusticeFlow.Data"]:::target
+    API["JusticeFlow.
+Api"]:::target
+    SE["JusticeFlow.
+Sessions"]:::target
+    DA["JusticeFlow.
+Data"]:::target
     subgraph SVC["Services of the domains"]
-      direction TB
-      CW["JusticeFlow.
-Casework"]:::target ~~~ CT["JusticeFlow.
-CourtOperations"]:::target
-      RP["JusticeFlow.
-Reporting"]:::target ~~~ RE["JusticeFlow.
-Records"]:::target
-      PR["JusticeFlow.
-PoliceReporting"]:::target --> HO["JusticeFlow.
-Handoff"]:::target
-      CA["JusticeFlow.
-ChargeAssessment"]:::target ~~~ AA["JusticeFlow.
-AccessAdministration"]:::target
+      CW["JusticeFlow.Casework"]:::target
+      CA["JusticeFlow.ChargeAssessment"]:::target
+      CT["JusticeFlow.CourtOperations"]:::target
+      AA["JusticeFlow.AccessAdministration"]:::target
+      RP["JusticeFlow.Reporting"]:::target
+      RE["JusticeFlow.Records"]:::target
+      PR["JusticeFlow.PoliceReporting"]:::target
+      HO["JusticeFlow.Handoff"]:::target
     end
   end
   subgraph ORA["Retained Oracle Database"]
@@ -58,34 +95,31 @@ packages"]:::rest
     TB["Tables of JF_DATA
 and JF_SEC"]:::rest
   end
-  U --> WEB
-  WEB -->|"HTTP"| API
-  SC -..->|"row filter policies"| TB
-  API --> SVC
-  API --->|"signed-in
+  API -->|"signed-in
 user"| SE
-  DA -...->|"report worker calls
-as JF_REPORT_SVC,
-signed in directly, to
-JF_REPORT_API only"| PK
-  DA --> SE
-  PK --->|"helper calls"| SC
   PH -->|"report jobs
 over HTTP"| API
-  API -->|"session start
-and sign-out"| DA
-  SVC ---> DA
-  PH -..->|"typed
-contracts"| SVC
-  PK -->|"reads and writes"| TB
+  PR --> HO
+  DA -->|"requests made as
+the named user on a
+checked connection"| PK
   PH -.->|"typed
 contracts"| DA
-  DA ----->|"requests made as the named user
-on a checked connection"| PK
-  WEB ~~~ API
-  DA ~~~ PK
-  PK ~~~ TB
-  API ~~~ SVC
-  SE ~~~ PK
+  API -->|"session start
+and sign-out"| DA
+  PK -->|"reads and
+writes"| TB
+  API --> SVC
+  WEB -->|"HTTP"| API
+  DA -.->|"report worker calls as
+JF_REPORT_SVC, signed in
+directly, to JF_REPORT_API only"| PK
+  SVC --> DA
+  PK -->|"helper calls"| SC
+  SC -.->|"row filter policies"| TB
+  U --> WEB
+  PH -.->|"typed
+contracts"| SVC
+  DA --> SE
   classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
   classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
