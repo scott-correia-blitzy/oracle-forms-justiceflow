@@ -1,0 +1,31 @@
+---
+title: "Records and shared forms and the Java components they host"
+config:
+  layout: elk
+  themeCSS: ".marker { overflow: visible; } .marker path { transform-origin: 10px 5px; transform: translateX(-3px) scale(0.85); } .outer-path { mix-blend-mode: multiply; }"
+  elk:
+    nodePlacementStrategy: SIMPLE
+  flowchart:
+    wrappingWidth: 340
+    minNodeWidth: 170
+    padding: 14
+---
+flowchart LR
+  JF_HOME["JF_HOME"]:::target
+  JF_QUEUE["JF_QUEUE"]:::target
+  JF_ACCESS_ADMIN["JF_ACCESS_ADMIN"]:::target
+  JF_RECORDS["JF_RECORDS"]:::target
+  JF_AUDIT["JF_AUDIT"]:::target
+  JF_REPORTS["JF_REPORTS"]:::target
+  JfMetricCards(["JfMetricCards"]):::target
+  JfAppHeader(["JfAppHeader"]):::target
+  JfSideNav(["JfSideNav"]):::target
+  JF_HOME --> JfMetricCards & JfAppHeader & JfSideNav
+  JF_QUEUE --> JfAppHeader & JfSideNav
+  JF_ACCESS_ADMIN --> JfAppHeader & JfSideNav
+  JF_RECORDS --> JfAppHeader & JfSideNav
+  JF_AUDIT --> JfAppHeader & JfSideNav
+  JF_REPORTS --> JfAppHeader & JfSideNav
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef component line-height:61px
+  class JfMetricCards,JfAppHeader,JfSideNav component

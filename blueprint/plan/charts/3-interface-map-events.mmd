@@ -1,0 +1,83 @@
+---
+title: "Policies, handoffs and component events of the sample"
+config:
+  layout: elk
+  themeVariables:
+    fontSize: 28px
+  themeCSS: ".marker { overflow: visible; } .marker path { transform-origin: 10px 5px; transform: translateX(-3px) scale(1.12); } .flowchart-link { stroke-width: 1.8px !important; } .edge-pattern-dotted { stroke-dasharray: 4px !important; } foreignObject div { line-height: 1.25 !important; max-width: none !important; } .edgeLabel p { padding: 0 4px; } .cluster-label { translate: 0 5px; } .flowchartTitleText { font-size: 31px !important; }"
+  elk:
+    nodePlacementStrategy: NETWORK_SIMPLEX
+  flowchart:
+    curve: linear
+    wrappingWidth: 600
+    padding: 8
+    titleTopMargin: 24
+---
+flowchart LR
+  subgraph database["Current Oracle Database policies and trusted handoffs"]
+    direction LR
+    KC["`JF_CROWN_API
+sample package,
+sender`"]:::sample
+    KA["`JF_POLICE_API
+sample package,
+sender`"]:::sample
+    P1["`JF_VPD_PROS_CASE
+sample policy, 1 registration on
+table JF_PROSECUTION_CASE,
+predicate in JF_VPD`"]:::sample
+    HI["`JF_HANDOFF_INTERNAL
+sample package`"]:::sample
+    P2["`JF_VPD_PROS_CASE_INS
+sample policy, 1 registration on
+table JF_PROSECUTION_CASE,
+predicate in JF_VPD_HANDOFF`"]:::sample
+    P3["`JF_VPD_POL_RPT
+sample policy, 1 registration on
+table JF_POLICE_REPORT,
+predicate in JF_VPD`"]:::sample
+    IP["`Insert permission,
+set by supporting
+package JF_HANDOFF_PKG
+in JF_HANDOFF_CTX`"]:::rest
+    KC -->|"filtered by"| P1
+    KC -.->|"`1 call, not reached
+by a sample screen,
+domain wave 1`"| HI
+    KA -->|"5 calls"| HI
+    KA -->|"filtered by"| P3
+    HI -->|"`5 calls to
+JF_HANDOFF_PKG`"| IP
+    P2 -->|"predicate reads"| IP
+    HI ~~~|"#160;"| P1
+    P2 ~~~|"#160;"| P3
+  end
+  subgraph forms["Current Oracle Forms screens and the Java components they host"]
+    direction LR
+    M["`JfMetricCards
+CARD_CLICKED, 1 event check`"]:::target
+    A["`JfActivityTimeline
+TIMELINE_SELECTED, 1 event check`"]:::target
+    N["`JfSideNav
+ITEM_CLICKED, 3 event checks`"]:::target
+    B["`JfProcessBar
+STAGE_CLICKED, 1 event check`"]:::target
+    F1["`JF_CASE
+sample form`"]:::sample
+    F3["`JF_POLICE_REPORT
+sample form`"]:::sample
+    F2["`JF_ASSESSMENT
+sample form`"]:::sample
+    H["`JfAppHeader
+no event used,
+0 event checks`"]:::target
+    M -->|"hosted, event handled"| F1
+    A -->|"hosted, event handled"| F1
+    N -->|"hosted, event handled"| F1 & F3 & F2
+    B -->|"hosted, event handled"| F1
+    B -.-|"hosted only"| F3
+    F1 & F3 & F2 -.-|"hosted only"| H
+  end
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

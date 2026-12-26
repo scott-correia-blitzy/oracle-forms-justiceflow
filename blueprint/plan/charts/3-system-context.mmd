@@ -1,0 +1,33 @@
+---
+title: "JusticeFlow at the end state, by domain"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 24
+    rankSpacing: 45
+---
+flowchart TB
+  P["Police staff"] & K["Crown staff"] & C["Court staff"] & A["`Records and
+  audit staff`"] & X["`Access
+  administrators`"] --> D4
+  D4["`Shared Platform, Navigation
+  & Access Administration
+  19 modules`"]:::target
+  D1["`Casework &
+  Charge Assessment
+  16 modules`"]:::target
+  D2["`Court Operations
+  & Scheduling
+  11 modules`"]:::target
+  D3["`Records, Audit
+  & Reporting
+  6 modules`"]:::target
+  D4 -->|"opens screens"| D1 & D2 & D3
+  DB[("`Retained Oracle Database:
+  schemas, JF_API packages, row filters`")]:::rest
+  D4 & D1 & D2 & D3 -->|"`requests made as
+  the named user`"| DB
+  D3 -.->|"`report worker calls
+  as JF_REPORT_SVC`"| DB
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

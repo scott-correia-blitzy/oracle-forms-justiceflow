@@ -1,0 +1,19 @@
+---
+title: "Modules of Records, Audit & Reporting"
+config:
+  flowchart:
+    wrappingWidth: 460
+    nodeSpacing: 14
+    rankSpacing: 70
+---
+flowchart LR
+  D["`Records, Audit
+  & Reporting`"]:::target
+  D --> M01["JF_RECORDS: records screen, held Save"]:::target
+  D --> M02["JF_RPT_CASE_AUDIT_HISTORY: report endpoint"]:::target
+  D --> M03["JF_RPT_RECORDS_RETENTION: report endpoint"]:::target
+  D --> M04["JF_REPORTS: reporting screen"]:::target
+  D --> M05["JF_AUDIT: audit log screen"]:::target
+  D --> M06["sql/20_report_datasets.sql: retained"]:::rest
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

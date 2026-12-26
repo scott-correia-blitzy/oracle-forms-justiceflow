@@ -1,0 +1,48 @@
+---
+title: "Module dependencies in Casework & Charge Assessment"
+config:
+  layout: elk
+  elk:
+    nodePlacementStrategy: NETWORK_SIMPLEX
+    forceNodeModelOrder: true
+  flowchart:
+    curve: linear
+    wrappingWidth: 340
+    minNodeWidth: 60
+    padding: 16
+---
+flowchart LR
+  JF_REVIEW["`JF_REVIEW
+  65 library calls`"]:::target
+  JF_POLICE_REPORT["`JF_POLICE_REPORT
+  94 library calls`"]:::sample
+  JF_INTAKE["`JF_INTAKE
+  49 library calls`"]:::target
+  JF_ASSESSMENT["`JF_ASSESSMENT
+  104 library calls`"]:::sample
+  JF_CASE["`JF_CASE
+  48 library calls`"]:::sample
+  JF_RPT_CROWN_PIPELINE["JF_RPT_CROWN_PIPELINE"]:::sample
+  JF_RPT_QUEUE_AGING["JF_RPT_QUEUE_AGING"]:::target
+  JF_REVIEW -->|"6"| sql14["sql/14"]:::sample
+  JF_REVIEW -->|"6"| sql11["sql/11"]:::sample
+  JF_REVIEW --> jf_common["jf_common"]:::sample
+  JF_POLICE_REPORT -->|"9"| sql14
+  JF_POLICE_REPORT -->|"7"| sql11
+  JF_POLICE_REPORT --> jf_common
+  JF_POLICE_REPORT -->|"1"| sql22["sql/22"]:::rest
+  JF_INTAKE -->|"5"| sql11
+  JF_INTAKE --> jf_common
+  JF_INTAKE -->|"3"| sql07["sql/07"]:::sample
+  JF_ASSESSMENT -->|"4"| sql11
+  JF_ASSESSMENT --> jf_common
+  JF_ASSESSMENT -->|"14"| sql07
+  JF_CASE --> jf_common
+  JF_CASE -->|"4"| sql07
+  JF_CASE -->|"1"| sql22
+  JF_RPT_CROWN_PIPELINE -->|"1"| sql20["sql/20"]:::rest
+  JF_RPT_QUEUE_AGING -->|"1"| sql20
+  jf_common -->|"2"| sql18["sql/18"]:::rest
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

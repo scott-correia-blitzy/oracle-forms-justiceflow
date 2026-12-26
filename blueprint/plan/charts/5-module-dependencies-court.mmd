@@ -1,0 +1,42 @@
+---
+title: "Module dependencies in Court Operations & Scheduling"
+config:
+  layout: elk
+  elk:
+    nodePlacementStrategy: NETWORK_SIMPLEX
+    forceNodeModelOrder: true
+  flowchart:
+    curve: linear
+    wrappingWidth: 340
+    minNodeWidth: 140
+    padding: 16
+---
+flowchart LR
+  JF_DOCUMENTS["`JF_DOCUMENTS
+  62 library calls`"]:::target
+  JF_CALENDAR["`JF_CALENDAR
+  71 library calls`"]:::target
+  JF_HEARING["`JF_HEARING
+  97 library calls`"]:::target
+  JF_REGISTRY["`JF_REGISTRY
+  79 library calls`"]:::target
+  JF_RPT_DAILY_DOCKET["JF_RPT_DAILY_DOCKET"]:::target
+  JF_RPT_ROOM_UTILIZATION["JF_RPT_ROOM_UTILIZATION"]:::target
+  JF_DOCUMENTS -->|"3"| sql19["sql/19"]:::rest
+  JF_DOCUMENTS -->|"4"| sql16["sql/16"]:::rest
+  JF_DOCUMENTS --> jf_common["jf_common"]:::sample
+  JF_CALENDAR -->|"3"| sql08["sql/08"]:::rest
+  JF_CALENDAR -->|"5"| sql16
+  JF_CALENDAR --> jf_common
+  JF_HEARING -->|"4"| sql08
+  JF_HEARING -->|"6"| sql16
+  JF_HEARING --> jf_common
+  JF_REGISTRY -->|"6"| sql16
+  JF_REGISTRY --> jf_common
+  JF_REGISTRY -->|"3"| sql14["sql/14"]:::sample
+  JF_REGISTRY -->|"2"| sql22["sql/22"]:::rest
+  JF_RPT_DAILY_DOCKET -->|"1"| sql20["sql/20"]:::rest
+  JF_RPT_ROOM_UTILIZATION -->|"1"| sql20
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

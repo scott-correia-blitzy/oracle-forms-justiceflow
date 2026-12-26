@@ -1,0 +1,53 @@
+module,domain,kind,lines,current_state,target_component,disposition,assigned_phase,tier_1_units,tier_2_units,tier_3_units
+JF_ACCESS_ADMIN,"Shared Platform, Navigation & Access Administration",form,266,Oracle Forms 14c form with 40 triggers and 23 program units,web/features/access-administration; JusticeFlow.AccessAdministration,replaced,Cross-cutting,,,
+JF_ASSESSMENT,Casework & Charge Assessment,form,196,Oracle Forms 14c form with 31 triggers and 25 program units,web/features/casework; JusticeFlow.Casework; JusticeFlow.ChargeAssessment,replaced,"Sample, remainder",32,23,1
+JF_AUDIT,"Records, Audit & Reporting",form,95,Oracle Forms 14c form with 11 triggers and 8 program units,web/features/records; JusticeFlow.Records,replaced,Domain wave 3,,,
+JF_CALENDAR,Court Operations & Scheduling,form,179,Oracle Forms 14c form with 22 triggers and 28 program units,web/features/court-operations; JusticeFlow.CourtOperations,replaced,Domain wave 2,,,
+JF_CASE,Casework & Charge Assessment,form,129,Oracle Forms 14c form with 17 triggers and 7 program units,web/features/casework; JusticeFlow.Casework,replaced,"Sample, remainder",20,0,4
+JF_DOCUMENTS,Court Operations & Scheduling,form,183,Oracle Forms 14c form with 25 triggers and 18 program units,web/features/court-operations; JusticeFlow.CourtOperations,replaced,Domain wave 2,,,
+JF_HEARING,Court Operations & Scheduling,form,204,Oracle Forms 14c form with 28 triggers and 21 program units,web/features/court-operations; JusticeFlow.CourtOperations,replaced,Domain wave 2,,,
+JF_HOME,"Shared Platform, Navigation & Access Administration",form,79,Oracle Forms 14c form with 11 triggers and 3 program units,web/shell; JusticeFlow.Casework,replaced,Cross-cutting,,,
+JF_INTAKE,Casework & Charge Assessment,form,123,Oracle Forms 14c form with 16 triggers and 14 program units,web/features/casework; JusticeFlow.Casework; JusticeFlow.ChargeAssessment,replaced,Domain wave 1,,,
+JF_POLICE_REPORT,Casework & Charge Assessment,form,218,Oracle Forms 14c form with 34 triggers and 25 program units,web/features/police-reporting; JusticeFlow.PoliceReporting; JusticeFlow.Handoff,replaced,"Sample, remainder",42,16,1
+JF_QUEUE,"Shared Platform, Navigation & Access Administration",form,87,Oracle Forms 14c form with 12 triggers and 3 program units,web/shell; JusticeFlow.Casework,replaced,Cross-cutting,,,
+JF_RECORDS,"Records, Audit & Reporting",form,186,Oracle Forms 14c form with 29 triggers and 20 program units,web/features/records; JusticeFlow.Records,replaced,Domain wave 3,,,
+JF_REGISTRY,Court Operations & Scheduling,form,187,Oracle Forms 14c form with 26 triggers and 18 program units,web/features/court-operations; JusticeFlow.CourtOperations,replaced,Domain wave 2,,,
+JF_REPORTS,"Records, Audit & Reporting",form,112,Oracle Forms 14c form with 12 triggers and 14 program units,web/features/reporting; JusticeFlow.Reporting,replaced,Domain wave 3,,,
+JF_REVIEW,Casework & Charge Assessment,form,136,Oracle Forms 14c form with 19 triggers and 16 program units,web/features/casework; JusticeFlow.Casework; JusticeFlow.ChargeAssessment,replaced,Domain wave 1,,,
+JF_MENU,"Shared Platform, Navigation & Access Administration",menu,39,Oracle Forms 14c menu with 17 shared-library call sites,web/shell,replaced,Cross-cutting,,,
+jf_common,Casework & Charge Assessment,library,656,Shared PL/SQL library with 29 routines,web/shell; JusticeFlow.Api; JusticeFlow.Sessions; JusticeFlow.Data,replaced,"Sample, remainder",0,0,29
+JF_RPT_CASE_AUDIT_HISTORY,"Records, Audit & Reporting",report,140,Oracle Reports layout of the regional audit history over one claimed dataset,JusticeFlow.Reporting,replaced,Domain wave 3,,,
+JF_RPT_CROWN_PIPELINE,Casework & Charge Assessment,report,140,Oracle Reports layout of the Crown prosecution pipeline by stage over one claimed dataset,JusticeFlow.Reporting,replaced,"Sample, remainder",1,0,1
+JF_RPT_DAILY_DOCKET,Court Operations & Scheduling,report,140,Oracle Reports layout of hearings booked on the daily court docket over one claimed dataset,JusticeFlow.Reporting,replaced,Domain wave 2,,,
+JF_RPT_QUEUE_AGING,Casework & Charge Assessment,report,140,Oracle Reports layout of Crown assessment queue aging over one claimed dataset,JusticeFlow.Reporting,replaced,Domain wave 1,,,
+JF_RPT_RECORDS_RETENTION,"Records, Audit & Reporting",report,140,Oracle Reports layout of record holds and dry-run retention reviews over one claimed dataset,JusticeFlow.Reporting,replaced,Domain wave 3,,,
+JF_RPT_ROOM_UTILIZATION,Court Operations & Scheduling,report,140,Oracle Reports layout of courtroom utilization by room and day over one claimed dataset,JusticeFlow.Reporting,replaced,Domain wave 2,,,
+JfActivityTimeline,Casework & Charge Assessment,component,793,Java component in 4 files that shows time-stamped activity entries and reports the selected entry,web/components,replaced,"Sample, remainder",,,
+JfAppHeader,"Shared Platform, Navigation & Access Administration",component,325,Java component in 3 files that shows the application title and user context and reports header clicks,web/components,replaced,"Sample, remainder",,,
+JfMetricCards,"Shared Platform, Navigation & Access Administration",component,511,Java component in 4 files that shows labeled counts as cards and reports card clicks,web/components,replaced,"Sample, remainder",,,
+JfProcessBar,"Shared Platform, Navigation & Access Administration",component,429,Java component in 3 files that shows process stages with their states and reports stage clicks,web/components,replaced,"Sample, remainder",,,
+JfSchedulerCalendar,Court Operations & Scheduling,component,1752,Java component in 6 files that shows bookings by lane and time and reports selected slots and bookings,web/components,replaced,Domain wave 2,,,
+JfSideNav,"Shared Platform, Navigation & Access Administration",component,726,Java component in 3 files that shows navigation entries and reports the chosen entry,web/components,replaced,"Sample, remainder",,,
+sql/00_uninstall.sql,"Shared Platform, Navigation & Access Administration",script,140,SQL script that removes JusticeFlow database objects,retained in Oracle Database,retained,Cross-cutting,,,
+sql/01_accounts_and_roles.sql,"Shared Platform, Navigation & Access Administration",script,101,SQL script that creates database accounts and roles,retained in Oracle Database,retained,Cross-cutting,,,
+sql/02_sec_tables.sql,"Shared Platform, Navigation & Access Administration",script,297,SQL script with 11 table definitions,retained in Oracle Database,retained,Cross-cutting,,,
+sql/03_data_tables.sql,"Shared Platform, Navigation & Access Administration",script,823,SQL script with 51 table definitions,retained in Oracle Database,retained,Cross-cutting,,,
+sql/04_sec_pkg_and_vpd.sql,Casework & Charge Assessment,script,754,SQL script with 2 package bodies in force,retained in Oracle Database,retained,"Sample, remainder",0,0,0
+sql/05_smoke_seed.sql,"Shared Platform, Navigation & Access Administration",script,399,SQL script that seeds smoke-test data,retained in Oracle Database,retained,Cross-cutting,,,
+sql/06_enable_vpd.sql,Casework & Charge Assessment,script,66,SQL script with 5 VPD policies in force,retained in Oracle Database,retained,"Sample, remainder",1,0,0
+sql/07_api_types_and_core.sql,Casework & Charge Assessment,script,3477,SQL script with 2 package bodies in force and 1 specification without a body,retained in Oracle Database,retained,"Sample, remainder",1,18,0
+sql/08_api_court_and_ops.sql,Court Operations & Scheduling,script,2521,SQL script with 5 package bodies in force,retained in Oracle Database,retained,Domain wave 2,,,
+sql/09_api_grants.sql,"Shared Platform, Navigation & Access Administration",script,107,SQL script that grants package and type access,retained in Oracle Database,retained,Cross-cutting,,,
+sql/10_api_workspace.sql,Court Operations & Scheduling,script,1766,SQL script with replaced package definitions and retained grants,retained in Oracle Database,retained,Domain wave 2,,,
+sql/11_api_casework.sql,Casework & Charge Assessment,script,1272,"SQL script with 1 package body in force, JF_CASEWORK_API",retained in Oracle Database,retained,"Sample, remainder",21,1,0
+sql/12_api_handoff.sql,Casework & Charge Assessment,script,1553,"SQL script with 1 package body in force, JF_ACCESS_ADMIN_API",retained in Oracle Database,retained,"Sample, remainder",0,0,0
+sql/13_trusted_handoff_security.sql,Casework & Charge Assessment,script,275,SQL script with 2 package bodies in force and 2 VPD policies in force,retained in Oracle Database,retained,"Sample, remainder",1,0,3
+sql/14_api_handoff_trusted.sql,Casework & Charge Assessment,script,2434,SQL script with 4 package bodies in force,retained in Oracle Database,retained,"Sample, remainder",1,14,13
+sql/15_verify_schema.sql,"Shared Platform, Navigation & Access Administration",script,313,SQL script with 22 view definitions,retained in Oracle Database,retained,Cross-cutting,,,
+sql/16_api_gaps.sql,Court Operations & Scheduling,script,1758,"SQL script with 1 package body in force, JF_WORKSPACE_API",retained in Oracle Database,retained,Domain wave 2,,,
+sql/17_nav_targets.sql,"Shared Platform, Navigation & Access Administration",script,75,SQL script with a replaced package body,retained in Oracle Database,retained,Cross-cutting,,,
+sql/18_end_session.sql,"Shared Platform, Navigation & Access Administration",script,107,"SQL script with 1 package body in force, JF_SESSION_API",retained in Oracle Database,retained,Cross-cutting,,,
+sql/19_fix_document_digest_chunk.sql,Court Operations & Scheduling,script,235,"SQL script with 1 package body in force, JF_DOCUMENT_API",retained in Oracle Database,retained,Domain wave 2,,,
+sql/20_report_datasets.sql,"Records, Audit & Reporting",script,650,"SQL script with 1 package body in force, JF_REPORT_API",retained in Oracle Database,retained,Domain wave 3,,,
+sql/21_demo_reference_data.sql,"Shared Platform, Navigation & Access Administration",script,40,SQL script that seeds reference data,retained in Oracle Database,retained,Cross-cutting,,,
+sql/22_process_bar_api.sql,"Shared Platform, Navigation & Access Administration",script,240,"SQL script with 1 package body in force, JF_PROCESS_API",retained in Oracle Database,retained,Cross-cutting,,,

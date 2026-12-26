@@ -1,0 +1,31 @@
+---
+title: "States of an acceptance criterion"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 40
+    rankSpacing: 35
+    curve: monotoneX
+---
+flowchart LR
+  P(["Planned"]):::target -->|"`phase gate
+opens`"| C(["`Under
+comparison`"]):::target
+  C -->|"`matches or meets
+the agreed terms,
+with no required
+change missing and
+no defect open`"| M(["Met"]):::target
+  C -->|"`defect
+found`"| O(["Open"]):::target
+  O -->|"`defect fixed,
+then
+compared again`"| C
+  C -->|"`required
+difference lacks
+agreed terms`"| H(["On hold"]):::target
+  H -->|"`customer
+decision given`"| C
+  M -->|"`reviewers
+approve`"| S(["Signed off"]):::target
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000

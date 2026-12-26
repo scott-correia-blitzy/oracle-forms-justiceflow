@@ -1,0 +1,12 @@
+workstream,without_blitzy_hours,with_blitzy_hours,sized
+Proof slice,340,10,yes
+"Sample, first pass and remainder",810,10,yes
+Casework & Charge Assessment wave,120,10,yes
+Court Operations & Scheduling wave,920,10,yes
+"Records, Audit & Reporting wave",140,10,yes
+"Shared Platform, Navigation & Access Administration",520,10,yes
+Interfaces and shared runtime,1200,40,yes
+Recording and expert input,to be verified,to be verified,no
+Technical governance,1200,40,yes
+Automated parity review,1200,40,yes
+Data tooling,to be verified,to be verified,no

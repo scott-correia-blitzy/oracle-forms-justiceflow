@@ -1,0 +1,22 @@
+---
+title: "Retained scripts of Casework & Charge Assessment"
+config:
+  flowchart:
+    wrappingWidth: 460
+    nodeSpacing: 12
+    rankSpacing: 60
+---
+flowchart LR
+  D["`Casework &
+  Charge Assessment`"]:::target
+  D --> M01["sql/04_sec_pkg_and_vpd.sql: checks and row filters"]:::sample
+  D --> M02["sql/06_enable_vpd.sql: row filter policies"]:::sample
+  D --> M03["sql/13_trusted_handoff_security.sql: insert permission"]:::sample
+  D --> M04["`sql/14_api_handoff_trusted.sql:
+  handoff specification and body;
+  police, review and registry bodies`"]:::sample
+  D --> M05["sql/07_api_types_and_core.sql: queue and Crown packages"]:::sample
+  D --> M06["sql/12_api_handoff.sql: access administration body"]:::sample
+  D --> M07["sql/11_api_casework.sql: casework package"]:::sample
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000

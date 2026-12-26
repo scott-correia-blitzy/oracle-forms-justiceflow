@@ -1,0 +1,72 @@
+---
+title: "How one agency adopts the web client"
+config:
+  layout: elk
+  elk:
+    cycleBreakingStrategy: MODEL_ORDER
+    nodePlacementStrategy: NETWORK_SIMPLEX
+  themeCSS: ".marker { overflow: visible; } .marker path { transform: translateX(-2.5px); }"
+  flowchart:
+    wrappingWidth: 340
+    minNodeWidth: 0
+    padding: 5
+---
+flowchart LR
+  A["1. Module
+accepted
+in its phase"]:::target
+  B["2. Agency
+reviewers
+approve it"]:::target
+  H["8. Oracle
+Forms is
+switched off
+for the agency:
+needs both
+6 and 7"]:::rest
+  C["3. Module
+opens in the
+agency's web
+navigation"]:::target
+  F["6. Every
+module it runs
+is in web use
+with parity
+sign-off"]:::target
+  G["7. M-10
+complete:
+cut-over
+verification
+passes"]:::rest
+  D["4. Opened
+modules: users
+work in the
+web client"]:::target
+  E["5. Waiting
+modules: users
+work in Oracle
+Forms, on the
+same packages
+and tables"]:::sample
+  W["Way back:
+withdraw the
+module from the
+web navigation
+and use its Forms
+version, same
+named account,
+no data converted"]:::sample
+  A --> B --> C
+  C --> D
+  E -->|"once each
+passes
+steps 1 to 3"| D
+  D -.->|"if needed,
+until step 8"| W
+  W -.->|"&nbsp;after the fix&nbsp;"| A
+  D --> F
+  F --> H
+  G --> H
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

@@ -1,0 +1,42 @@
+---
+title: "Future-state rules by class"
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 30
+    rankSpacing: 25
+---
+flowchart TB
+  subgraph A["Built in the program"]
+    direction TB
+    F1["`FBR-01
+      .NET and React
+      replace Oracle Forms`"]:::target ~~~ F4["`FBR-04
+      Explicit transaction
+      boundaries`"]:::target
+    F2["`FBR-02
+      Service layers and
+      existing packages`"]:::target ~~~ F5["`FBR-05
+      React components
+      keep event contracts`"]:::target
+    F3["`FBR-03
+      Row-level security
+      on every request`"]:::target ~~~ F6["`FBR-06
+      Scoped, watermarked
+      report output`"]:::target
+  end
+  subgraph B["Rollout rules"]
+    F7["`FBR-07
+      Agency-by-agency
+      coexistence`"]:::rest
+  end
+  subgraph C["New behavior, customer to confirm"]
+    F8["`FBR-08
+      Current behavior preserved,
+      differences listed`"]:::cond
+  end
+  A ~~~ B
+  A ~~~ C
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
+  classDef cond fill:#FFFFFF,stroke:#F0E442,stroke-width:4px,stroke-dasharray:6 4,color:#000000

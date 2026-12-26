@@ -1,0 +1,135 @@
+---
+title: "One charge decision and its parity check"
+config:
+  layout: grid
+  themeCSS: ".label p { line-height: 1.2; } .marker { overflow: visible; } .marker path { transform: translateX(-3px); }"
+  flowchart:
+    wrappingWidth: 1000
+    padding: 4
+    titleTopMargin: 15
+  grid:
+    columnGap: 8
+    rowGap: 20
+    cellGap: 38
+    containerPadding: 0
+    titleGap: 0
+    placements:
+      N1: { row: 1, column: 1, verticalAlign: top }
+      N2: { row: 1, column: 1, verticalAlign: top, horizontalAlign: left }
+      N3: { row: 1, column: 1, verticalAlign: top, horizontalAlign: left }
+      N4: { row: 1, column: 1, verticalAlign: top, horizontalAlign: left }
+      N5: { row: 1, column: 2, verticalAlign: top, horizontalAlign: right }
+      N6: { row: 1, column: 2, verticalAlign: top }
+      N7: { row: 1, column: 2, verticalAlign: top, horizontalAlign: left }
+      N8: { row: 1, column: 2, verticalAlign: top }
+      N9: { row: 1, column: 2, verticalAlign: top, horizontalAlign: right }
+      N10: { row: 1, column: 3, verticalAlign: center }
+      N11: { row: 1, column: 3, verticalAlign: center }
+      N12: { row: 1, column: 3, verticalAlign: center }
+      N13: { row: 1, column: 1, verticalAlign: top, horizontalAlign: left }
+      N14: { row: 1, column: 3, verticalAlign: center }
+      N15: { row: 1, column: 3, verticalAlign: center, horizontalAlign: left }
+---
+flowchart TB
+  subgraph DI["Design intent: planned WP-05 comparison"]
+    N1["1. Same synthetic data in
+two test databases"]:::target
+    N2["2. web/features/casework
+first applies the Forms guards
+in Forms order: case selected,
+allegation selected, assessment
+version present, reason code
+chosen. The first that fails shows
+its own Forms message and makes
+no call. Otherwise the screen
+sends the selected case ID,
+allegation ID, assessment
+version ID, decision, reason
+code, trimmed reason text and
+review flag. An unset flag is N."]:::target
+    N3["3. JusticeFlow.Api receives the
+typed command, checks structure,
+types, required IDs, lengths"]:::target
+    N4["4. JusticeFlow.ChargeAssessment
+checks guards and allowed values,
+then that the allegation and assessment
+version belong to the selected
+authorized case. It then starts the unit
+of work. A request that fails a check
+in step 3 or 4 never reaches step 6."]:::target
+    N5["5. JusticeFlow.Data checks the
+named user, then opens the
+transaction on the first test database"]:::target
+    N6["6. JF_CROWN_API.
+PROPOSE_ALLEGATION_DECISION
+sets its savepoint first. It then
+checks the active user, the reason code
+and text, and the decision status. Next it
+finds the allegation and checks role and
+case access. Last, it writes the decision."]:::rest
+    N7["7. JF_SEC_PKG commits the refusal
+audit in its own transaction, then
+raises the refusal"]:::rest
+    N8["8. JF_CROWN_API rolls back
+to its savepoint, raises
+the error again"]:::rest
+    N9["9. JusticeFlow.Data rolls back in
+full, service log: #quot;rolled back#quot;.
+Screen shows the error, no
+reload. A refusal audit stays only if
+step 7 logged one."]:::target
+    N10["10. JusticeFlow.Data commits, service
+log: #quot;committed#quot;"]:::target
+    N11["11. JusticeFlow.Data service log:
+#quot;commit failed#quot;. Closes the transaction.
+No rollback, no command retry. Screen
+sets the change flag, shows #quot;Not saved#quot;
+and asks the user to refresh and check."]:::target
+    N12["12. web/features/casework clears
+the decision note, then reloads the
+case detail, after a successful and
+after a failed commit. After step 11,
+a successful reload clears neither
+the change flag nor #quot;Not saved#quot;. If
+the reload fails after #quot;committed#quot;,
+the change stands and only the
+reload is retried."]:::target
+    N13["13. Oracle Forms on the second test
+database: same named user, same step"]:::sample
+    N14["14. JusticeFlow.ParityHarness compares
+screen, package results and rows, and
+compares audit apart. After a guard stop:
+the same message, and nothing called or
+written, in both runs. Decision call: after a
+refusal, the same refusal audit row in both
+runs; after any other error of that call, none
+in either run. Audit from later reads, such as
+the reload, is compared separately, because
+a refused read can add its own row."]:::target
+    N15["15. Case record: match or open difference"]:::target
+  end
+  N1 --> N2 --> N3 --> N4 --> N5 --> N6
+  N1 --> N13
+  N2 -->|"guard stops:
+message,
+no call"| N14
+  N6 -->|"access refused"| N7
+  N6 -->|"any
+other
+error"| N8
+  N6 -->|"no error,
+commit
+succeeds"| N10
+  N6 -->|"no error,
+commit
+fails"| N11
+  N7 --> N8 --> N9
+  N10 --> N12
+  N11 --> N12
+  N9 --> N14
+  N12 --> N14
+  N13 --> N14
+  N14 --> N15
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000

@@ -1,0 +1,21 @@
+---
+title: "Forms triggers of the whole system by kind"
+config:
+  xyChart:
+    width: 700
+    height: 522
+    titleFontSize: 18
+    xAxis:
+      labelFontSize: 14
+    yAxis:
+      showLabel: false
+      showTick: false
+      titleFontSize: 14
+  themeVariables:
+    xyChart:
+      plotColorPalette: "#0072B2"
+---
+xychart horizontal
+  x-axis ["WHEN-BUTTON-PRESSED (142)", "WHEN-VALIDATE-ITEM (40)", "WHEN-CUSTOM-ITEM-EVENT (20)", "WHEN-LIST-CHANGED (19)", "WHEN-NEW-RECORD-INSTANCE (18)", "APP_DISCARD (15)", "APP_REFRESH (15)", "APP_SAVE (15)", "ON-ERROR (15)", "ON-MESSAGE (15)", "WHEN-NEW-FORM-INSTANCE (15)", "WHEN-MOUSE-DOUBLECLICK (3)", "WHEN-TIMER-EXPIRED (1)"]
+  y-axis "Triggers" 0 --> 160
+  bar [142, 40, 20, 19, 18, 15, 15, 15, 15, 15, 15, 3, 1]

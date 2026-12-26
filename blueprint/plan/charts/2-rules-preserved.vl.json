@@ -1,0 +1,187 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Business rules of the sample by family, preserved and not preserved",
+    "fontSize": 18,
+    "fontWeight": "normal",
+    "color": "#000000",
+    "anchor": "middle",
+    "frame": "bounds",
+    "offset": 12
+  },
+  "description": "Business rules of the sample by family, preserved and not preserved",
+  "background": "white",
+  "usermeta": {
+    "category": "rule_family",
+    "series": "status",
+    "value": "rules",
+    "role": {
+      "Preserved": "target",
+      "Not preserved": "rest"
+    }
+  },
+  "data": {
+    "values": [
+      {"rule_family": "Identity and session", "status": "Preserved", "rules": 12, "order": 1},
+      {"rule_family": "Role and scope", "status": "Preserved", "rules": 24, "order": 1},
+      {"rule_family": "Row visibility", "status": "Preserved", "rules": 41, "order": 1},
+      {"rule_family": "Tiers and grants", "status": "Preserved", "rules": 13, "order": 1},
+      {"rule_family": "Police reporting", "status": "Preserved", "rules": 28, "order": 1},
+      {"rule_family": "Agency handoff", "status": "Preserved", "rules": 41, "order": 1},
+      {"rule_family": "Assessment and decision", "status": "Preserved", "rules": 30, "order": 1},
+      {"rule_family": "Prosecution and closure", "status": "Preserved", "rules": 8, "order": 1},
+      {"rule_family": "Versions and transactions", "status": "Preserved", "rules": 13, "order": 1},
+      {"rule_family": "Input checks", "status": "Preserved", "rules": 30, "order": 1},
+      {"rule_family": "Navigation and unsaved work", "status": "Preserved", "rules": 19, "order": 1},
+      {"rule_family": "Navigation and unsaved work", "status": "Not preserved", "rules": 2, "order": 2},
+      {"rule_family": "Report scope", "status": "Preserved", "rules": 35, "order": 1},
+      {"rule_family": "Component contracts", "status": "Preserved", "rules": 42, "order": 1}
+    ]
+  },
+  "width": 480,
+  "height": {"step": 30},
+  "layer": [
+    {
+      "mark": {"type": "bar", "stroke": "#000000"},
+      "encoding": {
+        "y": {
+          "field": "rule_family",
+          "type": "nominal",
+          "sort": [
+            "Identity and session",
+            "Role and scope",
+            "Row visibility",
+            "Tiers and grants",
+            "Police reporting",
+            "Agency handoff",
+            "Assessment and decision",
+            "Prosecution and closure",
+            "Versions and transactions",
+            "Input checks",
+            "Navigation and unsaved work",
+            "Report scope",
+            "Component contracts"
+          ],
+          "title": null
+        },
+        "x": {"field": "rules", "type": "quantitative", "title": "Business rules", "stack": "zero"},
+        "order": {"field": "order", "type": "ordinal"},
+        "color": {
+          "field": "status",
+          "type": "nominal",
+          "title": "In the target",
+          "scale": {
+            "domain": ["Preserved", "Not preserved"],
+            "range": ["#0072B2", "#BFBFBF"]
+          }
+        },
+        "strokeDash": {
+          "field": "status",
+          "type": "nominal",
+          "title": "In the target",
+          "scale": {
+            "domain": ["Preserved", "Not preserved"],
+            "range": [[], [4, 2]]
+          }
+        },
+        "strokeWidth": {
+          "field": "status",
+          "type": "nominal",
+          "sort": ["Preserved", "Not preserved"],
+          "title": "In the target",
+          "scale": {
+            "domain": ["Preserved", "Not preserved"],
+            "range": [1, 2]
+          }
+        }
+      }
+    },
+    {
+      "mark": {"type": "text", "fontWeight": "bold", "fontSize": 14},
+      "encoding": {
+        "y": {
+          "field": "rule_family",
+          "type": "nominal",
+          "sort": [
+            "Identity and session",
+            "Role and scope",
+            "Row visibility",
+            "Tiers and grants",
+            "Police reporting",
+            "Agency handoff",
+            "Assessment and decision",
+            "Prosecution and closure",
+            "Versions and transactions",
+            "Input checks",
+            "Navigation and unsaved work",
+            "Report scope",
+            "Component contracts"
+          ],
+          "title": null
+        },
+        "x": {"field": "rules", "type": "quantitative", "title": "Business rules", "stack": "zero", "bandPosition": 0.5},
+        "order": {"field": "order", "type": "ordinal"},
+        "detail": {"field": "status"},
+        "text": {"field": "rules", "type": "quantitative"}
+      }
+    },
+    {
+      "transform": [
+        {
+          "joinaggregate": [{"op": "sum", "field": "rules", "as": "family_total"}],
+          "groupby": ["rule_family"]
+        },
+        {"filter": "datum.status === 'Not preserved'"}
+      ],
+      "mark": {"type": "text", "fontSize": 14, "align": "left", "dx": 6},
+      "encoding": {
+        "y": {
+          "field": "rule_family",
+          "type": "nominal",
+          "sort": [
+            "Identity and session",
+            "Role and scope",
+            "Row visibility",
+            "Tiers and grants",
+            "Police reporting",
+            "Agency handoff",
+            "Assessment and decision",
+            "Prosecution and closure",
+            "Versions and transactions",
+            "Input checks",
+            "Navigation and unsaved work",
+            "Report scope",
+            "Component contracts"
+          ],
+          "title": null
+        },
+        "x": {"field": "family_total", "type": "quantitative", "title": "Business rules"},
+        "text": {"field": "status", "type": "nominal"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Liberation Sans, Arial, sans-serif",
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 14,
+      "labelColor": "#000000",
+      "titleColor": "#000000",
+      "labelLimit": 370,
+      "grid": false,
+      "domainColor": "#000000",
+      "tickColor": "#000000"
+    },
+    "legend": {
+      "labelFontSize": 14,
+      "titleFontSize": 14,
+      "labelColor": "#000000",
+      "titleColor": "#000000",
+      "orient": "top",
+      "symbolSize": 200,
+      "labelLimit": 400
+    },
+    "text": {"fontSize": 14, "color": "#000000"},
+    "view": {"stroke": null}
+  }
+}

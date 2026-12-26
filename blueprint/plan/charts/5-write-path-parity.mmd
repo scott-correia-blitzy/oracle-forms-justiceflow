@@ -1,0 +1,57 @@
+---
+title: "Write-path and transaction parity method"
+config:
+  flowchart:
+    wrappingWidth: 900
+    padding: 8
+    nodeSpacing: 12
+    rankSpacing: 16
+    titleTopMargin: 16
+    curve: stepAfter
+    subGraphTitleMargin:
+      top: 1
+      bottom: 11
+---
+flowchart TB
+  S["1. Same synthetic data in two test databases"]:::target
+  subgraph RUN["Same named user, same steps, transcript recorded"]
+    direction LR
+    F["2. Oracle Forms run"]:::sample ~~~ W["3. Web client run"]:::target
+  end
+  subgraph HELD["Only on Records and Access Admin, before Save"]
+    direction LR
+    H["4. Screens of both clients\ncompared, each after\nits own reload"]:::target
+    C["5. Package results captured\non the web client's\nheld connection"]:::target
+    O["6. Another connection\nconfirms that held work\nis not visible to others"]:::target
+    N["7. Failed Save or Cancel: the\nuser stays, same transaction\nheld. Change flag and message\ncompared, steps 4 to 6 repeat."]:::target
+    H ~~~ C
+    O ~~~ N
+  end
+  subgraph OBS["After each commit, failure, rollback, Discard or message-only Save, in both clients"]
+    direction TB
+    P["8. The test harness calls package reads as the same named user, on both\ndatabases, before and after. Only this path reaches the six filtered tables."]:::target
+    V["9. Test-only account JF_VERIFY reads committed\nrows of the 22 views, before and after"]:::target
+  end
+  subgraph CMP["Comparison"]
+    direction LR
+    B["10. After a commit:\nbusiness and handoff\nrows paired by step,\nparent and\nentered values"]:::target
+    K["11. Full rollback or held-work Discard: business and handoff rows return to their earlier state.\nFailed command in held work: only that command is undone (savepoint). The same connection\nstill shows the earlier held change. Save or Discard is then checked from another connection.\nPolice start and Review approval make two calls before one commit. A failed second call\nleaves nothing of the first. A Police start with a blank narrative sends no second call."]:::target
+    E["12. Outside held work, one case each. Command fails: nothing committed, no later step runs.\nCommit fails: nothing committed if the data provider confirms it, otherwise unknown until\na read on another connection. Web service log says #quot;commit failed#quot;, no retry.\nThe command's next step still runs, unless an error stopped the recorded Forms command.\nReload fails after a commit: the change stands, only the reload repeats.\nEach case compares committed rows and audit, number of command calls, change flag, mark,\nmessage, and what the next step of that command shows."]:::target
+    A["13. Audit rows and used\nsequence numbers stay:\ncompared apart"]:::target
+    X["14. Listed as not compared: values no path can read, or that Forms does not\nshow before Save. Also listed: whether Forms still holds changes after a failed commit."]:::rest
+    B ~~~ K
+    B ~~~ E
+    A ~~~ E
+    A ~~~ X
+  end
+  R["15. Case record for the reviewers"]:::target
+  S --> RUN
+  RUN -->|"Held work"| HELD
+  RUN -->|"All other steps.\nOn the 13 other forms,\nSave and Discard make no\ncommit and no rollback.\nCompared: exact message,\nchange flag, and whether\nthe user stays or leaves.\nMenu: message only, flag\nunchanged, the user stays.\nUnsaved-changes prompt:\nSave keeps the flag and the\nuser stays. Discard clears it\nand the user leaves."| OBS
+  HELD -->|"Successful Save, Discard\nor end of the session"| OBS
+  RUN ~~~ OBS
+  OBS --> CMP --> R
+  style OBS fill:none
+  classDef sample fill:#FFFFFF,stroke:#E69F00,stroke-width:4px,color:#000000
+  classDef target fill:#FFFFFF,stroke:#0072B2,stroke-width:4px,color:#000000
+  classDef rest fill:#FFFFFF,stroke:#BFBFBF,stroke-width:4px,color:#000000
