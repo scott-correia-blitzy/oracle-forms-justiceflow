@@ -6,10 +6,11 @@ config:
   flowchart:
     wrappingWidth: 1000
     padding: 4
+    titleTopMargin: 15
   grid:
     columnGap: 8
     rowGap: 20
-    cellGap: 44
+    cellGap: 38
     containerPadding: 0
     titleGap: 0
     placements:
@@ -33,37 +34,39 @@ flowchart TB
   subgraph DI["Design intent: planned WP-05 comparison"]
     N1["1. Same synthetic data in
 two test databases"]:::target
-    N2["2. web/features/casework first
-applies the Forms guards in
-Forms order: case selected,
+    N2["2. web/features/casework
+first applies the Forms guards
+in Forms order: case selected,
 allegation selected, assessment
 version present, reason code
-chosen. The first that fails
-shows its own Forms message
-and makes no call. Otherwise
-the screen sends allegation ID,
-assessment version ID,
-decision, reason code, trimmed
-reason text, and the review flag,
-N if unset."]:::target
-    N3["3. JusticeFlow.Api receives
-the typed command, checks
-structure, types, required
-IDs, lengths"]:::target
+chosen. The first that fails shows
+its own Forms message and makes
+no call. Otherwise the screen
+sends the selected case ID,
+allegation ID, assessment
+version ID, decision, reason
+code, trimmed reason text and
+review flag. An unset flag is N."]:::target
+    N3["3. JusticeFlow.Api receives the
+typed command, checks structure,
+types, required IDs, lengths"]:::target
     N4["4. JusticeFlow.ChargeAssessment
 checks guards and allowed values,
-then starts the unit of work. A
-request that fails a check in step 3
-or 4 never reaches step 6."]:::target
+then that the allegation and assessment
+version belong to the selected
+authorized case. It then starts the unit
+of work. A request that fails a check
+in step 3 or 4 never reaches step 6."]:::target
     N5["5. JusticeFlow.Data checks the
 named user, then opens the
 transaction on the first test database"]:::target
     N6["6. JF_CROWN_API.
 PROPOSE_ALLEGATION_DECISION
-sets its savepoint first. It then checks
-role and access and applies its own
-business checks, such as for a blank
-reason text, then writes the decision."]:::rest
+sets its savepoint first. It then
+checks the active user, the reason code
+and text, and the decision status. Next it
+finds the allegation and checks role and
+case access. Last, it writes the decision."]:::rest
     N7["7. JF_SEC_PKG commits the refusal
 audit in its own transaction, then
 raises the refusal"]:::rest
@@ -91,9 +94,8 @@ the change flag nor #quot;Not saved#quot;. If
 the reload fails after #quot;committed#quot;,
 the change stands and only the
 reload is retried."]:::target
-    N13["13. Oracle Forms on the
-second test database: same
-named user, same step"]:::sample
+    N13["13. Oracle Forms on the second test
+database: same named user, same step"]:::sample
     N14["14. JusticeFlow.ParityHarness compares
 screen, package results and rows, and
 compares audit apart. After a guard stop:
